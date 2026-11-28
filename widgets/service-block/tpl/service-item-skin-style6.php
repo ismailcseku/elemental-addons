@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!-- Service Block Style4-->
 <?php
 $service_item['settings'] = $settings;
@@ -35,7 +40,7 @@ $featured_image_size = isset( $service_item['featured_image_size'] ) ? $service_
       </div>
     </div>
     <?php if ( $show_view_details_button == 'yes' ) : ?>
-      <a class="btn-more" href="<?php echo esc_url( $url );?>"<?php echo $target;?>>
+      <a class="btn-more" href="<?php echo esc_url( $url );?>"<?php if ( $target ) { echo ' target="_blank"'; } ?>>
         <span class="btn-title"><?php echo esc_html( $settings['view_details_button_text'] ); ?></span>
         <span class="line"></span>
         <span class="arrow"><i class="ei ei-arrow-right"></i></span>

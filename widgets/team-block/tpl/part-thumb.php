@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 $image_id  = ( is_array( $featured_image ) && ! empty( $featured_image['id'] ) ) ? (int) $featured_image['id'] : 0;
 $image_alt = $image_id ? (string) get_post_meta( $image_id, '_wp_attachment_image_alt', true ) : '';
 $image     = $image_id ? wp_get_attachment_image_src( $image_id, $featured_image_size ) : false;

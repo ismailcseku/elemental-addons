@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <div class="btn-view-details">
     <a
       <?php if ( ! empty( $features_link['is_external'] ) ) : ?> target="_blank"<?php endif; ?>

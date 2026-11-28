@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!-- Service Block Style19 (from Skin 25 / tranxo) -->
 <?php
 $service_item['settings'] = $settings;

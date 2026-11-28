@@ -18,7 +18,7 @@ class Skin_Style17 extends Elementor_Skin_Base {
 	}
 
 	public function get_title() {
-		return __( 'Skin Style17', 'elemental-addons' );
+		return __( 'Skin Style17', 'elemental-addons-for-elementor' );
 	}
 
 	public function register_layout_controls( Widget_Base $widget ) {

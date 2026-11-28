@@ -1,4 +1,8 @@
-<?php $features_item['settings'] = $settings; ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+ $features_item['settings'] = $settings; ?>
 <?php
 $features_item['title_tag'] = $title_tag;
 $features_item['subtitle_tag'] = $subtitle_tag;

@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!-- Service Block Style16 (from Skin 23 / greenland) -->
 <?php
 $service_item['settings']      = $settings;

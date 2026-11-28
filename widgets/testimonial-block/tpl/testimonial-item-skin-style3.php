@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!-- Testimonial Block Style4-->
 <?php $testimonial_item['settings'] = $settings; ?>
 <?php

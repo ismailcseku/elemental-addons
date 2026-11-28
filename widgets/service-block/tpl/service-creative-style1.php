@@ -1,4 +1,8 @@
-<?php $settings['settings'] = $settings; ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+ $settings['settings'] = $settings; ?>
 <?php
 	wp_enqueue_style( 'swiper' );
 	wp_enqueue_script( 'swiper' );

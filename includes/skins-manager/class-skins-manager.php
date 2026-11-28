@@ -267,8 +267,8 @@ if ( ! class_exists( 'Elemental_Addons_Skins_Manager' ) ) {
 			}
 			add_submenu_page(
 				Elemental_Addons_Admin::MENU_SLUG,
-				esc_html__( 'Skins Manager', 'elemental-addons' ),
-				esc_html__( 'Skins Manager', 'elemental-addons' ),
+				esc_html__( 'Skins Manager', 'elemental-addons-for-elementor' ),
+				esc_html__( 'Skins Manager', 'elemental-addons-for-elementor' ),
 				'manage_options',
 				self::PAGE_SLUG,
 				array( $this, 'render_admin_page' )
@@ -277,7 +277,7 @@ if ( ! class_exists( 'Elemental_Addons_Skins_Manager' ) ) {
 
 		public function render_admin_page() {
 			if ( ! current_user_can( 'manage_options' ) ) {
-				wp_die( esc_html__( 'You are not allowed to access this page.', 'elemental-addons' ) );
+				wp_die( esc_html__( 'You are not allowed to access this page.', 'elemental-addons-for-elementor' ) );
 			}
 			$manager = $this;
 			include __DIR__ . '/tpl/settings-page.php';
@@ -315,7 +315,7 @@ if ( ! class_exists( 'Elemental_Addons_Skins_Manager' ) ) {
 
 		public function handle_save() {
 			if ( ! current_user_can( 'manage_options' ) ) {
-				wp_die( esc_html__( 'You are not allowed to change these settings.', 'elemental-addons' ) );
+				wp_die( esc_html__( 'You are not allowed to change these settings.', 'elemental-addons-for-elementor' ) );
 			}
 
 			check_admin_referer( self::NONCE_ACTION );

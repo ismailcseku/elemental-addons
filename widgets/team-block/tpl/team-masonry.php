@@ -1,4 +1,8 @@
-<?php $settings['settings'] = $settings; ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+ $settings['settings'] = $settings; ?>
 <?php if ( $team_items_array ) : ?>
 	<div class="tm-sc-team tm-team-masonry">
 		<!-- Isotope Gallery Grid -->

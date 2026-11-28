@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!-- Team Block Default -->
 <?php $team_item['settings'] = $settings; ?>
 <?php

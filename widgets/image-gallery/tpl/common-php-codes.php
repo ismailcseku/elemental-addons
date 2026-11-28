@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 	$masonry_tiles_image_size_class = '';
 	$full_image_url = wp_get_attachment_image_src( get_post_thumbnail_id(), 'full' );
 	$full_image_url = $full_image_url[0];

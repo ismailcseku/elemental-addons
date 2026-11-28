@@ -1,3 +1,9 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+?>
 
 		<?php
 			$image_alt = get_post_meta($add_bg_image['id'], '_wp_attachment_image_alt', TRUE);

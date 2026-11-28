@@ -70,7 +70,7 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 		}
 
 		public function load_textdomain() {
-			load_plugin_textdomain( 'elemental-addons', false, dirname( plugin_basename( ELEMENTAL_ADDONS_FILE ) ) . '/languages' );
+			load_plugin_textdomain( 'elemental-addons-for-elementor', false, dirname( plugin_basename( ELEMENTAL_ADDONS_FILE ) ) . '/languages' );
 		}
 
 		/**
@@ -78,9 +78,9 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 		 */
 		public function register_category( $elements_manager ) {
 			$elements_manager->add_category(
-				'elemental-addons',
+				'elemental-addons-for-elementor',
 				array(
-					'title' => esc_html__( 'Elemental Addons', 'elemental-addons' ),
+					'title' => esc_html__( 'Elemental Addons', 'elemental-addons-for-elementor' ),
 					'icon'  => 'fa fa-plug',
 				)
 			);
@@ -105,7 +105,7 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 				$ver
 			);
 			wp_register_style(
-				'elemental-addons',
+				'elemental-addons-for-elementor',
 				ELEMENTAL_ADDONS_ASSETS_URI . '/css/elementor-mascot.css',
 				array( 'elemental-addons-base', 'elemental-addons-isotope' ),
 				$ver
@@ -115,7 +115,7 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 			wp_register_style(
 				'elemental-addons-widgets',
 				ELEMENTAL_ADDONS_ASSETS_URI . '/css/widgets-core/mascot-core-widgets-style' . $direction_suffix . '.css',
-				array( 'elemental-addons' ),
+				array( 'elemental-addons-for-elementor' ),
 				$ver
 			);
 

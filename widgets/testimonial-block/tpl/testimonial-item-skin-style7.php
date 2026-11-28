@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!-- Testimonial Block Style1-->
 <?php
 $testimonial_item['settings'] = $settings;
@@ -50,7 +55,7 @@ $video_url = !empty($testimonial_item['video_url']) ? $testimonial_item['video_u
 
 	  if( !empty( $video_url_value ) ) :
 	  ?>
-		<a href="<?php echo esc_url( $video_url_value ); ?>" data-lightbox="iframe" class="video-btn playbtnanim"<?php echo $target . $nofollow; ?>><i class="fa-sharp fa fa-play"></i></a>
+		<a href="<?php echo esc_url( $video_url_value ); ?>" data-lightbox="iframe" class="video-btn playbtnanim"<?php if ( $target ) { echo ' target="_blank"'; } ?><?php if ( $nofollow ) { echo ' rel="nofollow"'; } ?>><i class="fa-sharp fa fa-play"></i></a>
 	  <?php endif; ?>
 	</figure>
   </div>

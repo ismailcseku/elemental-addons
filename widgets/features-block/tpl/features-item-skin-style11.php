@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!-- Features Block Style6 -->
 <?php
 $features_item['settings'] = $settings;

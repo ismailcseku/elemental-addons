@@ -1,17 +1,18 @@
 <?php
 /**
  * Plugin Name:       Elemental Addons for Elementor
- * Plugin URI:        https://wordpress.org/plugins/elemental-addons/
+ * Plugin URI:        https://wordpress.org/plugins/elemental-addons-for-elementor/
  * Description:       Extra Elementor widgets for teams, services, galleries, testimonials, features, and accordions.
  * Version:           1.0.0
  * Requires at least: 6.2
  * Requires PHP:      7.4
+ * Tested up to:      7.1
  * Requires Plugins:  elementor
  * Author:            KodeSolution
  * Author URI:        https://kodesolution.com
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       elemental-addons
+ * Text Domain:       elemental-addons-for-elementor
  * Domain Path:       /languages
  *
  * @package Elemental_Addons
@@ -36,7 +37,7 @@ function elemental_addons_missing_elementor_notice() {
 	}
 
 	echo '<div class="notice notice-warning"><p>';
-	echo esc_html__( 'Elemental Addons for Elementor requires Elementor to be installed and active.', 'elemental-addons' );
+	echo esc_html__( 'Elemental Addons for Elementor requires Elementor to be installed and active.', 'elemental-addons-for-elementor' );
 	echo '</p></div>';
 }
 

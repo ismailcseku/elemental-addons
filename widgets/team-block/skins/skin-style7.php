@@ -19,7 +19,7 @@ class Skin_Style7 extends Elementor_Skin_Base {
 
 
 	public function get_title() {
-		return __( 'Skin Style7', 'elemental-addons' );
+		return __( 'Skin Style7', 'elemental-addons-for-elementor' );
 	}
 
 

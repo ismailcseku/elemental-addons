@@ -1,3 +1,9 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+?>
 
 		<?php if( !empty( $subtitle ) ) : ?>
 		<<?php echo esc_attr( $subtitle_tag );?> class="features-subtitle">

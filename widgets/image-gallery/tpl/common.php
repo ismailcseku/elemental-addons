@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <div class="each-logo">
 	<?php
 		$attachment = wp_get_attachment_image_src( $gallery_item['logo']['id'], 'full' );

@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 use Elementor\Controls_Manager;
 
 if ( ! function_exists('elemental_addons_get_yes_no_select_array') ) {
@@ -10,15 +13,15 @@ if ( ! function_exists('elemental_addons_get_yes_no_select_array') ) {
 		$select_options = array();
 
 		if ( $enable_default ) {
-			$select_options[''] = esc_html__( 'Default', 'elemental-addons' );
+			$select_options[''] = esc_html__( 'Default', 'elemental-addons-for-elementor' );
 		}
 
 		if ( $set_yes_to_be_first ) {
-			$select_options['yes'] = esc_html__( 'Yes', 'elemental-addons' );
-			$select_options['no']  = esc_html__( 'No', 'elemental-addons' );
+			$select_options['yes'] = esc_html__( 'Yes', 'elemental-addons-for-elementor' );
+			$select_options['no']  = esc_html__( 'No', 'elemental-addons-for-elementor' );
 		} else {
-			$select_options['no']  = esc_html__( 'No', 'elemental-addons' );
-			$select_options['yes'] = esc_html__( 'Yes', 'elemental-addons' );
+			$select_options['no']  = esc_html__( 'No', 'elemental-addons-for-elementor' );
+			$select_options['yes'] = esc_html__( 'Yes', 'elemental-addons-for-elementor' );
 		}
 
 		return $select_options;
@@ -30,7 +33,7 @@ if( ! function_exists('elemental_addons_add_elementor_widget_categories') ) {
 			$elements_manager->add_category(
 				'tm',
 				[
-					'title' => esc_html__('Mascot', 'elemental-addons'),
+					'title' => esc_html__('Mascot', 'elemental-addons-for-elementor'),
 					'icon' => 'fa fa-plug',
 				]
 			);
@@ -46,8 +49,8 @@ if(!function_exists('elemental_addons_font_style_list')) {
 	 */
 	function elemental_addons_font_style_list() {
 		$font_style_list = array(
-			''	=>	esc_html__( 'Normal', 'elemental-addons'),
-			'italic'	=>	esc_html__( 'Italic', 'elemental-addons')
+			''	=>	esc_html__( 'Normal', 'elemental-addons-for-elementor'),
+			'italic'	=>	esc_html__( 'Italic', 'elemental-addons-for-elementor')
 		);
 		return $font_style_list;
 	}
@@ -59,7 +62,7 @@ if(!function_exists('elemental_addons_font_weight_list')) {
 	 */
 	function elemental_addons_font_weight_list() {
 		$font_weight_list = array(
-			''			=>	esc_html__( 'Default', 'elemental-addons'),
+			''			=>	esc_html__( 'Default', 'elemental-addons-for-elementor'),
 			'100'   => '100',
 			'200'   => '200',
 			'300'   => '300',
@@ -79,13 +82,13 @@ if(!function_exists('elemental_addons_text_transform_list')) {
 	 */
 	function elemental_addons_text_transform_list() {
 		$text_transform_list = array(
-			''	=>	esc_html__( 'Default', 'elemental-addons'),
-			'none'	=>	esc_html__( 'None', 'elemental-addons'),
-			'capitalize'	=>	esc_html__( 'Capitalize', 'elemental-addons'),
-			'uppercase'	=>	esc_html__( 'Uppercase', 'elemental-addons'),
-			'lowercase'	=>	esc_html__( 'Lowercase', 'elemental-addons'),
-			'initial'	=>	esc_html__( 'Initial', 'elemental-addons'),
-			'inherit'	=>	esc_html__( 'Inherit', 'elemental-addons')
+			''	=>	esc_html__( 'Default', 'elemental-addons-for-elementor'),
+			'none'	=>	esc_html__( 'None', 'elemental-addons-for-elementor'),
+			'capitalize'	=>	esc_html__( 'Capitalize', 'elemental-addons-for-elementor'),
+			'uppercase'	=>	esc_html__( 'Uppercase', 'elemental-addons-for-elementor'),
+			'lowercase'	=>	esc_html__( 'Lowercase', 'elemental-addons-for-elementor'),
+			'initial'	=>	esc_html__( 'Initial', 'elemental-addons-for-elementor'),
+			'inherit'	=>	esc_html__( 'Inherit', 'elemental-addons-for-elementor')
 		);
 		return $text_transform_list;
 	}
@@ -97,28 +100,28 @@ if(!function_exists('elemental_addons_get_btn_design_style')) {
 	 */
 	function elemental_addons_get_btn_design_style() {
 		$array = array(
-			'theme-btn-style-one'	=>	esc_html__( 'Theme Button 1', 'elemental-addons'),
-			'theme-btn-style-two'	=>	esc_html__( 'Theme Button 2', 'elemental-addons'),
-			'btn-circle-arrow'	=>	esc_html__( 'Circle With Arrow', 'elemental-addons'),
-			'btn-plain-text'	=>	esc_html__( 'Plain Text', 'elemental-addons'),
-			'btn-plain-text-with-arrow'	=>	esc_html__( 'Plain Text + Arrow Left', 'elemental-addons'),
-			'btn-plain-text-with-arrow-right'	=>	esc_html__( 'Plain Text + Arrow Right', 'elemental-addons'),
-			'btn-dark'	=>	esc_html__( 'Button Dark', 'elemental-addons'),
-			'btn-light'	=>	esc_html__( 'Button Light', 'elemental-addons'),
-			'btn-modern-white'	=>	esc_html__( 'Button Modern White', 'elemental-addons'),
-			'btn-modern-theme-colored'	=>	esc_html__( 'Button Modern Theme Colored', 'elemental-addons'),
-			'btn-primary'	=>	esc_html__( 'Button Primary', 'elemental-addons'),
-			'btn-secondary'	=>	esc_html__( 'Button Secondary', 'elemental-addons'),
-			'btn-success'	=>	esc_html__( 'Button Success', 'elemental-addons'),
-			'btn-danger'	=>	esc_html__( 'Button Danger', 'elemental-addons'),
-			'btn-warning'	=>	esc_html__( 'Button Warning', 'elemental-addons'),
-			'btn-info'	=>	esc_html__( 'Button Info', 'elemental-addons'),
-			'btn-gray'	=>	esc_html__( 'Button Gray', 'elemental-addons'),
+			'theme-btn-style-one'	=>	esc_html__( 'Theme Button 1', 'elemental-addons-for-elementor'),
+			'theme-btn-style-two'	=>	esc_html__( 'Theme Button 2', 'elemental-addons-for-elementor'),
+			'btn-circle-arrow'	=>	esc_html__( 'Circle With Arrow', 'elemental-addons-for-elementor'),
+			'btn-plain-text'	=>	esc_html__( 'Plain Text', 'elemental-addons-for-elementor'),
+			'btn-plain-text-with-arrow'	=>	esc_html__( 'Plain Text + Arrow Left', 'elemental-addons-for-elementor'),
+			'btn-plain-text-with-arrow-right'	=>	esc_html__( 'Plain Text + Arrow Right', 'elemental-addons-for-elementor'),
+			'btn-dark'	=>	esc_html__( 'Button Dark', 'elemental-addons-for-elementor'),
+			'btn-light'	=>	esc_html__( 'Button Light', 'elemental-addons-for-elementor'),
+			'btn-modern-white'	=>	esc_html__( 'Button Modern White', 'elemental-addons-for-elementor'),
+			'btn-modern-theme-colored'	=>	esc_html__( 'Button Modern Theme Colored', 'elemental-addons-for-elementor'),
+			'btn-primary'	=>	esc_html__( 'Button Primary', 'elemental-addons-for-elementor'),
+			'btn-secondary'	=>	esc_html__( 'Button Secondary', 'elemental-addons-for-elementor'),
+			'btn-success'	=>	esc_html__( 'Button Success', 'elemental-addons-for-elementor'),
+			'btn-danger'	=>	esc_html__( 'Button Danger', 'elemental-addons-for-elementor'),
+			'btn-warning'	=>	esc_html__( 'Button Warning', 'elemental-addons-for-elementor'),
+			'btn-info'	=>	esc_html__( 'Button Info', 'elemental-addons-for-elementor'),
+			'btn-gray'	=>	esc_html__( 'Button Gray', 'elemental-addons-for-elementor'),
 		);
 
 		$array_theme_color = array();
 		for ($i=1; $i <= elemental_addons_number_of_theme_colors(); $i++) {
-			$array_theme_color[ 'btn-theme-colored' . $i ] = esc_html__( 'Button Theme Colored', 'elemental-addons') . ' ' . $i;
+			$array_theme_color[ 'btn-theme-colored' . $i ] = esc_html__( 'Button Theme Colored', 'elemental-addons-for-elementor') . ' ' . $i;
 		}
 
 		$array = array_merge($array_theme_color, $array);
@@ -132,10 +135,10 @@ if(!function_exists('elemental_addons_get_button_size')) {
 	 */
 	function elemental_addons_get_button_size() {
 		$array = array(
-			''	=>	esc_html__( 'Default', 'elemental-addons'),
-			'btn-lg'	=>	esc_html__( 'Large', 'elemental-addons'),
-			'btn-sm'	=>	esc_html__( 'Small', 'elemental-addons'),
-			'btn-xs'	=>	esc_html__( 'Extra Small', 'elemental-addons')
+			''	=>	esc_html__( 'Default', 'elemental-addons-for-elementor'),
+			'btn-lg'	=>	esc_html__( 'Large', 'elemental-addons-for-elementor'),
+			'btn-sm'	=>	esc_html__( 'Small', 'elemental-addons-for-elementor'),
+			'btn-xs'	=>	esc_html__( 'Extra Small', 'elemental-addons-for-elementor')
 		);
 		return $array;
 	}
@@ -216,7 +219,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 			case '1':
 				$control_object->add_control(
 					"show_cat_filter", [
-						'label' => esc_html__( "Show Category Filter?", 'elemental-addons' ),
+						'label' => esc_html__( "Show Category Filter?", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::SWITCHER,
 						'default' => 'no',
 						'condition' => $dependency
@@ -227,26 +230,26 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 			case '2':
 				$control_object->add_control(
 					'cat_filter_style', [
-						'label' => esc_html__( "Filter Style", 'elemental-addons' ),
+						'label' => esc_html__( "Filter Style", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::SELECT,
 						'options' => [
-							'filter-style-1'	=>	esc_html__( 'Style 1', 'elemental-addons' ),
-							'filter-style-2'	=>	esc_html__( 'Style 2', 'elemental-addons' ),
-							'filter-style-3'	=>	esc_html__( 'Style 3', 'elemental-addons' ),
-							'filter-style-4'	=>	esc_html__( 'Style 4', 'elemental-addons' ),
-							'filter-style-5'	=>	esc_html__( 'Style 5', 'elemental-addons' ),
-							'filter-style-6'	=>	esc_html__( 'Style 6', 'elemental-addons' ),
-							'filter-style-7'	=>	esc_html__( 'Style 7', 'elemental-addons' ),
-							'filter-style-8'	=>	esc_html__( 'Style 8', 'elemental-addons' ),
-							'filter-style-9'	=>	esc_html__( 'Style 9', 'elemental-addons' ),
-							'filter-style-10'	=>	esc_html__( 'Style 10', 'elemental-addons' ),
-							'filter-style-11'	=>	esc_html__( 'Style 11', 'elemental-addons' ),
-							'filter-style-12'	=>	esc_html__( 'Style 12', 'elemental-addons' ),
-							'filter-style-13'	=>	esc_html__( 'Style 13', 'elemental-addons' ),
-							'filter-style-14'	=>	esc_html__( 'Style 14', 'elemental-addons' ),
-							'filter-style-15'	=>	esc_html__( 'Style 15', 'elemental-addons' ),
-							'filter-style-16'	=>	esc_html__( 'Style 16', 'elemental-addons' ),
-							'filter-style-flat'	=>	esc_html__( 'Style flat', 'elemental-addons' )
+							'filter-style-1'	=>	esc_html__( 'Style 1', 'elemental-addons-for-elementor' ),
+							'filter-style-2'	=>	esc_html__( 'Style 2', 'elemental-addons-for-elementor' ),
+							'filter-style-3'	=>	esc_html__( 'Style 3', 'elemental-addons-for-elementor' ),
+							'filter-style-4'	=>	esc_html__( 'Style 4', 'elemental-addons-for-elementor' ),
+							'filter-style-5'	=>	esc_html__( 'Style 5', 'elemental-addons-for-elementor' ),
+							'filter-style-6'	=>	esc_html__( 'Style 6', 'elemental-addons-for-elementor' ),
+							'filter-style-7'	=>	esc_html__( 'Style 7', 'elemental-addons-for-elementor' ),
+							'filter-style-8'	=>	esc_html__( 'Style 8', 'elemental-addons-for-elementor' ),
+							'filter-style-9'	=>	esc_html__( 'Style 9', 'elemental-addons-for-elementor' ),
+							'filter-style-10'	=>	esc_html__( 'Style 10', 'elemental-addons-for-elementor' ),
+							'filter-style-11'	=>	esc_html__( 'Style 11', 'elemental-addons-for-elementor' ),
+							'filter-style-12'	=>	esc_html__( 'Style 12', 'elemental-addons-for-elementor' ),
+							'filter-style-13'	=>	esc_html__( 'Style 13', 'elemental-addons-for-elementor' ),
+							'filter-style-14'	=>	esc_html__( 'Style 14', 'elemental-addons-for-elementor' ),
+							'filter-style-15'	=>	esc_html__( 'Style 15', 'elemental-addons-for-elementor' ),
+							'filter-style-16'	=>	esc_html__( 'Style 16', 'elemental-addons-for-elementor' ),
+							'filter-style-flat'	=>	esc_html__( 'Style flat', 'elemental-addons-for-elementor' )
 						],
 						'default' => 'filter-style-3',
 						'condition' => [
@@ -260,7 +263,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_responsive_control(
 					'filter_alignment',
 					[
-						'label' => esc_html__( "Filter Alignment", 'elemental-addons' ),
+						'label' => esc_html__( "Filter Alignment", 'elemental-addons-for-elementor' ),
 						'type' => Controls_Manager::CHOOSE,
 						'label_block' => false,
 						'options' => elemental_addons_text_align_choose(),
@@ -277,13 +280,13 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->start_controls_tab(
 					'filter_normal',
 					[
-						'label' => esc_html__('Normal', 'elemental-addons'),
+						'label' => esc_html__('Normal', 'elemental-addons-for-elementor'),
 					]
 				);
 				$control_object->add_control(
 					'filter_bg_color_options',
 					[
-						'label' => esc_html__( 'Background Color Options', 'elemental-addons' ),
+						'label' => esc_html__( 'Background Color Options', 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::HEADING,
 						'separator' => 'before',
 					]
@@ -291,7 +294,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_custom_bg_color',
 					[
-						'label' => esc_html__( "Filter Custom BG Color", 'elemental-addons' ),
+						'label' => esc_html__( "Filter Custom BG Color", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::COLOR,
 						'selectors' => [
 							'{{WRAPPER}} .isotope-layout-filter a' => 'background-color: {{VALUE}};'
@@ -301,7 +304,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_bg_theme_colored',
 					[
-						'label' => esc_html__( "BG Theme Colored", 'elemental-addons' ),
+						'label' => esc_html__( "BG Theme Colored", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::SELECT,
 						'options' => elemental_addons_theme_color_list(),
 						'default' => '',
@@ -317,7 +320,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_text_options',
 					[
-						'label' => esc_html__( 'Text Color Options', 'elemental-addons' ),
+						'label' => esc_html__( 'Text Color Options', 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::HEADING,
 						'separator' => 'before',
 					]
@@ -325,7 +328,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_text_color',
 					[
-						'label' => esc_html__( "Text Color", 'elemental-addons' ),
+						'label' => esc_html__( "Text Color", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::COLOR,
 						'selectors' => [
 							'{{WRAPPER}} .isotope-layout-filter a' => 'color: {{VALUE}};'
@@ -335,7 +338,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_theme_colored',
 					[
-						'label' => esc_html__( "Text Theme Colored", 'elemental-addons' ),
+						'label' => esc_html__( "Text Theme Colored", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::SELECT,
 						'options' => elemental_addons_theme_color_list(),
 						'default' => '',
@@ -348,7 +351,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 					\Elementor\Group_Control_Typography::get_type(),
 					[
 						'name' => 'filter_typography',
-						'label' => esc_html__( 'Text Typography', 'elemental-addons' ),
+						'label' => esc_html__( 'Text Typography', 'elemental-addons-for-elementor' ),
 						'selector' => '{{WRAPPER}} .isotope-layout-filter a',
 						'separator' => 'before',
 					]
@@ -356,7 +359,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_responsive_control(
 					'filter_margin',
 					[
-						'label' => esc_html__( 'Margin', 'elemental-addons' ),
+						'label' => esc_html__( 'Margin', 'elemental-addons-for-elementor' ),
 						'type' => Controls_Manager::DIMENSIONS,
 						'separator' => 'before',
 						'size_units' => [ 'px', '%', 'em' ],
@@ -368,7 +371,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_responsive_control(
 					'filter_padding',
 					[
-						'label' => esc_html__( 'Padding', 'elemental-addons' ),
+						'label' => esc_html__( 'Padding', 'elemental-addons-for-elementor' ),
 						'type' => Controls_Manager::DIMENSIONS,
 						'size_units' => [ 'px', '%', 'em' ],
 						'selectors' => [
@@ -379,7 +382,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_border_options',
 					[
-						'label' => esc_html__( 'Border Options', 'elemental-addons' ),
+						'label' => esc_html__( 'Border Options', 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::HEADING,
 						'separator' => 'before',
 					]
@@ -388,14 +391,14 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 					\Elementor\Group_Control_Box_Shadow::get_type(),
 					[
 						'name' => 'filter_box_shadow',
-						'label' => esc_html__( 'Box Shadow', 'elemental-addons' ),
+						'label' => esc_html__( 'Box Shadow', 'elemental-addons-for-elementor' ),
 						'selector' => '{{WRAPPER}} .isotope-layout-filter a',
 					]
 				);
 				$control_object->add_responsive_control(
 					'filter_border_radius',
 					[
-						'label' => esc_html__( "Border Radius", 'elemental-addons' ),
+						'label' => esc_html__( "Border Radius", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::DIMENSIONS,
 						'size_units' => [ 'px', '%', 'em' ],
 						'selectors' => [
@@ -407,14 +410,14 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 					\Elementor\Group_Control_Border::get_type(),
 					[
 						'name' => 'filter_border',
-						'label' => esc_html__( 'Border', 'elemental-addons' ),
+						'label' => esc_html__( 'Border', 'elemental-addons-for-elementor' ),
 						'selector' => '{{WRAPPER}} .isotope-layout-filter a',
 					]
 				);
 				$control_object->add_control(
 					'filter_border_theme_colored',
 					[
-						'label' => esc_html__( "Border Theme Colored", 'elemental-addons' ),
+						'label' => esc_html__( "Border Theme Colored", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::SELECT,
 						'options' => elemental_addons_theme_color_list(),
 						'default' => '',
@@ -429,20 +432,20 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->start_controls_tab(
 					'filter_hover',
 					[
-						'label' => esc_html__('Hover', 'elemental-addons'),
+						'label' => esc_html__('Hover', 'elemental-addons-for-elementor'),
 					]
 				);
 				$control_object->add_control(
 					'filter_bg_color_options_hover',
 					[
-						'label' => esc_html__( 'Background Color Options', 'elemental-addons' ),
+						'label' => esc_html__( 'Background Color Options', 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::HEADING,
 					]
 				);
 				$control_object->add_control(
 					'filter_custom_bg_color_hover',
 					[
-						'label' => esc_html__( "Filter Custom BG Color", 'elemental-addons' ),
+						'label' => esc_html__( "Filter Custom BG Color", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::COLOR,
 						'selectors' => [
 							'{{WRAPPER}} .isotope-layout-filter a:hover' => 'background-color: {{VALUE}};',
@@ -452,7 +455,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_bg_theme_colored_hover',
 					[
-						'label' => esc_html__( "BG Theme Colored", 'elemental-addons' ),
+						'label' => esc_html__( "BG Theme Colored", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::SELECT,
 						'options' => elemental_addons_theme_color_list(),
 						'default' => '',
@@ -465,7 +468,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_text_options_hover',
 					[
-						'label' => esc_html__( 'Text Color Options', 'elemental-addons' ),
+						'label' => esc_html__( 'Text Color Options', 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::HEADING,
 						'separator' => 'before',
 					]
@@ -473,7 +476,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_text_color_hover',
 					[
-						'label' => esc_html__( "Text Color", 'elemental-addons' ),
+						'label' => esc_html__( "Text Color", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::COLOR,
 						'selectors' => [
 							'{{WRAPPER}} .isotope-layout-filter a:hover' => 'color: {{VALUE}};',
@@ -483,7 +486,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_theme_colored_hover',
 					[
-						'label' => esc_html__( "Text Theme Colored", 'elemental-addons' ),
+						'label' => esc_html__( "Text Theme Colored", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::SELECT,
 						'options' => elemental_addons_theme_color_list(),
 						'default' => '',
@@ -495,7 +498,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_border_options_hover',
 					[
-						'label' => esc_html__( 'Border Options', 'elemental-addons' ),
+						'label' => esc_html__( 'Border Options', 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::HEADING,
 						'separator' => 'before',
 					]
@@ -504,7 +507,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 					\Elementor\Group_Control_Box_Shadow::get_type(),
 					[
 						'name' => 'filter_box_shadow_hover',
-						'label' => esc_html__( 'Box Shadow', 'elemental-addons' ),
+						'label' => esc_html__( 'Box Shadow', 'elemental-addons-for-elementor' ),
 						'selector' => '{{WRAPPER}} .isotope-layout-filter a:hover',
 					]
 				);
@@ -512,14 +515,14 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 					\Elementor\Group_Control_Border::get_type(),
 					[
 						'name' => 'filter_border_hover',
-						'label' => esc_html__( 'Border', 'elemental-addons' ),
+						'label' => esc_html__( 'Border', 'elemental-addons-for-elementor' ),
 						'selector' => '{{WRAPPER}} .isotope-layout-filter a:hover',
 					]
 				);
 				$control_object->add_control(
 					'filter_border_theme_colored_hover',
 					[
-						'label' => esc_html__( "Border Theme Colored", 'elemental-addons' ),
+						'label' => esc_html__( "Border Theme Colored", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::SELECT,
 						'options' => elemental_addons_theme_color_list(),
 						'default' => '',
@@ -534,20 +537,20 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->start_controls_tab(
 					'filter_active',
 					[
-						'label' => esc_html__('Active', 'elemental-addons'),
+						'label' => esc_html__('Active', 'elemental-addons-for-elementor'),
 					]
 				);
 				$control_object->add_control(
 					'filter_bg_color_options_active',
 					[
-						'label' => esc_html__( 'Background Color Options', 'elemental-addons' ),
+						'label' => esc_html__( 'Background Color Options', 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::HEADING,
 					]
 				);
 				$control_object->add_control(
 					'filter_custom_bg_color_active',
 					[
-						'label' => esc_html__( "Filter Custom BG Color", 'elemental-addons' ),
+						'label' => esc_html__( "Filter Custom BG Color", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::COLOR,
 						'selectors' => [
 							'{{WRAPPER}} .isotope-layout-filter a.active' => 'background-color: {{VALUE}};',
@@ -557,7 +560,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_bg_theme_colored_active',
 					[
-						'label' => esc_html__( "BG Theme Colored", 'elemental-addons' ),
+						'label' => esc_html__( "BG Theme Colored", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::SELECT,
 						'options' => elemental_addons_theme_color_list(),
 						'default' => '',
@@ -570,7 +573,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_text_options_active',
 					[
-						'label' => esc_html__( 'Text Color Options', 'elemental-addons' ),
+						'label' => esc_html__( 'Text Color Options', 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::HEADING,
 						'separator' => 'before',
 					]
@@ -578,7 +581,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_text_color_active',
 					[
-						'label' => esc_html__( "Text Color", 'elemental-addons' ),
+						'label' => esc_html__( "Text Color", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::COLOR,
 						'selectors' => [
 							'{{WRAPPER}} .isotope-layout-filter a.active' => 'color: {{VALUE}};',
@@ -588,7 +591,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_theme_colored_active',
 					[
-						'label' => esc_html__( "Text Theme Colored", 'elemental-addons' ),
+						'label' => esc_html__( "Text Theme Colored", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::SELECT,
 						'options' => elemental_addons_theme_color_list(),
 						'default' => '',
@@ -600,7 +603,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 				$control_object->add_control(
 					'filter_border_options_active',
 					[
-						'label' => esc_html__( 'Border Options', 'elemental-addons' ),
+						'label' => esc_html__( 'Border Options', 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::HEADING,
 						'separator' => 'before',
 					]
@@ -609,7 +612,7 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 					\Elementor\Group_Control_Box_Shadow::get_type(),
 					[
 						'name' => 'filter_box_shadow_active',
-						'label' => esc_html__( 'Box Shadow', 'elemental-addons' ),
+						'label' => esc_html__( 'Box Shadow', 'elemental-addons-for-elementor' ),
 						'selector' => '{{WRAPPER}} .isotope-layout-filter a.active',
 					]
 				);
@@ -617,14 +620,14 @@ if(!function_exists('elemental_addons_get_cat_filter_arraylist')) {
 					\Elementor\Group_Control_Border::get_type(),
 					[
 						'name' => 'filter_border_active',
-						'label' => esc_html__( 'Border', 'elemental-addons' ),
+						'label' => esc_html__( 'Border', 'elemental-addons-for-elementor' ),
 						'selector' => '{{WRAPPER}} .isotope-layout-filter a.active',
 					]
 				);
 				$control_object->add_control(
 					'filter_border_theme_colored_active',
 					[
-						'label' => esc_html__( "Border Theme Colored", 'elemental-addons' ),
+						'label' => esc_html__( "Border Theme Colored", 'elemental-addons-for-elementor' ),
 						'type' => \Elementor\Controls_Manager::SELECT,
 						'options' => elemental_addons_theme_color_list(),
 						'default' => '',
@@ -667,13 +670,13 @@ if(!function_exists('elemental_addons_get_animation_type')) {
 	 */
 	function elemental_addons_get_animation_type() {
 		$array = array(
-			''  =>  esc_html__( 'None', 'elemental-addons' ),
-			'tm-animation-floating'  =>  esc_html__( 'Floating Animation', 'elemental-addons' ),
-			'tm-animation-slide-horizontal'  =>  esc_html__( 'Horizontal Slide Animation', 'elemental-addons' ),
-			'tm-animation-flicker'  =>  esc_html__( 'Flicker Animation', 'elemental-addons' ),
-			'tm-animation-spin'  =>  esc_html__( 'Spin Animation', 'elemental-addons' ),
-			'tm-animation-random-animation1'	=>	esc_html__( 'Random Animation 1', 'elemental-addons' ),
-			'tm-animation-random-animation2'	=>	esc_html__( 'Random Animation 2', 'elemental-addons' ),
+			''  =>  esc_html__( 'None', 'elemental-addons-for-elementor' ),
+			'tm-animation-floating'  =>  esc_html__( 'Floating Animation', 'elemental-addons-for-elementor' ),
+			'tm-animation-slide-horizontal'  =>  esc_html__( 'Horizontal Slide Animation', 'elemental-addons-for-elementor' ),
+			'tm-animation-flicker'  =>  esc_html__( 'Flicker Animation', 'elemental-addons-for-elementor' ),
+			'tm-animation-spin'  =>  esc_html__( 'Spin Animation', 'elemental-addons-for-elementor' ),
+			'tm-animation-random-animation1'	=>	esc_html__( 'Random Animation 1', 'elemental-addons-for-elementor' ),
+			'tm-animation-random-animation2'	=>	esc_html__( 'Random Animation 2', 'elemental-addons-for-elementor' ),
 		);
 		return $array;
 	}
@@ -686,15 +689,15 @@ if(!function_exists('elemental_addons_text_align_choose')) {
 	function elemental_addons_text_align_choose() {
 		$alignment_list = array(
 			'left' => [
-				'title' => esc_html__('Left', 'elemental-addons'),
+				'title' => esc_html__('Left', 'elemental-addons-for-elementor'),
 				'icon' => 'eicon-h-align-left',
 			],
 			'center' => [
-				'title' => esc_html__('Center', 'elemental-addons'),
+				'title' => esc_html__('Center', 'elemental-addons-for-elementor'),
 				'icon' => 'eicon-h-align-center',
 			],
 			'right' => [
-				'title' => esc_html__('Right', 'elemental-addons'),
+				'title' => esc_html__('Right', 'elemental-addons-for-elementor'),
 				'icon' => 'eicon-h-align-right',
 			],
 		);
@@ -740,7 +743,7 @@ if(!function_exists('elemental_addons_isotope_gutter_list_elementor')) {
 	 */
 	function elemental_addons_isotope_gutter_list_elementor() {
 		$gutter_list = array(
-			'gutter' 		=>  esc_html__( 'Default', 'elemental-addons' ),
+			'gutter' 		=>  esc_html__( 'Default', 'elemental-addons-for-elementor' ),
 			'gutter-0'		=>  '0',
 			'gutter-2'  	=>  '2px',
 			'gutter-5'  	=>  '5px',
@@ -764,13 +767,13 @@ if(!function_exists('elemental_addons_disply_type_list_elementor')) {
 	 */
 	function elemental_addons_disply_type_list_elementor() {
 		$list = array(
-			'flex' => esc_html__('Flex', 'elemental-addons'),
-			'block' => esc_html__('Block', 'elemental-addons'),
-			'inline' => esc_html__('Inline', 'elemental-addons'),
-			'inline-flex' => esc_html__('Inline Flex', 'elemental-addons'),
-			'inline-block' => esc_html__('Inline Block', 'elemental-addons'),
-			'inherit' => esc_html__('Inherit', 'elemental-addons'),
-			'initial' => esc_html__('Initial', 'elemental-addons'),
+			'flex' => esc_html__('Flex', 'elemental-addons-for-elementor'),
+			'block' => esc_html__('Block', 'elemental-addons-for-elementor'),
+			'inline' => esc_html__('Inline', 'elemental-addons-for-elementor'),
+			'inline-flex' => esc_html__('Inline Flex', 'elemental-addons-for-elementor'),
+			'inline-block' => esc_html__('Inline Block', 'elemental-addons-for-elementor'),
+			'inherit' => esc_html__('Inherit', 'elemental-addons-for-elementor'),
+			'initial' => esc_html__('Initial', 'elemental-addons-for-elementor'),
 		);
 		return $list;
 	}
@@ -784,13 +787,13 @@ if(!function_exists('elemental_addons_disply_flex_horizontal_align_elementor')) 
 	 */
 	function elemental_addons_disply_flex_horizontal_align_elementor() {
 		$list = array(
-			'' => esc_html__( 'Default', 'elemental-addons' ),
-			'flex-start' => esc_html__( 'Start', 'elemental-addons' ),
-			'center' => esc_html__( 'Center', 'elemental-addons' ),
-			'flex-end' => esc_html__( 'End', 'elemental-addons' ),
-			'space-between' => esc_html__( 'Space Between', 'elemental-addons' ),
-			'space-around' => esc_html__( 'Space Around', 'elemental-addons' ),
-			'space-evenly' => esc_html__( 'Space Evenly', 'elemental-addons' ),
+			'' => esc_html__( 'Default', 'elemental-addons-for-elementor' ),
+			'flex-start' => esc_html__( 'Start', 'elemental-addons-for-elementor' ),
+			'center' => esc_html__( 'Center', 'elemental-addons-for-elementor' ),
+			'flex-end' => esc_html__( 'End', 'elemental-addons-for-elementor' ),
+			'space-between' => esc_html__( 'Space Between', 'elemental-addons-for-elementor' ),
+			'space-around' => esc_html__( 'Space Around', 'elemental-addons-for-elementor' ),
+			'space-evenly' => esc_html__( 'Space Evenly', 'elemental-addons-for-elementor' ),
 		);
 		return $list;
 	}
@@ -804,10 +807,10 @@ if(!function_exists('elemental_addons_disply_flex_vertical_align_elementor')) {
 	 */
 	function elemental_addons_disply_flex_vertical_align_elementor() {
 		$list = array(
-			'' => esc_html__( 'Default', 'elemental-addons' ),
-			'flex-start' => esc_html__( 'Top', 'elemental-addons' ),
-			'center' => esc_html__( 'Middle', 'elemental-addons' ),
-			'flex-end' => esc_html__( 'Bottom', 'elemental-addons' ),
+			'' => esc_html__( 'Default', 'elemental-addons-for-elementor' ),
+			'flex-start' => esc_html__( 'Top', 'elemental-addons-for-elementor' ),
+			'center' => esc_html__( 'Middle', 'elemental-addons-for-elementor' ),
+			'flex-end' => esc_html__( 'Bottom', 'elemental-addons-for-elementor' ),
 		);
 		return $list;
 	}
@@ -821,11 +824,11 @@ if(!function_exists('elemental_addons_disply_flex_direction_elementor')) {
 	 */
 	function elemental_addons_disply_flex_direction_elementor() {
 		$list = array(
-			'' => esc_html__( 'Default', 'elemental-addons' ),
-			'row' => esc_html__( 'Displayed horizontally', 'elemental-addons' ),
-			'row-reverse' => esc_html__( 'Displayed horizontally but in reverse order', 'elemental-addons' ),
-			'column' => esc_html__( 'Displayed vertically, as a column', 'elemental-addons' ),
-			'column-reverse' => esc_html__( 'Displayed vertically but in reverse order', 'elemental-addons' ),
+			'' => esc_html__( 'Default', 'elemental-addons-for-elementor' ),
+			'row' => esc_html__( 'Displayed horizontally', 'elemental-addons-for-elementor' ),
+			'row-reverse' => esc_html__( 'Displayed horizontally but in reverse order', 'elemental-addons-for-elementor' ),
+			'column' => esc_html__( 'Displayed vertically, as a column', 'elemental-addons-for-elementor' ),
+			'column-reverse' => esc_html__( 'Displayed vertically but in reverse order', 'elemental-addons-for-elementor' ),
 		);
 		return $list;
 	}
@@ -839,21 +842,21 @@ if(!function_exists('elemental_addons_php_date_format')) {
 	 */
 	function elemental_addons_php_date_format( $type = 'day' ) {
 		$day_list = array(
-			'd' =>  esc_html__( 'The day of the month (from 01 to 31)', 'elemental-addons' ),
-			'D' =>  esc_html__( 'A textual representation of a day (three letters)', 'elemental-addons' ),
-			'j' =>  esc_html__( 'The day of the month without leading zeros', 'elemental-addons' ),
-			'l' =>  esc_html__( 'A full textual representation of a day', 'elemental-addons' ),
-			'w' =>  esc_html__( 'A numeric representation of the day (1 for Monday, 7 for Sunday)', 'elemental-addons' ),
+			'd' =>  esc_html__( 'The day of the month (from 01 to 31)', 'elemental-addons-for-elementor' ),
+			'D' =>  esc_html__( 'A textual representation of a day (three letters)', 'elemental-addons-for-elementor' ),
+			'j' =>  esc_html__( 'The day of the month without leading zeros', 'elemental-addons-for-elementor' ),
+			'l' =>  esc_html__( 'A full textual representation of a day', 'elemental-addons-for-elementor' ),
+			'w' =>  esc_html__( 'A numeric representation of the day (1 for Monday, 7 for Sunday)', 'elemental-addons-for-elementor' ),
 		);
 		$month_list = array(
-			'F' =>  esc_html__( 'A full textual representation of a month (January through December)', 'elemental-addons' ),
-			'm' =>  esc_html__( 'A numeric representation of a month (from 01 to 12)', 'elemental-addons' ),
-			'M' =>  esc_html__( 'A short textual representation of a month (three letters)', 'elemental-addons' ),
-			'n' =>  esc_html__( 'A numeric representation of a month, without leading zeros', 'elemental-addons' ),
+			'F' =>  esc_html__( 'A full textual representation of a month (January through December)', 'elemental-addons-for-elementor' ),
+			'm' =>  esc_html__( 'A numeric representation of a month (from 01 to 12)', 'elemental-addons-for-elementor' ),
+			'M' =>  esc_html__( 'A short textual representation of a month (three letters)', 'elemental-addons-for-elementor' ),
+			'n' =>  esc_html__( 'A numeric representation of a month, without leading zeros', 'elemental-addons-for-elementor' ),
 		);
 		$year_list = array(
-			'Y' =>  esc_html__( 'A four digit representation of a year', 'elemental-addons' ),
-			'y' =>  esc_html__( 'A two digit representation of a year', 'elemental-addons' ),
+			'Y' =>  esc_html__( 'A four digit representation of a year', 'elemental-addons-for-elementor' ),
+			'y' =>  esc_html__( 'A two digit representation of a year', 'elemental-addons-for-elementor' ),
 		);
 
 
@@ -1032,7 +1035,7 @@ if ( ! function_exists( 'elemental_addons_no_posts_match_criteria_text' ) ) {
 	 * Return no posts matched your criteria text
 	 */
 	function elemental_addons_no_posts_match_criteria_text() {
-		return '<p>' . esc_html_e( 'Sorry, no posts matched your criteria.', 'elemental-addons' ) . '</p>';
+		return '<p>' . esc_html_e( 'Sorry, no posts matched your criteria.', 'elemental-addons-for-elementor' ) . '</p>';
 	}
 }
 

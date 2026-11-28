@@ -1,4 +1,8 @@
-<?php $settings['settings'] = $settings; ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+ $settings['settings'] = $settings; ?>
 <?php
 	wp_enqueue_style( 'swiper' );
 	wp_enqueue_script( 'swiper' );
@@ -6,7 +10,7 @@
 	$swiper_slide_data_info = elemental_addons_swiper_data_params( $settings );
 ?>
 <?php if ( $testimonial_items_array ) : ?>
-	<div id="<?php echo esc_attr( $holder_id ) ?>" class="tm-sc-testimonials testimonial-item tm-testimonial-single-carousel" <?php echo html_entity_decode( esc_attr( implode(' ', $swiper_slide_data_info) ) ) ?>>
+	<div id="<?php echo esc_attr( $holder_id ) ?>" class="tm-sc-testimonials testimonial-item tm-testimonial-single-carousel" <?php echo wp_kses( implode( ' ', $swiper_slide_data_info ), array() ) ?>>
 
 		<!-- Testimonial Slider -->
 		<div class="swiper-container-inner swiper-content-container-inner">
@@ -29,7 +33,7 @@
 							$animation_delay = $testimonial_item['wow_animation_delay'] . 'ms';
 						}
 					?>
-					<div class="swiper-slide elementor-repeater-item-<?php echo $testimonial_item['_id']; ?> <?php echo esc_attr($animation);?>" data-wow-delay="<?php echo esc_attr($animation_delay);?>">
+					<div class="swiper-slide elementor-repeater-item-<?php echo esc_attr( $testimonial_item['_id'] ); ?> <?php echo esc_attr($animation);?>" data-wow-delay="<?php echo esc_attr($animation_delay);?>">
 						<div class="testimonial-item testimonial-block-five swiper-slide">
 							<div class="info-box">
 							<div class="quote-icon">

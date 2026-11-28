@@ -1,4 +1,8 @@
-<?php if ( $settings['show_author_position'] == 'yes' ) { ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+ if ( $settings['show_author_position'] == 'yes' ) { ?>
 	<?php if( !empty( $position ) ) : ?>
 	<<?php echo esc_attr( $position_tag );?> class="testimonial-designation">
 		<?php if( !empty( $url ) ): ?>

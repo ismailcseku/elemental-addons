@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!-- Gallery Block Style3 -->
 <div class="tm-image-gallery tm-gallery-item-currenty-style3">
 	<div class="inner-box">

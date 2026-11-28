@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 	// Link only when a real URL is set (blank / # = no link).
 	$feature_link = ( isset( $feature_link ) && is_array( $feature_link ) ) ? $feature_link : array();
 	$raw_url      = isset( $feature_link['url'] ) ? trim( (string) $feature_link['url'] ) : '';

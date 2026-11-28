@@ -1,4 +1,8 @@
-<?php $settings['settings'] = $settings; ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+ $settings['settings'] = $settings; ?>
 <?php
 	wp_enqueue_style( 'swiper' );
 	wp_enqueue_script( 'swiper' );
@@ -6,7 +10,7 @@
 	$swiper_slide_data_info = elemental_addons_swiper_data_params( $settings );
 ?>
 <?php if ( $team_items_array ) : ?>
-	<div id="<?php echo esc_attr( $holder_id ) ?>" class="tm-sc-team tm-team-carousel tm-swiper-container" <?php echo html_entity_decode( esc_attr( implode(' ', $swiper_slide_data_info) ) ) ?>>
+	<div id="<?php echo esc_attr( $holder_id ) ?>" class="tm-sc-team tm-team-carousel tm-swiper-container" <?php echo wp_kses( implode( ' ', $swiper_slide_data_info ), array() ) ?>>
 		<div class="swiper-container-inner">
 			<div class="swiper-wrapper">
 				<!-- the loop -->

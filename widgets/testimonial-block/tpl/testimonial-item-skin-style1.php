@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!-- Testimonial Block Style1-->
 <?php
 $testimonial_item['settings'] = $settings;
@@ -16,7 +21,7 @@ $testimonial_item['title_tag'] = $title_tag;
 		<?php elseif ( !empty( $settings['icon_type'] ) && $settings['icon_type'] == 'icon' && !empty( $settings['icon'] ) && !empty( $settings['icon']['value'] ) ) : ?>
 			<?php \Elementor\Icons_Manager::render_icon( $settings['icon'], [ 'aria-hidden' => 'true' , 'class' => 'icon' ] ); ?>
 		<?php else : ?>
-			<img src="<?php echo esc_url( ELEMENTAL_ADDONS_ASSETS_URI . '/images/icons/quote.png' ); ?>" alt="<?php esc_attr_e( 'Quote Icon', 'elemental-addons' ); ?>">
+			<img src="<?php echo esc_url( ELEMENTAL_ADDONS_ASSETS_URI . '/images/icons/quote.png' ); ?>" alt="<?php esc_attr_e( 'Quote Icon', 'elemental-addons-for-elementor' ); ?>">
 		<?php endif; ?>
 	</div>
 	<p class="author-text">

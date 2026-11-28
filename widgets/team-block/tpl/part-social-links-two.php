@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
     $social_links = array();
     if(isset($facebook) && !empty($facebook)) {
         $social_links['facebook'] = $facebook;

@@ -1,4 +1,8 @@
-<?php $settings['settings'] = $settings; ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+ $settings['settings'] = $settings; ?>
 <?php if ( $service_items_array ) : ?>
 	<div class="tm-sc-service tm-service-basic">
 		<!-- Isotope Gallery Grid -->

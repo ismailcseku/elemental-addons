@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 use Elementor\Controls_Manager;
 
 if(!function_exists('elemental_addons_get_cpt_shortcode_template_part')) {
@@ -171,7 +174,7 @@ if ( ! function_exists( 'elemental_addons_elementor_grid_responsive_columns' ) )
     function elemental_addons_elementor_grid_responsive_columns( $control_object ) {
 			$control_object->add_responsive_control(
 				'responsive_columns', [
-					'label' => esc_html__( "Responsive Columns Layout", 'elemental-addons' ),
+					'label' => esc_html__( "Responsive Columns Layout", 'elemental-addons-for-elementor' ),
 					'type' => \Elementor\Controls_Manager::SELECT,
 					'options' => [
 						'100'  	=>  '1',

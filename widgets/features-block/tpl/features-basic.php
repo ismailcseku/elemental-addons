@@ -1,4 +1,8 @@
-<?php $settings['settings'] = $settings; ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+ $settings['settings'] = $settings; ?>
 <?php if ( $features_items_array ) : ?>
 	<div class="tm-sc-features tm-features-basic">
 		<!-- Isotope Gallery Grid -->

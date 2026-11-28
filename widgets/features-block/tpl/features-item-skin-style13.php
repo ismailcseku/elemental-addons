@@ -1,4 +1,8 @@
-<?php $features_item['settings'] = $settings; ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+ $features_item['settings'] = $settings; ?>
 <?php
 $features_item['title_tag'] = $title_tag;
 $features_item['subtitle_tag'] = $subtitle_tag;
@@ -8,7 +12,7 @@ $url = ( $features_link && $features_link['url'] ) ? $features_link['url'] : '';
 ?>
 <div class="features-block features-block-style13">
   <div class="inner-box">
-    <div class="count"><?php echo $features_item['count']; ?></div>
+    <div class="count"><?php echo esc_html( $features_item['count'] ); ?></div>
     <div class="icon">
       <?php elemental_addons_get_shortcode_template_part( 'icon-type', $features_item['icon_type'], 'features-block/tpl', $features_item, false );?>
     </div>

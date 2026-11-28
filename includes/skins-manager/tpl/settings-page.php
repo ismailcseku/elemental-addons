@@ -15,22 +15,22 @@ $elemental_counts   = $manager->get_counts();
 ?>
 <div class="wrap elemental-skins-manager">
 
-	<h1 class="wp-heading-inline"><?php esc_html_e( 'Skins Manager', 'elemental-addons' ); ?></h1>
+	<h1 class="wp-heading-inline"><?php esc_html_e( 'Skins Manager', 'elemental-addons-for-elementor' ); ?></h1>
 
 	<?php if ( ! empty( $_GET['elemental-skins-updated'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended ?>
 		<div class="notice notice-success is-dismissible">
-			<p><?php esc_html_e( 'Skin settings saved. The Elementor cache has been cleared.', 'elemental-addons' ); ?></p>
+			<p><?php esc_html_e( 'Skin settings saved. The Elementor cache has been cleared.', 'elemental-addons-for-elementor' ); ?></p>
 		</div>
 	<?php endif; ?>
 
 	<p class="elemental-skins-manager__intro">
-		<?php esc_html_e( 'Choose which design skins appear in Elementor. Disable unused skins to keep the editor lighter. Click a card to select or deselect it.', 'elemental-addons' ); ?>
+		<?php esc_html_e( 'Choose which design skins appear in Elementor. Disable unused skins to keep the editor lighter. Click a card to select or deselect it.', 'elemental-addons-for-elementor' ); ?>
 	</p>
 
 	<div class="notice notice-warning inline elemental-skins-manager__warning">
 		<p>
-			<strong><?php esc_html_e( 'Important:', 'elemental-addons' ); ?></strong>
-			<?php esc_html_e( 'If a skin is already used on a page and you disable it, Elementor will fall back to the default layout for that widget until you enable the skin again.', 'elemental-addons' ); ?>
+			<strong><?php esc_html_e( 'Important:', 'elemental-addons-for-elementor' ); ?></strong>
+			<?php esc_html_e( 'If a skin is already used on a page and you disable it, Elementor will fall back to the default layout for that widget until you enable the skin again.', 'elemental-addons-for-elementor' ); ?>
 		</p>
 	</div>
 
@@ -39,12 +39,12 @@ $elemental_counts   = $manager->get_counts();
 		<?php wp_nonce_field( Elemental_Addons_Skins_Manager::NONCE_ACTION ); ?>
 
 		<div class="elemental-skins-manager__toolbar">
-			<input type="search" id="elemental-skins-search" class="elemental-skins-manager__search" placeholder="<?php esc_attr_e( 'Search skins or widgets…', 'elemental-addons' ); ?>" />
+			<input type="search" id="elemental-skins-search" class="elemental-skins-manager__search" placeholder="<?php esc_attr_e( 'Search skins or widgets…', 'elemental-addons-for-elementor' ); ?>" />
 
 			<div class="elemental-skins-manager__bulk">
-				<button type="button" class="button" data-elemental-bulk="recommended"><?php esc_html_e( 'Use Recommended', 'elemental-addons' ); ?></button>
-				<button type="button" class="button" data-elemental-bulk="enable"><?php esc_html_e( 'Enable All', 'elemental-addons' ); ?></button>
-				<button type="button" class="button" data-elemental-bulk="disable"><?php esc_html_e( 'Disable All', 'elemental-addons' ); ?></button>
+				<button type="button" class="button" data-elemental-bulk="recommended"><?php esc_html_e( 'Use Recommended', 'elemental-addons-for-elementor' ); ?></button>
+				<button type="button" class="button" data-elemental-bulk="enable"><?php esc_html_e( 'Enable All', 'elemental-addons-for-elementor' ); ?></button>
+				<button type="button" class="button" data-elemental-bulk="disable"><?php esc_html_e( 'Disable All', 'elemental-addons-for-elementor' ); ?></button>
 			</div>
 
 			<span class="elemental-skins-manager__count">
@@ -52,7 +52,7 @@ $elemental_counts   = $manager->get_counts();
 				<?php
 				printf(
 					/* translators: %s: total number of skins. */
-					esc_html__( 'of %s skins enabled', 'elemental-addons' ),
+					esc_html__( 'of %s skins enabled', 'elemental-addons-for-elementor' ),
 					'<strong>' . esc_html( (string) $elemental_counts['total'] ) . '</strong>'
 				);
 				?>
@@ -74,8 +74,8 @@ $elemental_counts   = $manager->get_counts();
 						<p class="elemental-skins-group__desc"><?php echo esc_html( $elemental_widget_slug ); ?></p>
 					</div>
 					<div class="elemental-skins-group__actions">
-						<button type="button" class="button button-small" data-elemental-group-bulk="enable"><?php esc_html_e( 'Enable All', 'elemental-addons' ); ?></button>
-						<button type="button" class="button button-small" data-elemental-group-bulk="disable"><?php esc_html_e( 'Disable All', 'elemental-addons' ); ?></button>
+						<button type="button" class="button button-small" data-elemental-group-bulk="enable"><?php esc_html_e( 'Enable All', 'elemental-addons-for-elementor' ); ?></button>
+						<button type="button" class="button button-small" data-elemental-group-bulk="disable"><?php esc_html_e( 'Disable All', 'elemental-addons-for-elementor' ); ?></button>
 					</div>
 				</div>
 
@@ -107,7 +107,7 @@ $elemental_counts   = $manager->get_counts();
 									<span class="elemental-skins-card__title">
 										<?php echo esc_html( $label ); ?>
 										<?php if ( ! $recommended ) : ?>
-											<span class="elemental-skins-card__badge"><?php esc_html_e( 'extra', 'elemental-addons' ); ?></span>
+											<span class="elemental-skins-card__badge"><?php esc_html_e( 'extra', 'elemental-addons-for-elementor' ); ?></span>
 										<?php endif; ?>
 									</span>
 									<span class="elemental-skins-card__slug"><?php echo esc_html( $elemental_skin_id ); ?></span>
@@ -125,12 +125,12 @@ $elemental_counts   = $manager->get_counts();
 					<?php endforeach; ?>
 				</ul>
 
-				<p class="elemental-skins-group__empty" hidden><?php esc_html_e( 'No skins match your search.', 'elemental-addons' ); ?></p>
+				<p class="elemental-skins-group__empty" hidden><?php esc_html_e( 'No skins match your search.', 'elemental-addons-for-elementor' ); ?></p>
 			</div>
 		<?php endforeach; ?>
 
 		<p class="elemental-skins-manager__submit">
-			<?php submit_button( esc_html__( 'Save Changes', 'elemental-addons' ), 'primary large', 'submit', false ); ?>
+			<?php submit_button( esc_html__( 'Save Changes', 'elemental-addons-for-elementor' ), 'primary large', 'submit', false ); ?>
 		</p>
 	</form>
 </div>

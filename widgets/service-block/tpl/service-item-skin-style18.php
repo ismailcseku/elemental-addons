@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!-- Service Block Style1-->
 <?php
 $service_item['settings'] = $settings;
@@ -22,7 +27,7 @@ $url = ( $feature_link && $feature_link['url'] ) ? $feature_link['url'] : '';
       </div>
     </div>
     <?php if ( $show_view_details_button == 'yes' ) : ?>
-    <a class="btn-more" href="<?php echo esc_url( $url );?>"<?php echo $target;?>>
+    <a class="btn-more" href="<?php echo esc_url( $url );?>"<?php if ( $target ) { echo ' target="_blank"'; } ?>>
       <span class="btn-title"><?php echo esc_html( $settings['view_details_button_text'] ); ?></span>
       <span class="line"></span>
       <span class="arrow"><i class="ei ei-arrow-right"></i></span>

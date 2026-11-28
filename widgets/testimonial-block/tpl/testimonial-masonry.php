@@ -1,4 +1,8 @@
-<?php $settings['settings'] = $settings; ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+ $settings['settings'] = $settings; ?>
 <?php if ( $testimonial_items_array ) : ?>
 	<div class="tm-testimonial-masonry tm-sc-testimonials">
 		<!-- Isotope Gallery Grid -->

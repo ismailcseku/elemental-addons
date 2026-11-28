@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 	$image_alt = get_post_meta($feature_image['id'], '_wp_attachment_image_alt', TRUE);
 ?>
 

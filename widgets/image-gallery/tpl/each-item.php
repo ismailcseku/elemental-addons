@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <div class="tm-image-gallery tm-gallery-item-default">
 	<div class="tm-gallery-inner">
 		<?php

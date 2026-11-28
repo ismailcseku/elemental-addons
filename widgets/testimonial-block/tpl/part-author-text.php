@@ -1,1 +1,5 @@
-<?php echo wp_kses( $content, 'post' ); ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+ echo wp_kses( $content, 'post' ); ?>

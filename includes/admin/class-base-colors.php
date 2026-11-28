@@ -310,8 +310,8 @@ if ( ! class_exists( 'Elemental_Addons_Base_Colors' ) ) {
 			}
 			add_submenu_page(
 				Elemental_Addons_Admin::MENU_SLUG,
-				esc_html__( 'Base default colors', 'elemental-addons' ),
-				esc_html__( 'Base default colors', 'elemental-addons' ),
+				esc_html__( 'Base default colors', 'elemental-addons-for-elementor' ),
+				esc_html__( 'Base default colors', 'elemental-addons-for-elementor' ),
 				'manage_options',
 				self::SLUG,
 				array( __CLASS__, 'render_page' )
@@ -400,40 +400,40 @@ if ( ! class_exists( 'Elemental_Addons_Base_Colors' ) ) {
 			add_settings_error(
 				'elemental_addons_base_colors',
 				'elemental_addons_base_colors_saved',
-				esc_html__( 'Base default colors saved.', 'elemental-addons' ),
+				esc_html__( 'Base default colors saved.', 'elemental-addons-for-elementor' ),
 				'success'
 			);
 		}
 
 		public static function render_page() {
 			if ( ! current_user_can( 'manage_options' ) ) {
-				wp_die( esc_html__( 'You are not allowed to access this page.', 'elemental-addons' ) );
+				wp_die( esc_html__( 'You are not allowed to access this page.', 'elemental-addons-for-elementor' ) );
 			}
 
 			$settings = self::get_settings();
 			$globals  = self::get_elementor_global_colors();
 			$labels   = array(
-				'color1' => esc_html__( 'Theme Color 1', 'elemental-addons' ),
-				'color2' => esc_html__( 'Theme Color 2', 'elemental-addons' ),
-				'color3' => esc_html__( 'Theme Color 3', 'elemental-addons' ),
-				'color4' => esc_html__( 'Theme Color 4', 'elemental-addons' ),
+				'color1' => esc_html__( 'Theme Color 1', 'elemental-addons-for-elementor' ),
+				'color2' => esc_html__( 'Theme Color 2', 'elemental-addons-for-elementor' ),
+				'color3' => esc_html__( 'Theme Color 3', 'elemental-addons-for-elementor' ),
+				'color4' => esc_html__( 'Theme Color 4', 'elemental-addons-for-elementor' ),
 			);
 			$hints    = array(
-				'color1' => esc_html__( 'Primary accent (buttons, social backgrounds, highlights).', 'elemental-addons' ),
-				'color2' => esc_html__( 'Secondary / dark accent.', 'elemental-addons' ),
-				'color3' => esc_html__( 'Tertiary accent (icons, share, secondary highlights).', 'elemental-addons' ),
-				'color4' => esc_html__( 'Quaternary accent.', 'elemental-addons' ),
+				'color1' => esc_html__( 'Primary accent (buttons, social backgrounds, highlights).', 'elemental-addons-for-elementor' ),
+				'color2' => esc_html__( 'Secondary / dark accent.', 'elemental-addons-for-elementor' ),
+				'color3' => esc_html__( 'Tertiary accent (icons, share, secondary highlights).', 'elemental-addons-for-elementor' ),
+				'color4' => esc_html__( 'Quaternary accent.', 'elemental-addons-for-elementor' ),
 			);
 			?>
 			<div class="wrap elemental-base-colors">
-				<h1><?php esc_html_e( 'Base default colors', 'elemental-addons' ); ?></h1>
+				<h1><?php esc_html_e( 'Base default colors', 'elemental-addons-for-elementor' ); ?></h1>
 				<p class="elemental-base-colors__intro">
-					<?php esc_html_e( 'These colors set the CSS variables used across Elemental Addons skins (--theme-color1 through --theme-color4). Choose an Elementor Global Color to stay in sync with Site Settings, or pick a custom hex.', 'elemental-addons' ); ?>
+					<?php esc_html_e( 'These colors set the CSS variables used across Elemental Addons skins (--theme-color1 through --theme-color4). Choose an Elementor Global Color to stay in sync with Site Settings, or pick a custom hex.', 'elemental-addons-for-elementor' ); ?>
 				</p>
 
 				<?php if ( empty( $globals ) ) : ?>
 					<div class="notice notice-warning inline">
-						<p><?php esc_html_e( 'Elementor Global Colors were not found. You can still use custom colors. Open Elementor → Site Settings → Global Colors after Elementor is active to link them here.', 'elemental-addons' ); ?></p>
+						<p><?php esc_html_e( 'Elementor Global Colors were not found. You can still use custom colors. Open Elementor → Site Settings → Global Colors after Elementor is active to link them here.', 'elemental-addons-for-elementor' ); ?></p>
 					</div>
 				<?php endif; ?>
 
@@ -455,28 +455,28 @@ if ( ! class_exists( 'Elemental_Addons_Base_Colors' ) ) {
 									<span><?php echo esc_html( $label ); ?></span>
 								</label>
 
-								<p class="elemental-base-colors__field-label"><?php esc_html_e( 'Color source', 'elemental-addons' ); ?></p>
+								<p class="elemental-base-colors__field-label"><?php esc_html_e( 'Color source', 'elemental-addons-for-elementor' ); ?></p>
 								<select
 									class="elemental-base-colors__source"
 									id="<?php echo esc_attr( $key ); ?>_source"
 									name="<?php echo esc_attr( $key ); ?>_source"
 									data-source-select
 								>
-									<option value="custom" <?php selected( $source_val, 'custom' ); ?>><?php esc_html_e( 'Custom color', 'elemental-addons' ); ?></option>
+									<option value="custom" <?php selected( $source_val, 'custom' ); ?>><?php esc_html_e( 'Custom color', 'elemental-addons-for-elementor' ); ?></option>
 									<option value="global" <?php selected( $source_val, 'global' ); ?> <?php disabled( empty( $globals ) ); ?>>
-										<?php esc_html_e( 'Elementor Global Color', 'elemental-addons' ); ?>
+										<?php esc_html_e( 'Elementor Global Color', 'elemental-addons-for-elementor' ); ?>
 									</option>
 								</select>
 
 								<div class="elemental-base-colors__global-wrap" data-global-wrap <?php echo $is_global ? '' : 'hidden'; ?>>
-									<p class="elemental-base-colors__field-label"><?php esc_html_e( 'Global color', 'elemental-addons' ); ?></p>
+									<p class="elemental-base-colors__field-label"><?php esc_html_e( 'Global color', 'elemental-addons-for-elementor' ); ?></p>
 									<select
 										class="elemental-base-colors__global"
 										id="<?php echo esc_attr( $key ); ?>_global_id"
 										name="<?php echo esc_attr( $key ); ?>_global_id"
 										data-global-select
 									>
-										<option value=""><?php esc_html_e( '— Select —', 'elemental-addons' ); ?></option>
+										<option value=""><?php esc_html_e( '— Select —', 'elemental-addons-for-elementor' ); ?></option>
 										<?php foreach ( $globals as $g ) : ?>
 											<option
 												value="<?php echo esc_attr( $g['id'] ); ?>"
@@ -493,7 +493,7 @@ if ( ! class_exists( 'Elemental_Addons_Base_Colors' ) ) {
 								</div>
 
 								<div class="elemental-base-colors__custom-wrap" data-custom-wrap <?php echo $is_global ? 'hidden' : ''; ?>>
-									<p class="elemental-base-colors__field-label"><?php esc_html_e( 'Custom hex', 'elemental-addons' ); ?></p>
+									<p class="elemental-base-colors__field-label"><?php esc_html_e( 'Custom hex', 'elemental-addons-for-elementor' ); ?></p>
 									<input
 										type="text"
 										class="elemental-base-color-field"
@@ -513,7 +513,7 @@ if ( ! class_exists( 'Elemental_Addons_Base_Colors' ) ) {
 
 					<p class="submit">
 						<button type="submit" name="elemental_addons_base_colors_submit" class="button button-primary" value="1">
-							<?php esc_html_e( 'Save colors', 'elemental-addons' ); ?>
+							<?php esc_html_e( 'Save colors', 'elemental-addons-for-elementor' ); ?>
 						</button>
 					</p>
 				</form>

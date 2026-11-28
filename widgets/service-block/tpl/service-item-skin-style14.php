@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!-- Service Block Style1-->
 <?php $service_item['settings'] = $settings; ?>
 <?php

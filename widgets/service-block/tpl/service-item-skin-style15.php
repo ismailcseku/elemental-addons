@@ -1,3 +1,8 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!-- Service Block Style1-->
 <?php
 $service_item['settings'] = $settings;
@@ -36,7 +41,7 @@ $url = ( $feature_link && $feature_link['url'] ) ? $feature_link['url'] : '';
 			<div class="content-2">
 			  <?php elemental_addons_get_shortcode_template_part( 'part-content', null, 'service-block/tpl', $service_item, false );?>
 			  <?php if ( $show_view_details_button == 'yes' ) : ?>
-				<a href="<?php echo esc_url( $url );?>" class="link-btn"<?php echo $target;?>>
+				<a href="<?php echo esc_url( $url );?>" class="link-btn"<?php if ( $target ) { echo ' target="_blank"'; } ?>>
 				  <?php echo esc_html( $view_details_button_text  ); ?> <i class="ei ei-arrow-right"></i>
 				</a>
 			  <?php endif; ?>

@@ -19,7 +19,7 @@ class Skin_Accordion_Classic extends Elementor_Skin_Base {
 
 
 	public function get_title() {
-		return __( 'Skin Classic', 'elemental-addons' );
+		return __( 'Skin Classic', 'elemental-addons-for-elementor' );
 	}
 
 
@@ -45,7 +45,7 @@ class Skin_Accordion_Classic extends Elementor_Skin_Base {
 		<div id="<?php echo esc_attr( $settings['holder_id'] ) ?>" class="<?php if( !empty($classes) ) echo esc_attr(implode(' ', $classes)); ?>">
 	<?php
 		if ( $settings['accordion_items'] ) {
-			$rand = rand(10,100);
+			$rand = wp_rand(10,100);
 			$i=1;
 			foreach (  $settings['accordion_items'] as $item ) {
 				$item['rand'] = $rand.''.$i;

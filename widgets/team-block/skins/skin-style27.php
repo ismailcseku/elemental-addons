@@ -10,7 +10,7 @@ class Skin_Style27 extends Elementor_Skin_Base {
 		add_action( 'elementor/element/tm-ele-team-block/tm_general/after_section_end', [ $this, 'register_layout_controls' ] );
 	}
 	public function get_id() { return 'skin-style27'; }
-	public function get_title() { return __( 'Skin Style27', 'elemental-addons' ); }
+	public function get_title() { return __( 'Skin Style27', 'elemental-addons-for-elementor' ); }
 	public function register_layout_controls( Widget_Base $widget ) { $this->parent = $widget; }
 	public function render() {
 		elemental_addons_enqueue_font_awesome();

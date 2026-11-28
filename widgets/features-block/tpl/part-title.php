@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 	//link url
 	$target = ( $features_link && $features_link['is_external'] ) ? ' target="_blank"' : '';
 	$url = ( $features_link && $features_link['url'] ) ? $features_link['url'] : '';

@@ -1,4 +1,8 @@
-<?php if ( $settings['show_rating'] == 'yes' ) { ?>
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+ if ( $settings['show_rating'] == 'yes' ) { ?>
 <?php
 	$rating = $rating['size'];
 	if( is_numeric( $rating ) && $rating > 0) {
