@@ -6,7 +6,6 @@
  * Version:           1.0.0
  * Requires at least: 6.2
  * Requires PHP:      7.4
- * Tested up to:      7.1
  * Requires Plugins:  elementor
  * Author:            KodeSolution
  * Author URI:        https://kodesolution.com
