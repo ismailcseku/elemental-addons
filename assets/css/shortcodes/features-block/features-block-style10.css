@@ -26,6 +26,8 @@
   }
 }
 
+[data-widget_type="tm-ele-features-block.default"] .feature-layout > *:last-child,
+[data-widget_type="tm-ele-features-block.default"] .isotope-item:last-child,
 [data-widget_type="tm-ele-features-block.skin-style10"] .feature-layout > *:last-child,
 [data-widget_type="tm-ele-features-block.skin-style10"] .isotope-item:last-child {
   margin-bottom: 0;

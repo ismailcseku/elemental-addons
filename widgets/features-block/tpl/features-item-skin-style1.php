@@ -1,17 +1,24 @@
-<?php $features_item['settings'] = $settings; ?>
+<!-- Features Block Style6 -->
 <?php
+$features_item['settings'] = $settings;
 $features_item['title_tag'] = $title_tag;
 $features_item['subtitle_tag'] = $subtitle_tag;
 $features_link = $features_item['features_link'];
 $target = ( $features_link && $features_link['is_external'] ) ? ' target="_blank"' : '';
 $url = ( $features_link && $features_link['url'] ) ? $features_link['url'] : '';
+
+//Bg Image
+$featured_image = $features_item['featured_image'];
+$featured_image_size = isset( $features_item['featured_image_size'] ) ? $features_item['featured_image_size'] : 'full';
+$image = ! empty( $featured_image['id'] ) ? wp_get_attachment_image_src( $featured_image['id'], $featured_image_size ) : null;
 ?>
 
-<!-- Service Block -->
-<div class="features-block features-block-style1">
-  <div class="inner-box">
-    <div class="icon-box">
-      <?php elemental_addons_get_shortcode_template_part( 'icon-type', $features_item['icon_type'], 'features-block/tpl', $features_item, false );?>
+<div class="features-block-style1" data-bg="<?php if( isset($image[0]) && !empty($image[0]) ) echo esc_url( $image[0] ); ?>">
+  <div class="inner-block">
+    <div class="icon-block">
+      <div class="icon">
+        <?php elemental_addons_get_shortcode_template_part( 'icon-type', $features_item['icon_type'], 'features-block/tpl', $features_item, false );?>
+      </div>
     </div>
     <div class="content-box">
       <?php elemental_addons_get_shortcode_template_part( 'part-title', null, 'features-block/tpl', $features_item, false );?>
@@ -19,14 +26,5 @@ $url = ( $features_link && $features_link['url'] ) ? $features_link['url'] : '';
         <?php elemental_addons_get_shortcode_template_part( 'part-content', null, 'features-block/tpl', $features_item, false );?>
       </div>
     </div>
-
-    <?php if ( $show_view_details_button == 'yes' ) : ?>
-    <div class="btn-box">
-      <a href="<?php echo esc_url( $url );?>" class="theme-btn btn-style-two">
-        <span class="btn-title"><?php echo esc_html( $settings['view_details_button_text']  ); ?></span> <i class="flaticon-common-arrow-right"></i>
-      </a>
-    </div>
-    <?php endif; ?>
-
   </div>
 </div>

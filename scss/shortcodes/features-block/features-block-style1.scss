@@ -1,196 +1,108 @@
 @import "../../bootstrap-loader";
+@import "features-common";
 
-.features-block-style1 {
-  .inner-box {
-    border: 1px solid rgba(17, 17, 17, 0.2);
-    border-radius: 0;
-    padding: 40px;
-    z-index: 1;
-    position: relative;
-    &:hover {
-      &:before {
-        transform-origin: bottom left;
-        transform: scale(1, 1);
-      }
-      .icon-box {
-        transform: scale(-1) rotate(180deg);
-        svg path {
-          fill: var(--theme-color-white);
-        }
-        i {
-          color: var(--theme-color-white);
-        }
-      }
-      .content-box {
-        .features-title {
-          color: var(--theme-color-white);
-        }
-        .features-details {
-          color: var(--theme-color-white);
-          border-color: var(--theme-color-white);
-          &:before {
-            background-color: var(--theme-color-white);
-          }
-        }
-      }
-      .theme-btn {
-        background-color: var(--theme-color-white);
-        color: var(--theme-color2);
-        &:hover {
-          color: var(--theme-color2);
-          .icon {
-            color: var(--theme-color2);
-          }
-        }
-        .icon {
-          color: var(--theme-color-white);
-        }
-      }
-    }
-    &:before {
-      content: "";
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      left: 0;
-      top: 0;
-      z-index: -1;
-      background-color: var(--theme-color1);
-      transform-origin: top right;
-      transform-origin: bottom right;
-      transform: scale(0, 1);
-      transition: -webkit-transform 500ms cubic-bezier(0.86, 0, 0.07, 1);
-      transition: transform 500ms cubic-bezier(0.86, 0, 0.07, 1);
-      transition: transform 500ms cubic-bezier(0.86, 0, 0.07, 1), -webkit-transform 500ms cubic-bezier(0.86, 0, 0.07, 1);
-      transition-timing-function: cubic-bezier(0.86, 0, 0.07, 1);
-    }
-    .content-box {
-      @include transition(all 300ms ease);
-      .features-title {
-        margin-bottom: 5px;
-        margin-top: 0;
-        @include transition(all 300ms ease);
-        a:hover {
-          color: #fff;
-        }
-      }
-      .features-details {
-        font-size: 18px;
-        margin-bottom: 30px;
-        position: relative;
-        @include transition(all 300ms ease);
-      }
-    }
-    .theme-btn {
-      display: inline-flex;
-      align-items: center;
+[data-widget_type="tm-ele-features-block.skin-style1"] {
+  .tm-features-basic {
+    background-size: cover;
+    border-radius: 23px;
+    min-height: 690px;
+    padding: 100px 0 6px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    .feature-layout {
+      display: grid;
       justify-content: center;
-      text-align: center;
-      white-space: nowrap;
-      margin-top: 5px;
-      gap: 14px;
-      z-index: 1;
-      width: 100%;
-      @include transition(all 300ms ease);
-      .btn-title {
-        position: relative;
-        display: flex;
-        align-items: center;
-        @include transition(all 300ms ease);
-      }
-    }
-    .btn-style-two {
-      background-color: transparent;
-      border: 1px solid rgba(17, 17, 17, 0.2);
-      padding: 9px 20px;
-      position: relative;
-      justify-content: space-between;
-      .icon {
-        font-size: 20px;
-        line-height: 1;
-        @include transition(all 300ms ease);
-      }
-      &:before {
-        position: absolute;
-        left: 0;
-        top: 0;
-        height: 100%;
-        width: 100%;
-        content: "";
-        background-color: rgba(241, 242, 235, 1);
-        border-radius: 0;
-        transform: scale(0, 1);
-        transform-origin: top right;
-        transition: -webkit-transform 500ms cubic-bezier(0.86, 0, 0.07, 1);
-        transition: transform 500ms cubic-bezier(0.86, 0, 0.07, 1);
-        transition: transform 500ms cubic-bezier(0.86, 0, 0.07, 1), -webkit-transform 500ms cubic-bezier(0.86, 0, 0.07, 1);
-        transition-timing-function: cubic-bezier(0.86, 0, 0.07, 1);
-        z-index: -1;
-        transform-origin: bottom right;
-      }
-      &:hover {
-        color: var(--theme-color4);
-        .icon {
-          color: var(--theme-color4);
-        }
-      }
-      &:hover:before {
-        transform: scale(1, 1);
-        transform-origin: bottom left;
-      }
-    }
-    .icon-box {
-      margin-bottom: 25px;
-      display: inline-block;
-      @include transition(all 300ms ease);
-      svg path {
-        @include transition(all 300ms ease);
-      }
-      i {
-        font-size: 80px;
-        line-height: 1;
-      }
+      grid-template-columns: auto auto auto;
+      max-width: 1320px;
+      gap: 24px;
     }
   }
 }
 
-.features-block-style1.active {
-  .inner-box {
-    &:before {
-      transform-origin: bottom left;
-      transform: scale(1, 1);
+.features-block-style1 {
+  .inner-block {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 27px 30px 28px;
+    gap: 20px;
+    position: relative;
+    display: flex;
+    z-index: 0;
+    @include media-breakpoint-down(sm) {
+      display: block;
     }
-    .icon-box {
-      transform: scale(-1) rotate(180deg);
-      svg path {
-        fill: var(--theme-color-white);
+    &:before {
+      background-color: var(--theme-color2);
+      border-radius: 20px;
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 0;
+      width: 100%;
+      z-index: -1;
+      @include transition(all 300ms ease);
+    }
+    &.active,
+    &:hover {
+      &:before {
+        height: 100%;
       }
-      i {
-        color: var(--theme-color-white);
+      .content-box {
+        .features-title {
+          color: var(--theme-color3-text-color);
+        }
+        .features-details {
+          color: #F4F8F1;
+        }
+      }
+      .icon-block {
+        background-color: var(--theme-color1);
+        i,
+        img {
+          animation: wobble 1.5s ease-in-out;
+        }
+      }
+    }
+    .icon-block {
+      background-color: #F4F8F1;
+      border-radius: 50%;
+      height: 60px;
+      line-height: 1;
+      width: 60px;
+      min-width: 60px;
+      font-size: 30px;
+      color: var(--theme-color2);
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1;
+      margin-bottom: 23px;
+      position: relative;
+      top: 5px;
+      @include transition(all 300ms ease);
+      .icon {
+        position: relative;
+        display: flex;
+        line-height: 1;
+      }
+      i,
+      img {
+        display: flex;
+        line-height: 1;
+        position: relative;
+        @include transition(all 300ms ease);
       }
     }
     .content-box {
       .features-title {
-        color: var(--theme-color-white);
+        margin-top: 0;
+        margin-bottom: 6px;
+        @include transition(all 300ms ease);
       }
       .features-details {
-        color: var(--theme-color-white);
-        border-color: var(--theme-color-white);
-        &:before {
-          background-color: var(--theme-color-white);
-        }
-      }
-    }
-    .theme-btn {
-      color: var(--theme-color-white);
-      &:hover {
-        color: var(--theme-color4);
-        .icon {
-          color: var(--theme-color4);
-        }
-      }
-      .icon {
-        color: var(--theme-color-white);
+        @include transition(all 300ms ease);
       }
     }
   }

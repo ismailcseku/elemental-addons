@@ -1070,7 +1070,7 @@ class TM_Elementor_FeaturesBlock extends Widget_Base {
 		$settings = $this->get_settings_for_display();
 
 		$direction_suffix = is_rtl() ? '.rtl' : '';
-		wp_enqueue_style( 'tm-features-block-style1', ELEMENTAL_ADDONS_ASSETS_URI . '/css/shortcodes/features-block/features-block-style1' . $direction_suffix . '.css' );
+		wp_enqueue_style( 'tm-features-block-style10', ELEMENTAL_ADDONS_ASSETS_URI . '/css/shortcodes/features-block/features-block-style10' . $direction_suffix . '.css', array(), ELEMENTAL_ADDONS_VERSION );
 
 		if( $settings['animate_icon_on_hover'] ) {
 			$classes[] = 'animate-hover animate-icon-'.$settings['animate_icon_on_hover'];
