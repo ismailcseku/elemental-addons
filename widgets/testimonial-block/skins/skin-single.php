@@ -23,7 +23,7 @@ class Skin_Single extends Elementor_Skin_Base {
 
 
 	public function get_title() {
-		return __( 'Skin Single Testimonial', 'elemental-addons-for-elementor' );
+		return __( 'Skin Single Testimonial', 'kodely-widgets-for-elementor' );
 	}
 
 
@@ -33,14 +33,14 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->start_controls_section(
 			'current_wrapper_styling',
 			[
-				'label' => esc_html__( 'Current Skin Styling', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Current Skin Styling', 'kodely-widgets-for-elementor' ),
 				'tab'   => \Elementor\Controls_Manager::TAB_STYLE,
 			]
 		);
 		$this->add_responsive_control(
 			'content_area_border_radius',
 			[
-				'label' => esc_html__( "Border Radius", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Border Radius", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -51,7 +51,7 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'content_margin',
 			[
-				'label' => esc_html__( 'Margin', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Margin', 'kodely-widgets-for-elementor' ),
 				'type' => Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -62,7 +62,7 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'content_padding',
 			[
-				'label' => esc_html__( 'Padding', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Padding', 'kodely-widgets-for-elementor' ),
 				'type' => Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -75,14 +75,14 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->start_controls_tab(
 			'tabs_current_theme_styling_normal1',
 			[
-				'label' => esc_html__('Normal', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Normal', 'kodely-widgets-for-elementor'),
 			]
 		);
 		// Background Color
 		$this->add_control(
 			'content_wrapper_color_options',
 			[
-				'label' => esc_html__( 'BG Color Options', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'BG Color Options', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 			]
 		);
@@ -90,7 +90,7 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'content_wrapper_custom_bg_color',
 			[
-				'label' => esc_html__( "Custom Background Color", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Custom Background Color", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .testimonial-item .inner-box' => 'background-color: {{VALUE}};'
@@ -101,7 +101,7 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'content_wrapper_theme_colored',
 			[
-				'label' => esc_html__( "Make BG Theme Colored", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Make BG Theme Colored", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => \elemental_addons_theme_color_list(),
 				'default' => '',
@@ -116,7 +116,7 @@ class Skin_Single extends Elementor_Skin_Base {
 			\Elementor\Group_Control_Border::get_type(),
 			[
 				'name' => 'content_area_normal_border',
-				'label' => esc_html__( 'Border', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Border', 'kodely-widgets-for-elementor' ),
 				'selector' => '{{WRAPPER}} .testimonial-item .inner-box',
 			]
 		);
@@ -124,7 +124,7 @@ class Skin_Single extends Elementor_Skin_Base {
 			\Elementor\Group_Control_Box_Shadow::get_type(),
 			[
 				'name' => 'content_area_normal_box_shadow',
-				'label' => esc_html__( 'Box Shadow', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Box Shadow', 'kodely-widgets-for-elementor' ),
 				'selector' => '{{WRAPPER}} .testimonial-item .inner-box',
 			]
 		);
@@ -134,21 +134,21 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->start_controls_tab(
 			'tabs_current_theme_styling_hover1',
 			[
-				'label' => esc_html__('Hover', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Hover', 'kodely-widgets-for-elementor'),
 			]
 		);
 		//Background Hover Color
 		$this->add_control(
 			'content_wrapper_color_options_hover',
 			[
-				'label' => esc_html__( 'BG Color Options (Hover)', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'BG Color Options (Hover)', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 			]
 		);
 		$this->add_responsive_control(
 			'content_wrapper_custom_bg_color_hover',
 			[
-				'label' => esc_html__( "Custom Background Color", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Custom Background Color", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .testimonial-item:hover .inner-box' => 'background-color: {{VALUE}};'
@@ -158,7 +158,7 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'content_wrapper_theme_colored_hover',
 			[
-				'label' => esc_html__( "Make BG Theme Colored", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Make BG Theme Colored", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => \elemental_addons_theme_color_list(),
 				'default' => '',
@@ -173,7 +173,7 @@ class Skin_Single extends Elementor_Skin_Base {
 			\Elementor\Group_Control_Border::get_type(),
 			[
 				'name' => 'content_area_hover_border',
-				'label' => esc_html__( 'Border', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Border', 'kodely-widgets-for-elementor' ),
 				'selector' => '{{WRAPPER}} .testimonial-item:hover .inner-box',
 			]
 		);
@@ -181,7 +181,7 @@ class Skin_Single extends Elementor_Skin_Base {
 			\Elementor\Group_Control_Box_Shadow::get_type(),
 			[
 				'name' => 'content_area_hover_box_shadow',
-				'label' => esc_html__( 'Box Shadow', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Box Shadow', 'kodely-widgets-for-elementor' ),
 				'selector' => '{{WRAPPER}} .testimonial-item:hover .inner-box',
 			]
 		);
@@ -195,7 +195,7 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->start_controls_section(
 			'content_quote_icon_styling',
 			[
-				'label' => esc_html__( 'Quote Icon Styling', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Quote Icon Styling', 'kodely-widgets-for-elementor' ),
 				'tab'   => \Elementor\Controls_Manager::TAB_STYLE,
 			]
 		);
@@ -204,13 +204,13 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->start_controls_tab(
 			'content_quote_icon_mormal_styling',
 			[
-				'label' => esc_html__('Normal', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Normal', 'kodely-widgets-for-elementor'),
 			]
 		);
 		$this->add_responsive_control(
 			'content_quote_icon_mormal_bg_color',
 			[
-				'label' => esc_html__( "Quote Icon Bg Color", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Quote Icon Bg Color", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .testimonial-item .inner-box .quote-icon .icon' => 'background-color: {{VALUE}};'
@@ -220,7 +220,7 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'content_quote_icon_mormal_bg_theme_colored',
 			[
-				'label' => esc_html__( "Quote Icon Bg Theme Colored", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Quote Icon Bg Theme Colored", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => \elemental_addons_theme_color_list(),
 				'default' => '',
@@ -232,7 +232,7 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'content_quote_icon_mormal_color',
 			[
-				'label' => esc_html__( "Quote Icon Color", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Quote Icon Color", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .testimonial-item .inner-box .quote-icon .icon' => 'color: {{VALUE}};'
@@ -242,7 +242,7 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'content_quote_icon_mormal_theme_colored',
 			[
-				'label' => esc_html__( "Quote Icon Theme Colored", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Quote Icon Theme Colored", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => \elemental_addons_theme_color_list(),
 				'default' => '',
@@ -257,21 +257,21 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->start_controls_tab(
 			'content_quote_icon_hover_styling',
 			[
-				'label' => esc_html__('Hover', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Hover', 'kodely-widgets-for-elementor'),
 			]
 		);
 		//Hover Color
 		$this->add_control(
 			'quote_icon_hover_styling',
 			[
-				'label' => esc_html__( 'Quote Icon Styling (Hover)', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Quote Icon Styling (Hover)', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 			]
 		);
 		$this->add_responsive_control(
 			'content_quote_icon_bg_hover_color',
 			[
-				'label' => esc_html__( "Quote Icon Bg Color (Hover)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Quote Icon Bg Color (Hover)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .testimonial-item:hover .inner-box .quote-icon .icon' => 'background-color: {{VALUE}};'
@@ -281,7 +281,7 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'content_quote_icon_hover_bg_theme_colored',
 			[
-				'label' => esc_html__( "Quote Icon Bg Theme Colored (Hover)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Quote Icon Bg Theme Colored (Hover)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => \elemental_addons_theme_color_list(),
 				'default' => '',
@@ -293,7 +293,7 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'content_quote_icon_hover_color',
 			[
-				'label' => esc_html__( "Quote Icon Color (Hover)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Quote Icon Color (Hover)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .testimonial-item:hover .inner-box .quote-icon .icon' => 'color: {{VALUE}};'
@@ -303,7 +303,7 @@ class Skin_Single extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'content_quote_icon_hover_theme_colored',
 			[
-				'label' => esc_html__( "Quote Icon Theme Colored (Hover)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Quote Icon Theme Colored (Hover)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => \elemental_addons_theme_color_list(),
 				'default' => '',

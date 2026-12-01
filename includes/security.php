@@ -44,6 +44,45 @@ if ( ! function_exists( 'elemental_addons_allowed_html' ) ) {
 				'xlink:href' => true,
 				'class'      => true,
 			),
+			'g'      => array(
+				'fill'  => true,
+				'class' => true,
+			),
+			'circle' => array(
+				'cx'    => true,
+				'cy'    => true,
+				'r'     => true,
+				'fill'  => true,
+				'class' => true,
+			),
+			'rect'   => array(
+				'x'      => true,
+				'y'      => true,
+				'width'  => true,
+				'height' => true,
+				'rx'     => true,
+				'ry'     => true,
+				'fill'   => true,
+				'class'  => true,
+			),
+			'polygon'  => array(
+				'points' => true,
+				'fill'   => true,
+				'class'  => true,
+			),
+			'polyline' => array(
+				'points' => true,
+				'fill'   => true,
+				'class'  => true,
+			),
+			'line'     => array(
+				'x1'    => true,
+				'y1'    => true,
+				'x2'    => true,
+				'y2'    => true,
+				'class' => true,
+			),
+			'title'    => array(),
 		);
 
 		foreach ( $extra_tags as $tag => $attrs ) {
@@ -106,7 +145,7 @@ if ( ! function_exists( 'elemental_addons_allowed_html' ) ) {
 		}
 
 		/**
-		 * Filter allowed HTML tags/attributes for Elemental Addons widget output.
+		 * Filter allowed HTML tags/attributes for Kodely Widgets widget output.
 		 *
 		 * @param array $allowed Allowed HTML.
 		 */
@@ -131,11 +170,7 @@ if ( ! function_exists( 'elemental_addons_kses' ) ) {
 
 if ( ! function_exists( 'elemental_addons_print_html' ) ) {
 	/**
-	 * Echo widget markup.
-	 *
-	 * Widget templates already escape with esc_* / wp_kses_post.
-	 * Running full wp_kses here strips Elementor Font Awesome SVGs,
-	 * data-* attributes, and breaks layout.
+	 * Echo widget markup through the plugin allow-list.
 	 *
 	 * @param string $html Raw HTML from plugin templates.
 	 */
@@ -143,7 +178,6 @@ if ( ! function_exists( 'elemental_addons_print_html' ) ) {
 		if ( null === $html || false === $html ) {
 			return;
 		}
-		// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in templates.
-		echo $html;
+		echo wp_kses( (string) $html, elemental_addons_allowed_html() );
 	}
 }

@@ -19,7 +19,7 @@ class Skin_Style5 extends Elementor_Skin_Base {
 
 
 	public function get_title() {
-		return __( 'Skin Style5', 'elemental-addons-for-elementor' );
+		return __( 'Skin Style5', 'kodely-widgets-for-elementor' );
 	}
 
 

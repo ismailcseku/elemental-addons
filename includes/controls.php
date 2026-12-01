@@ -9,11 +9,11 @@ if(!function_exists('elemental_addons_theme_color_list')) {
 	 */
 	function elemental_addons_theme_color_list() {
 		$theme_color_list = array(
-			'' => esc_html__( 'No', 'elemental-addons-for-elementor' ),
-			'1' => esc_html__( 'Theme Color 1', 'elemental-addons-for-elementor' ),
-			'2' => esc_html__( 'Theme Color 2', 'elemental-addons-for-elementor' ),
-			'3' => esc_html__( 'Theme Color 3', 'elemental-addons-for-elementor' ),
-			'4' => esc_html__( 'Theme Color 4', 'elemental-addons-for-elementor' )
+			'' => esc_html__( 'No', 'kodely-widgets-for-elementor' ),
+			'1' => esc_html__( 'Theme Color 1', 'kodely-widgets-for-elementor' ),
+			'2' => esc_html__( 'Theme Color 2', 'kodely-widgets-for-elementor' ),
+			'3' => esc_html__( 'Theme Color 3', 'kodely-widgets-for-elementor' ),
+			'4' => esc_html__( 'Theme Color 4', 'kodely-widgets-for-elementor' )
 		);
 		return $theme_color_list;
 	}
@@ -145,18 +145,18 @@ if(!function_exists('elemental_addons_custom_animation_class_list')) {
 	 */
 	function elemental_addons_custom_animation_class_list() {
 		$class_list = array(
-			''	=>	esc_html__( "None", 'elemental-addons-for-elementor' ),
-			'fade-in'	=>	esc_html__( "fade-in", 'elemental-addons-for-elementor' ),
-			'move-up'	=>	esc_html__( "move-up", 'elemental-addons-for-elementor' ),
-			'move-down'	=>	esc_html__( "move-down", 'elemental-addons-for-elementor' ),
-			'move-left'	=>	esc_html__( "move-left", 'elemental-addons-for-elementor' ),
-			'move-right'	=>	esc_html__( "move-right", 'elemental-addons-for-elementor' ),
-			'scale-up'	=>	esc_html__( "scale-up", 'elemental-addons-for-elementor' ),
-			'fall-perspective'	=>	esc_html__( "fall-perspective", 'elemental-addons-for-elementor' ),
-			'fly'	=>	esc_html__( "fly", 'elemental-addons-for-elementor' ),
-			'flip'	=>	esc_html__( "flip", 'elemental-addons-for-elementor' ),
-			'helix'	=>	esc_html__( "helix", 'elemental-addons-for-elementor' ),
-			'pop-up'	=>	esc_html__( "pop-up", 'elemental-addons-for-elementor' )
+			''	=>	esc_html__( "None", 'kodely-widgets-for-elementor' ),
+			'fade-in'	=>	esc_html__( "fade-in", 'kodely-widgets-for-elementor' ),
+			'move-up'	=>	esc_html__( "move-up", 'kodely-widgets-for-elementor' ),
+			'move-down'	=>	esc_html__( "move-down", 'kodely-widgets-for-elementor' ),
+			'move-left'	=>	esc_html__( "move-left", 'kodely-widgets-for-elementor' ),
+			'move-right'	=>	esc_html__( "move-right", 'kodely-widgets-for-elementor' ),
+			'scale-up'	=>	esc_html__( "scale-up", 'kodely-widgets-for-elementor' ),
+			'fall-perspective'	=>	esc_html__( "fall-perspective", 'kodely-widgets-for-elementor' ),
+			'fly'	=>	esc_html__( "fly", 'kodely-widgets-for-elementor' ),
+			'flip'	=>	esc_html__( "flip", 'kodely-widgets-for-elementor' ),
+			'helix'	=>	esc_html__( "helix", 'kodely-widgets-for-elementor' ),
+			'pop-up'	=>	esc_html__( "pop-up", 'kodely-widgets-for-elementor' )
 		);
 		return $class_list;
 	}
@@ -212,16 +212,16 @@ if(!function_exists('elemental_addons_orderby_parameters_list')) {
 	 */
 	function elemental_addons_orderby_parameters_list() {
 		$orderby_parameters_list = array(
-			'date'	=>	esc_html__( 'Date', 'elemental-addons-for-elementor' ),
-			'name'	=>	esc_html__( 'Post Name', 'elemental-addons-for-elementor' ),
-			'rand'	=>	esc_html__( 'Random Order', 'elemental-addons-for-elementor' ),
-			'modified'	=>	esc_html__( 'Last Modified Date', 'elemental-addons-for-elementor' ),
-			'author'	=>	esc_html__( 'Author', 'elemental-addons-for-elementor' ),
-			'title'	=>	esc_html__( 'Title', 'elemental-addons-for-elementor' ),
-			'ID'	=>	esc_html__( 'ID', 'elemental-addons-for-elementor' ),
-			'parent'	=>	esc_html__( 'Post/Page Parent ID', 'elemental-addons-for-elementor' ),
-			'comment_count'	=>	esc_html__( 'Number of Comments', 'elemental-addons-for-elementor' ),
-			'menu_order'	=>	esc_html__( 'Page Order', 'elemental-addons-for-elementor' )
+			'date'	=>	esc_html__( 'Date', 'kodely-widgets-for-elementor' ),
+			'name'	=>	esc_html__( 'Post Name', 'kodely-widgets-for-elementor' ),
+			'rand'	=>	esc_html__( 'Random Order', 'kodely-widgets-for-elementor' ),
+			'modified'	=>	esc_html__( 'Last Modified Date', 'kodely-widgets-for-elementor' ),
+			'author'	=>	esc_html__( 'Author', 'kodely-widgets-for-elementor' ),
+			'title'	=>	esc_html__( 'Title', 'kodely-widgets-for-elementor' ),
+			'ID'	=>	esc_html__( 'ID', 'kodely-widgets-for-elementor' ),
+			'parent'	=>	esc_html__( 'Post/Page Parent ID', 'kodely-widgets-for-elementor' ),
+			'comment_count'	=>	esc_html__( 'Number of Comments', 'kodely-widgets-for-elementor' ),
+			'menu_order'	=>	esc_html__( 'Page Order', 'kodely-widgets-for-elementor' )
 		);
 		return $orderby_parameters_list;
 	}
@@ -233,10 +233,10 @@ if(!function_exists('elemental_addons_category_orderby_parameters_list')) {
 	 */
 	function elemental_addons_category_orderby_parameters_list() {
 		$orderby_parameters_list = array(
-			esc_html__( 'name', 'elemental-addons-for-elementor' ) 	=> 'name',
-			esc_html__( 'id', 'elemental-addons-for-elementor' ) 		=> 'id',
-			esc_html__( 'count', 'elemental-addons-for-elementor' ) 	=> 'count',
-			esc_html__( 'slug', 'elemental-addons-for-elementor' ) 	=> 'slug',
+			esc_html__( 'name', 'kodely-widgets-for-elementor' ) 	=> 'name',
+			esc_html__( 'id', 'kodely-widgets-for-elementor' ) 		=> 'id',
+			esc_html__( 'count', 'kodely-widgets-for-elementor' ) 	=> 'count',
+			esc_html__( 'slug', 'kodely-widgets-for-elementor' ) 	=> 'slug',
 		);
 		return $orderby_parameters_list;
 	}
@@ -278,7 +278,7 @@ if(!function_exists('elemental_addons_get_post_all_categories_array')) {
 			'order'   => 'ASC'
 		) );
 		$cats = array();
-		$cats[''] = esc_html__( 'All', 'elemental-addons-for-elementor' );
+		$cats[''] = esc_html__( 'All', 'kodely-widgets-for-elementor' );
 		foreach($categories as $cat){
 			$cats[$cat->term_id] = $cat->name;
 		}
@@ -325,7 +325,7 @@ if ( ! function_exists( 'elemental_addons_category_list_array' ) ) {
 	 */
 	function elemental_addons_category_list_array( $taxonomy ) {
 		$list_categories = array(
-			'' => esc_html__( 'All', 'elemental-addons-for-elementor' )
+			'' => esc_html__( 'All', 'kodely-widgets-for-elementor' )
 		);
 		$terms = get_terms( $taxonomy );
 
@@ -349,7 +349,7 @@ if ( ! function_exists( 'elemental_addons_load_styles' ) ) {
 			$options[
 				sprintf(
 					/* translators: %s: style number. */
-					esc_html__( 'Style %s', 'elemental-addons-for-elementor' ),
+					esc_html__( 'Style %s', 'kodely-widgets-for-elementor' ),
 					$i
 				)
 			] = "style{$i}";
@@ -357,7 +357,7 @@ if ( ! function_exists( 'elemental_addons_load_styles' ) ) {
 
 		$array = array(
 			'type'       => 'dropdown',
-			'heading'    => esc_html__('Design Style', 'elemental-addons-for-elementor'),
+			'heading'    => esc_html__('Design Style', 'kodely-widgets-for-elementor'),
 			'param_name' => $param_name,
 			'value'      => $options,
 			'std'        => 'style1'
@@ -433,7 +433,7 @@ if(!function_exists('elemental_addons_get_post_list_array_by_post_type')) {
 	 */
 	function elemental_addons_get_post_list_array_by_post_type( $cpt = '', $for_vc = false ) {
 		$post_list = array();
-		$post_list[''] = esc_html__( "Select Item", 'elemental-addons-for-elementor' );
+		$post_list[''] = esc_html__( "Select Item", 'kodely-widgets-for-elementor' );
 		$args = array(
 			'post_type'			=> $cpt,
 			'numberposts'		=> -1,
@@ -483,13 +483,13 @@ if(!function_exists('elemental_addons_row_typography')){
 
 		$array = array(
 			"type"			=> 'dropdown',
-			"heading"		=> esc_html__( "Row Typography", 'elemental-addons-for-elementor' ) ,
+			"heading"		=> esc_html__( "Row Typography", 'kodely-widgets-for-elementor' ) ,
 			"param_name"	=> "section_typo",
-			"description"	=> esc_html__( "Define the color typography of the text of this row.", 'elemental-addons-for-elementor' ) ,
+			"description"	=> esc_html__( "Define the color typography of the text of this row.", 'kodely-widgets-for-elementor' ) ,
 			"value" => array(
-				esc_html__( 'Default', 'elemental-addons-for-elementor' ) => '',
-				esc_html__( 'Light Typography - on Dark Background', 'elemental-addons-for-elementor' ) => 'section-typo-light',
-				esc_html__( 'Dark Typography - on White Background', 'elemental-addons-for-elementor' ) => 'section-typo-dark',
+				esc_html__( 'Default', 'kodely-widgets-for-elementor' ) => '',
+				esc_html__( 'Light Typography - on Dark Background', 'kodely-widgets-for-elementor' ) => 'section-typo-light',
+				esc_html__( 'Dark Typography - on White Background', 'kodely-widgets-for-elementor' ) => 'section-typo-dark',
 			) ,
 			"weight" => "99"
 		);
@@ -504,17 +504,17 @@ if(!function_exists('elemental_addons_get_animation_type')) {
 	 */
 	function elemental_addons_get_animation_type() {
 		$array = array(
-			esc_html__( 'None', 'elemental-addons-for-elementor' )	=>	'',
+			esc_html__( 'None', 'kodely-widgets-for-elementor' )	=>	'',
 
-			esc_html__( 'Floating Animation', 'elemental-addons-for-elementor' )	=>	'tm-animation-floating',
-			esc_html__( 'Horizontal Slide Animation', 'elemental-addons-for-elementor' )	=>	'tm-animation-slide-horizontal',
+			esc_html__( 'Floating Animation', 'kodely-widgets-for-elementor' )	=>	'tm-animation-floating',
+			esc_html__( 'Horizontal Slide Animation', 'kodely-widgets-for-elementor' )	=>	'tm-animation-slide-horizontal',
 
-			esc_html__( 'Flicker Animation', 'elemental-addons-for-elementor' )	=>	'tm-animation-flicker',
-			esc_html__( 'Spin Animation', 'elemental-addons-for-elementor' )	=>	'tm-animation-spin',
+			esc_html__( 'Flicker Animation', 'kodely-widgets-for-elementor' )	=>	'tm-animation-flicker',
+			esc_html__( 'Spin Animation', 'kodely-widgets-for-elementor' )	=>	'tm-animation-spin',
 
 
-			esc_html__( 'Random Animation 1', 'elemental-addons-for-elementor' )	=>	'tm-animation-random-animation1',
-			esc_html__( 'Random Animation 2', 'elemental-addons-for-elementor' )	=>	'tm-animation-random-animation2',
+			esc_html__( 'Random Animation 1', 'kodely-widgets-for-elementor' )	=>	'tm-animation-random-animation1',
+			esc_html__( 'Random Animation 2', 'kodely-widgets-for-elementor' )	=>	'tm-animation-random-animation2',
 		);
 		return $array;
 	}
@@ -530,10 +530,10 @@ if(!function_exists('elemental_addons_masonry_image_sizes')) {
 	 */
 	function elemental_addons_masonry_image_sizes() {
 		$masonry_image_sizes = array(
-			'mascot_core_square'			=> esc_html__( 'Default', 'elemental-addons-for-elementor' ),
-			'mascot_core_wide'			=> esc_html__( 'Width', 'elemental-addons-for-elementor' ),
-			'mascot_core_height'			=> esc_html__( 'Height', 'elemental-addons-for-elementor' ),
-			'mascot_core_width_height'	=> esc_html__( 'Both Width & Height', 'elemental-addons-for-elementor' ),
+			'mascot_core_square'			=> esc_html__( 'Default', 'kodely-widgets-for-elementor' ),
+			'mascot_core_wide'			=> esc_html__( 'Width', 'kodely-widgets-for-elementor' ),
+			'mascot_core_height'			=> esc_html__( 'Height', 'kodely-widgets-for-elementor' ),
+			'mascot_core_width_height'	=> esc_html__( 'Both Width & Height', 'kodely-widgets-for-elementor' ),
 		);
 		return $masonry_image_sizes;
 	}
@@ -1067,7 +1067,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		//Swiper Slider Options
 		$control_object->start_controls_section(
 			'carousel_options', [
-				'label' => esc_html__( 'Carousel/Slider Options', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Carousel/Slider Options', 'kodely-widgets-for-elementor' ),
 				'tab' => \Elementor\Controls_Manager::TAB_CONTENT,
 				'condition' => $dependency
 			]
@@ -1075,7 +1075,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_responsive_control(
 			'list_margin',
 			[
-				'label' => esc_html__( 'Item Margin', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Item Margin', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -1086,7 +1086,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 
 		$control_object->add_control(
 			$prefix . "xxl_swiper_items", [
-				'label' => esc_html__( "Items Extra Extra Large (Over 1400px)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Items Extra Extra Large (Over 1400px)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
 					'1'  =>  '1',
@@ -1102,7 +1102,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		);
 		$control_object->add_control(
 			$prefix . "swiper_items", [
-				'label' => esc_html__( "Items Extra Large(Over 1200px)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Items Extra Large(Over 1200px)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
 					'1'  =>  '1',
@@ -1118,7 +1118,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		);
 		$control_object->add_control(
 			$prefix . "lg_swiper_items", [
-				'label' => esc_html__( "Items Large (Between 992px to 1200px)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Items Large (Between 992px to 1200px)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
 					'1'  =>  '1',
@@ -1134,7 +1134,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		);
 		$control_object->add_control(
 			$prefix . "md_swiper_items", [
-				'label' => esc_html__( "Items Medium (Over 768px)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Items Medium (Over 768px)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
 					'1'  =>  '1',
@@ -1150,7 +1150,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		);
 		$control_object->add_control(
 			$prefix . "sm_swiper_items", [
-				'label' => esc_html__( "Items Small (Over 576px)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Items Small (Over 576px)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
 					'1'  =>  '1',
@@ -1166,7 +1166,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		);
 		$control_object->add_control(
 			$prefix . "xs_swiper_items", [
-				'label' => esc_html__( "Items Extra Small (Below 576px)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Items Extra Small (Below 576px)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
 					'1'  =>  '1',
@@ -1184,7 +1184,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 
 		$control_object->add_control(
 			$prefix . "arrow", [
-				'label' => esc_html__( "Show Arrow", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Show Arrow", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SWITCHER,
 				'default' => 'yes',
 				'condition' => $dependency
@@ -1192,7 +1192,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		);
 		$control_object->add_control(
 			$prefix . "bullets", [
-				'label' => esc_html__( "Show Pagination/Bullets", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Show Pagination/Bullets", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SWITCHER,
 				'default' => 'yes',
 				'condition' => $dependency
@@ -1200,12 +1200,12 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		);
 		$control_object->add_control(
 			$prefix . 'pagination_type', [
-				'label' => esc_html__( "Pagination/Bullets Type", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Pagination/Bullets Type", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
-					'bullets' => esc_html__( 'Bullets', 'elemental-addons-for-elementor' ),
-					'fraction' => esc_html__( 'Fraction', 'elemental-addons-for-elementor' ),
-					'progressbar' => esc_html__( 'Progressbar', 'elemental-addons-for-elementor' ),
+					'bullets' => esc_html__( 'Bullets', 'kodely-widgets-for-elementor' ),
+					'fraction' => esc_html__( 'Fraction', 'kodely-widgets-for-elementor' ),
+					'progressbar' => esc_html__( 'Progressbar', 'kodely-widgets-for-elementor' ),
 				],
 				'default' => 'bullets',
 				'condition' => [
@@ -1217,16 +1217,16 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'slide_effect',
 			[
-				'label'   => esc_html__( 'Slide Effect', 'elemental-addons-for-elementor' ),
+				'label'   => esc_html__( 'Slide Effect', 'kodely-widgets-for-elementor' ),
 				'type'    => \Elementor\Controls_Manager::SELECT,
 				'default' => 'slide',
 				'options' => [
-					'slide'     => esc_html__( 'Slide', 'elemental-addons-for-elementor' ),
-					'fade'     => esc_html__( 'Fade', 'elemental-addons-for-elementor' ),
-					'flip'      => esc_html__( 'Flip', 'elemental-addons-for-elementor' ),
-					'cube'      => esc_html__( 'Cube', 'elemental-addons-for-elementor' ),
-					'coverflow' => esc_html__( 'CoverFlow', 'elemental-addons-for-elementor' ),
-					'cards' => esc_html__( 'Cards', 'elemental-addons-for-elementor' ),
+					'slide'     => esc_html__( 'Slide', 'kodely-widgets-for-elementor' ),
+					'fade'     => esc_html__( 'Fade', 'kodely-widgets-for-elementor' ),
+					'flip'      => esc_html__( 'Flip', 'kodely-widgets-for-elementor' ),
+					'cube'      => esc_html__( 'Cube', 'kodely-widgets-for-elementor' ),
+					'coverflow' => esc_html__( 'CoverFlow', 'kodely-widgets-for-elementor' ),
+					'cards' => esc_html__( 'Cards', 'kodely-widgets-for-elementor' ),
 				],
 			]
 		);
@@ -1234,10 +1234,10 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'slide_effect_coverflow',
 			[
-				'label' => esc_html__( 'CoverFlow Settings', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'CoverFlow Settings', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::POPOVER_TOGGLE,
-				'label_off' => esc_html__( 'Default', 'elemental-addons-for-elementor' ),
-				'label_on' => esc_html__( 'Custom', 'elemental-addons-for-elementor' ),
+				'label_off' => esc_html__( 'Default', 'kodely-widgets-for-elementor' ),
+				'label_on' => esc_html__( 'Custom', 'kodely-widgets-for-elementor' ),
 				'return_value' => 'yes',
 				'default' => 'no',
 				'condition' => [
@@ -1249,7 +1249,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'coverflow_rotate',
 			[
-				'label' => esc_html__('Rotate', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Rotate', 'kodely-widgets-for-elementor'),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'range' => [
 					'px' => [
@@ -1267,7 +1267,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'coverflow_stretch',
 			[
-				'label' => esc_html__('Stretch', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Stretch', 'kodely-widgets-for-elementor'),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'range' => [
 					'px' => [
@@ -1285,7 +1285,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'coverflow_depth',
 			[
-				'label' => esc_html__('Depth', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Depth', 'kodely-widgets-for-elementor'),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'range' => [
 					'px' => [
@@ -1303,7 +1303,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'coverflow_modifier',
 			[
-				'label' => esc_html__('Modifier', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Modifier', 'kodely-widgets-for-elementor'),
 				'type' => \Elementor\Controls_Manager::NUMBER,
 				'min' => 0.1,
 				'max' => 10,
@@ -1315,7 +1315,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'coverflow_scale',
 			[
-				'label' => esc_html__('Scale', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Scale', 'kodely-widgets-for-elementor'),
 				'type' => \Elementor\Controls_Manager::NUMBER,
 				'min' => 0.1,
 				'max' => 2,
@@ -1327,10 +1327,10 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'coverflow_slide_shadows',
 			[
-				'label' => esc_html__('Slide Shadows', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Slide Shadows', 'kodely-widgets-for-elementor'),
 				'type' => \Elementor\Controls_Manager::SWITCHER,
-				'label_on' => esc_html__('Yes', 'elemental-addons-for-elementor'),
-				'label_off' => esc_html__('No', 'elemental-addons-for-elementor'),
+				'label_on' => esc_html__('Yes', 'kodely-widgets-for-elementor'),
+				'label_off' => esc_html__('No', 'kodely-widgets-for-elementor'),
 				'return_value' => 'yes',
 				'default' => 'yes',
 			]
@@ -1351,7 +1351,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 
 		$control_object->add_control(
 			$prefix . "autoplay", [
-				'label' => esc_html__( "Autoplay", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Autoplay", 'kodely-widgets-for-elementor' ),
 				'separator' => 'before',
 				'type' => \Elementor\Controls_Manager::SWITCHER,
 				'default' => 'yes',
@@ -1361,10 +1361,10 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'delay',
 			[
-				'label' => esc_html__( 'Delay (ms)', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Delay (ms)', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::NUMBER,
 				'default' => 3000,
-				'description' => esc_html__( "Time between slides in ms", 'elemental-addons-for-elementor' ),
+				'description' => esc_html__( "Time between slides in ms", 'kodely-widgets-for-elementor' ),
 				'condition' => [
 						$prefix . 'autoplay' => 'yes',
 				],
@@ -1373,9 +1373,9 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'disable_on_interaction',
 			[
-				'label'     => esc_html__( 'Disable on Interaction', 'elemental-addons-for-elementor' ),
+				'label'     => esc_html__( 'Disable on Interaction', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SWITCHER,
-				'description' => esc_html__( "Keep autoplay running after user swipes", 'elemental-addons-for-elementor' ),
+				'description' => esc_html__( "Keep autoplay running after user swipes", 'kodely-widgets-for-elementor' ),
 				'default' => 'false',
 				'condition' => [
 					$prefix . 'autoplay' => 'yes',
@@ -1385,9 +1385,9 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'pause_on_mouseenter',
 			[
-				'label'     => esc_html__( 'Pause On Mouse Enter', 'elemental-addons-for-elementor' ),
+				'label'     => esc_html__( 'Pause On Mouse Enter', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SWITCHER,
-				'description' => esc_html__( "Pause autoplay when mouse hovers over slider", 'elemental-addons-for-elementor' ),
+				'description' => esc_html__( "Pause autoplay when mouse hovers over slider", 'kodely-widgets-for-elementor' ),
 				'default' => 'yes',
 				'condition' => [
 					$prefix . 'autoplay' => 'yes',
@@ -1396,9 +1396,9 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		);
 		$control_object->add_control(
 			$prefix . "reversedir", [
-				'label' => esc_html__( "Reverse Direction", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Reverse Direction", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SWITCHER,
-				'description' => esc_html__( "Play slides in reverse order", 'elemental-addons-for-elementor' ),
+				'description' => esc_html__( "Play slides in reverse order", 'kodely-widgets-for-elementor' ),
 				'default' => 'no',
 				'condition' => [
 					$prefix . 'autoplay' => 'yes',
@@ -1408,7 +1408,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'allow_touch_move',
 			[
-				'label'     => esc_html__( 'Allow Touch Move', 'elemental-addons-for-elementor' ),
+				'label'     => esc_html__( 'Allow Touch Move', 'kodely-widgets-for-elementor' ),
 				'separator' => 'before',
 				'type' => \Elementor\Controls_Manager::SWITCHER,
 				'default' => 'yes',
@@ -1416,7 +1416,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		);
 		$control_object->add_control(
 			$prefix . "loop", [
-				'label' => esc_html__( "Infinite Loop", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Infinite Loop", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SWITCHER,
 				'default' => 'yes',
 				'condition' => $dependency
@@ -1424,7 +1424,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		);
 		$control_object->add_control(
 			$prefix . "centered", [
-				'label' => esc_html__( "Enabled Centered", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Enabled Centered", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SWITCHER,
 				'default' => 'yes',
 				'condition' => $dependency
@@ -1433,7 +1433,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'space',
 			[
-				'label' => esc_html__( 'Space (px)', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Space (px)', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => [ 'px' ],
 				'range' => [
@@ -1452,8 +1452,8 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'speed',
 			[
-				'label' => esc_html__( 'Animation Speed (ms)', 'elemental-addons-for-elementor' ),
-				'description' => esc_html__( "Duration in milliseconds (default is 300ms)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Animation Speed (ms)', 'kodely-widgets-for-elementor' ),
+				'description' => esc_html__( "Duration in milliseconds (default is 300ms)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::NUMBER,
 				'default' => 300,
 				'condition' => $dependency
@@ -1461,8 +1461,8 @@ if(!function_exists('elemental_addons_get_swiper_slider_arraylist')) {
 		);
 		$control_object->add_control(
 			$prefix . "freemod", [
-				'label' => esc_html__( "Free Mode", 'elemental-addons-for-elementor' ),
-				'description' => esc_html__( "Scroll freely through slides", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Free Mode", 'kodely-widgets-for-elementor' ),
+				'description' => esc_html__( "Scroll freely through slides", 'kodely-widgets-for-elementor' ),
 				'separator' => 'before',
 				'type' => \Elementor\Controls_Manager::SWITCHER,
 				'default' => 'no',
@@ -1489,22 +1489,22 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$array = array();
 		$control_object->start_controls_section(
 			'swiper_arrow_styling', [
-				'label' => esc_html__( 'Carousel/Slider Arrow Styling', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Carousel/Slider Arrow Styling', 'kodely-widgets-for-elementor' ),
 				'tab' => \Elementor\Controls_Manager::TAB_STYLE,
 				'condition' => $dependency
 			]
 		);
 		$control_object->add_responsive_control(
 			"swiper_arrow_display_visibility", [
-				'label' => esc_html__( "Visibility (Show/Hide)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Visibility (Show/Hide)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::CHOOSE,
 				'options' => [
 					'flex' => [
-						'title' => __( 'Show', 'elemental-addons-for-elementor' ),
+						'title' => __( 'Show', 'kodely-widgets-for-elementor' ),
 						'icon' => 'eicon-check',
 					],
 					'none' => [
-						'title' => __( 'Hide', 'elemental-addons-for-elementor' ),
+						'title' => __( 'Hide', 'kodely-widgets-for-elementor' ),
 						'icon' => 'eicon-ban',
 					],
 				],
@@ -1519,13 +1519,13 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->start_controls_tab(
 			'tabs_swiper_arrow_styling_normal',
 			[
-				'label' => esc_html__('Normal', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Normal', 'kodely-widgets-for-elementor'),
 			]
 		);
 		$control_object->add_control(
 			'swiper_arrow_bg_options',
 			[
-				'label' => esc_html__( 'Arrow BG Options', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Arrow BG Options', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 				'separator' => 'before',
 			]
@@ -1534,7 +1534,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_responsive_control(
 			'swiper_arrow_bg_color',
 			[
-				'label' => esc_html__( "Arrow BG Color", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Arrow BG Color", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .tm-swiper-button-wrap .tm-swiper-arrow' => 'background-color: {{VALUE}};'
@@ -1545,7 +1545,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_responsive_control(
 			'swiper_arrow_bg_theme_color',
 			[
-				'label' => esc_html__( "Arrow BG Theme Color", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Arrow BG Theme Color", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'selectors' => [
@@ -1557,7 +1557,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_control(
 			'swiper_arrow_text_options',
 			[
-				'label' => esc_html__( 'Arrow Text Options', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Arrow Text Options', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 			]
 		);
@@ -1565,7 +1565,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_responsive_control(
 			'swiper_arrow_text_color',
 			[
-				'label' => esc_html__( "Arrow Text Color", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Arrow Text Color", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .tm-swiper-button-wrap .tm-swiper-arrow i' => 'color: {{VALUE}};'
@@ -1575,7 +1575,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_responsive_control(
 			'swiper_arrow_text_theme_color',
 			[
-				'label' => esc_html__( "Arrow Text Theme Color", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Arrow Text Theme Color", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'selectors' => [
@@ -1588,7 +1588,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_control(
 			'swiper_arrow_size_options',
 			[
-				'label' => esc_html__( 'Arrow Size & Border', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Arrow Size & Border', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 				'separator' => 'before',
 			]
@@ -1597,7 +1597,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_responsive_control(
 			'swiper_arrow_widthheight',
 			[
-				'label' => esc_html__( 'Dimension (Width and Height)', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Dimension (Width and Height)', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => [ 'px' ],
 				'range' => [
@@ -1615,7 +1615,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_responsive_control(
 			'swiper_arrow_border_radius',
 			[
-				'label' => esc_html__( "Border Radius", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Border Radius", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -1626,7 +1626,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_control(
 			'swiper_arrow_border_title',
 			[
-				'label' => esc_html__( 'Border', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Border', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 				'separator' => 'before',
 			]
@@ -1635,7 +1635,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 			\Elementor\Group_Control_Border::get_type(),
 			[
 				'name' => 'swiper_arrow_border',
-				'label' => esc_html__( 'Border', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Border', 'kodely-widgets-for-elementor' ),
 				'selector' => '{{WRAPPER}} .tm-swiper-button-wrap .tm-swiper-arrow',
 			]
 		);
@@ -1644,7 +1644,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 			\Elementor\Group_Control_Box_Shadow::get_type(),
 			[
 				'name' => 'swiper_arrow_box_shadow',
-				'label' => esc_html__( 'Box Shadow', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Box Shadow', 'kodely-widgets-for-elementor' ),
 				'separator' => 'before',
 				'selector' => '{{WRAPPER}} .tm-swiper-button-wrap .tm-swiper-arrow',
 			]
@@ -1654,7 +1654,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 			\Elementor\Group_Control_Typography::get_type(),
 			[
 				'name' => 'swiper_arrow_typography',
-				'label' => esc_html__( 'Typography', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Typography', 'kodely-widgets-for-elementor' ),
 				'selector' => '{{WRAPPER}} .tm-swiper-button-wrap .tm-swiper-arrow i',
 			]
 		);
@@ -1662,7 +1662,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_control(
 			'swiper_arrow_opacity_options',
 			[
-				'label' => esc_html__( 'Arrow Opacity', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Arrow Opacity', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 				'separator' => 'before',
 			]
@@ -1671,7 +1671,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_responsive_control(
 			'swiper_arrow_opacity',
 			[
-				'label' => esc_html__( 'Opacity', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Opacity', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'range' => [
 					'px' => [
@@ -1690,13 +1690,13 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->start_controls_tab(
 			'tabs_swiper_arrow_styling_hover',
 			[
-				'label' => esc_html__('Hover', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Hover', 'kodely-widgets-for-elementor'),
 			]
 		);
 		$control_object->add_responsive_control(
 			'swiper_arrow_bg_color_hover',
 			[
-				'label' => esc_html__( "Arrow BG Color (Hover)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Arrow BG Color (Hover)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .tm-swiper-button-wrap .tm-swiper-arrow:hover' => 'background-color: {{VALUE}};'
@@ -1707,7 +1707,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_responsive_control(
 			'swiper_arrow_bg_theme_color_hover',
 			[
-				'label' => esc_html__( "Arrow BG Theme Color (Hover)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Arrow BG Theme Color (Hover)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'selectors' => [
@@ -1718,7 +1718,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_responsive_control(
 			'swiper_arrow_text_color_hover',
 			[
-				'label' => esc_html__( "Arrow Text Color (Hover)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Arrow Text Color (Hover)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .tm-swiper-button-wrap .tm-swiper-arrow:hover i' => 'color: {{VALUE}};'
@@ -1728,7 +1728,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_responsive_control(
 			'swiper_arrow_text_theme_color_hover',
 			[
-				'label' => esc_html__( "Arrow Text Theme Color (Hover)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Arrow Text Theme Color (Hover)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'selectors' => [
@@ -1739,7 +1739,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 		$control_object->add_control(
 			'swiper_arrow_border_hover',
 			[
-				'label' => esc_html__( 'Border (Hover)', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Border (Hover)', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 				'separator' => 'before',
 			]
@@ -1748,14 +1748,14 @@ if(!function_exists('elemental_addons_get_swiper_slider_nav_arraylist')) {
 			\Elementor\Group_Control_Border::get_type(),
 			[
 				'name' => 'swiper_arrow_border_hover',
-				'label' => esc_html__( 'Border', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Border', 'kodely-widgets-for-elementor' ),
 				'selector' => '{{WRAPPER}} .tm-swiper-button-wrap .tm-swiper-arrow:hover',
 			]
 		);
 		$control_object->add_responsive_control(
 			'swiper_arrow_opacity_hover',
 			[
-				'label' => esc_html__( 'Opacity (hover)', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Opacity (hover)', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'range' => [
 					'px' => [
@@ -1786,22 +1786,22 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 
 		$control_object->start_controls_section(
 			'swiper_dots_options', [
-				'label' => esc_html__( 'Carousel/Slider Dots Styling', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Carousel/Slider Dots Styling', 'kodely-widgets-for-elementor' ),
 				'tab' => \Elementor\Controls_Manager::TAB_STYLE,
 				'condition' => $dependency
 			]
 		);
 		$control_object->add_responsive_control(
 			$prefix . "dots_display_visibility", [
-				'label' => esc_html__( "Visibility in Responsive (Show/Hide)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Visibility in Responsive (Show/Hide)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::CHOOSE,
 				'options' => [
 					'block' => [
-						'title' => __( 'Show', 'elemental-addons-for-elementor' ),
+						'title' => __( 'Show', 'kodely-widgets-for-elementor' ),
 						'icon' => 'eicon-check',
 					],
 					'none' => [
-						'title' => __( 'Hide', 'elemental-addons-for-elementor' ),
+						'title' => __( 'Hide', 'kodely-widgets-for-elementor' ),
 						'icon' => 'eicon-ban',
 					],
 				],
@@ -1814,14 +1814,14 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'swiper_dots_pos_options',
 			[
-				'label' => esc_html__( 'Bullets/Dots Position', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Bullets/Dots Position', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 				'separator' => 'before',
 			]
 		);
 		$control_object->add_control(
 			$prefix . 'swiper_dots_pos_center', [
-				'label' => esc_html__( "Dots Position Horizontal Center", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Dots Position Horizontal Center", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SWITCHER,
 				'default' => 'yes',
 				'selectors' => [
@@ -1832,15 +1832,15 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_responsive_control(
 			'swiper_dots_pos_vertical',
 			[
-				'label' => __( 'Vertical Orientation', 'elemental-addons-for-elementor' ),
+				'label' => __( 'Vertical Orientation', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::CHOOSE,
 				'options' => [
 					'top' => [
-						'title' => __( 'Top', 'elemental-addons-for-elementor' ),
+						'title' => __( 'Top', 'kodely-widgets-for-elementor' ),
 						'icon' => 'eicon-v-align-top',
 					],
 					'bottom' => [
-						'title' => __( 'Bottom', 'elemental-addons-for-elementor' ),
+						'title' => __( 'Bottom', 'kodely-widgets-for-elementor' ),
 						'icon' => 'eicon-v-align-bottom',
 					],
 				],
@@ -1851,7 +1851,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_responsive_control(
 			$prefix . 'swiper_dots_pos_offset_y',
 			[
-				'label' => __( 'Offset', 'elemental-addons-for-elementor' ),
+				'label' => __( 'Offset', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => [ '%', 'px' ],
 				'range' => [
@@ -1875,16 +1875,16 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_responsive_control(
 			$prefix . 'swiper_dots_pos_horizontal',
 			[
-				'label' => __( 'Horizontal Orientation', 'elemental-addons-for-elementor' ),
+				'label' => __( 'Horizontal Orientation', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::CHOOSE,
 				'default' => is_rtl() ? 'right' : 'left',
 				'options' => [
 					'left' => [
-						'title' => __( 'Left', 'elemental-addons-for-elementor' ),
+						'title' => __( 'Left', 'kodely-widgets-for-elementor' ),
 						'icon' => 'eicon-h-align-left',
 					],
 					'right' => [
-						'title' => __( 'Right', 'elemental-addons-for-elementor' ),
+						'title' => __( 'Right', 'kodely-widgets-for-elementor' ),
 						'icon' => 'eicon-h-align-right',
 					],
 				],
@@ -1894,7 +1894,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_responsive_control(
 			$prefix . 'swiper_dots_pos_offset_x',
 			[
-				'label' => __( 'Offset', 'elemental-addons-for-elementor' ),
+				'label' => __( 'Offset', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => [ '%', 'px' ],
 				'range' => [
@@ -1923,13 +1923,13 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->start_controls_tab(
 			'tabs_swiper_dots_styling_normal',
 			[
-				'label' => esc_html__('Normal', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Normal', 'kodely-widgets-for-elementor'),
 			]
 		);
 		$control_object->add_control(
 			$prefix . 'swiper_dots_bg_options',
 			[
-				'label' => esc_html__( 'Bullets/Dots BG Options', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Bullets/Dots BG Options', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 				'separator' => 'before',
 			]
@@ -1937,7 +1937,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_responsive_control(
 			$prefix . 'swiper_dots_bg_color',
 			[
-				'label' => esc_html__( "BG Color", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "BG Color", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .swiper-pagination .swiper-pagination-bullet' => 'background-color: {{VALUE}};'
@@ -1947,7 +1947,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_responsive_control(
 			$prefix . 'swiper_dots_bg_theme_color',
 			[
-				'label' => esc_html__( "BG Theme Color", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "BG Theme Color", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'selectors' => [
@@ -1958,7 +1958,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_control(
 			$prefix . 'swiper_dots_size_options',
 			[
-				'label' => esc_html__( 'Bullet Size', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Bullet Size', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 				'separator' => 'before',
 			]
@@ -1966,7 +1966,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_responsive_control(
 			$prefix . 'swiper_dots_width',
 			[
-				'label' => esc_html__( 'Width', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Width', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => [ 'px' ],
 				'range' => [
@@ -1983,7 +1983,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_responsive_control(
 			$prefix . 'swiper_dots_height',
 			[
-				'label' => esc_html__( 'Height', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Height', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => [ 'px' ],
 				'range' => [
@@ -2000,7 +2000,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_responsive_control(
 			'swiper_dots_border_radius',
 			[
-				'label' => esc_html__( "Border Radius", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Border Radius", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::DIMENSIONS,
 				'separator' => 'before',
 				'size_units' => [ 'px', '%', 'em' ],
@@ -2014,13 +2014,13 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->start_controls_tab(
 			'tabs_swiper_dots_styling_hover',
 			[
-				'label' => esc_html__('Active', 'elemental-addons-for-elementor'),
+				'label' => esc_html__('Active', 'kodely-widgets-for-elementor'),
 			]
 		);
 		$control_object->add_responsive_control(
 			$prefix . 'swiper_dots_bg_color_hover',
 			[
-				'label' => esc_html__( "BG Color (Active)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "BG Color (Active)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .swiper-pagination .swiper-pagination-bullet:hover' => 'background-color: {{VALUE}};',
@@ -2031,7 +2031,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_responsive_control(
 			$prefix . 'swiper_dots_bg_theme_color_hover',
 			[
-				'label' => esc_html__( "BG Theme Color (Active)", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "BG Theme Color (Active)", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'selectors' => [
@@ -2043,7 +2043,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_responsive_control(
 			$prefix . 'swiper_dots_width_active',
 			[
-				'label' => esc_html__( 'Width (Active)', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Width (Active)', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => [ 'px' ],
 				'range' => [
@@ -2061,7 +2061,7 @@ if(!function_exists('elemental_addons_get_swiper_slider_dots_arraylist')) {
 		$control_object->add_responsive_control(
 			$prefix . 'swiper_dots_height_active',
 			[
-				'label' => esc_html__( 'Height (Active)', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Height (Active)', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => [ 'px' ],
 				'range' => [
@@ -2096,11 +2096,11 @@ if(!function_exists('elemental_addons_gsap_animation_arraylist')) {
 		$control_object->add_control(
 			'gsap_scrolling_effect',
 			[
-				'label' => esc_html__( "GSAP Scrolling Effect", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "GSAP Scrolling Effect", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
-					'' => esc_html__('None', 'elemental-addons-for-elementor'),
-					'parallax' => esc_html__('GSAP Parallax', 'elemental-addons-for-elementor'),
+					'' => esc_html__('None', 'kodely-widgets-for-elementor'),
+					'parallax' => esc_html__('GSAP Parallax', 'kodely-widgets-for-elementor'),
 				],
 				'default' => ''
 			]
@@ -2108,10 +2108,10 @@ if(!function_exists('elemental_addons_gsap_animation_arraylist')) {
 		$control_object->add_control(
 			'gsap_motion_animation_popover_toggle',
 			[
-				'label' => esc_html__( 'GSAP Motion Animation', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'GSAP Motion Animation', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::POPOVER_TOGGLE,
-				'label_off' => esc_html__( 'Default', 'elemental-addons-for-elementor' ),
-				'label_on' => esc_html__( 'Custom', 'elemental-addons-for-elementor' ),
+				'label_off' => esc_html__( 'Default', 'kodely-widgets-for-elementor' ),
+				'label_on' => esc_html__( 'Custom', 'kodely-widgets-for-elementor' ),
 				'return_value' => 'yes',
 				'default' => 'no',
 				'condition' => [
@@ -2123,7 +2123,7 @@ if(!function_exists('elemental_addons_gsap_animation_arraylist')) {
 		$control_object->add_responsive_control(
 			'gsap_motion_x',
 			[
-				'label' => esc_html__( "X", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "X", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::NUMBER,
 				'default' => ''
 			]
@@ -2131,7 +2131,7 @@ if(!function_exists('elemental_addons_gsap_animation_arraylist')) {
 		$control_object->add_responsive_control(
 			'gsap_motion_y',
 			[
-				'label' => esc_html__( "Y", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Y", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::NUMBER,
 				'default' => ''
 			]
@@ -2139,7 +2139,7 @@ if(!function_exists('elemental_addons_gsap_animation_arraylist')) {
 		$control_object->add_responsive_control(
 			'gsap_motion_rotate',
 			[
-				'label' => esc_html__( "Rotate", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Rotate", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::NUMBER,
 				'default' => ''
 			]
@@ -2147,7 +2147,7 @@ if(!function_exists('elemental_addons_gsap_animation_arraylist')) {
 		$control_object->add_responsive_control(
 			'gsap_motion_scale',
 			[
-				'label' => esc_html__( "Scale", 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( "Scale", 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::NUMBER,
 				'default' => ''
 			]
@@ -2155,7 +2155,7 @@ if(!function_exists('elemental_addons_gsap_animation_arraylist')) {
 		$control_object->add_responsive_control(
 			'gsap_motion_opacity',
 			[
-				'label' => esc_html__( 'Opacity', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Opacity', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'range' => [
 					'px' => [
@@ -2169,7 +2169,7 @@ if(!function_exists('elemental_addons_gsap_animation_arraylist')) {
 		$control_object->add_responsive_control(
 			'affectedRange',
 			[
-				'label' => esc_html__( 'Viewport', 'elemental-addons-for-elementor' ),
+				'label' => esc_html__( 'Viewport', 'kodely-widgets-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'default' => [
 					'sizes' => [
@@ -2179,8 +2179,8 @@ if(!function_exists('elemental_addons_gsap_animation_arraylist')) {
 					'unit' => '%',
 				],
 				'labels' => [
-					__( 'Bottom', 'elemental-addons-for-elementor' ),
-					__( 'Top', 'elemental-addons-for-elementor' ),
+					__( 'Bottom', 'kodely-widgets-for-elementor' ),
+					__( 'Top', 'kodely-widgets-for-elementor' ),
 				],
 				'scales' => 1,
 				'handles' => 'range',

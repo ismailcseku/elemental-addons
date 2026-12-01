@@ -19,7 +19,7 @@ class Skin_Style_Current_Theme3 extends Elementor_Skin_Base {
 
 
 	public function get_title() {
-		return __( 'Skin - Style Current Theme3', 'elemental-addons-for-elementor' );
+		return __( 'Skin - Style Current Theme3', 'kodely-widgets-for-elementor' );
 	}
 
 

@@ -73,7 +73,7 @@ if ( ! function_exists( 'evolta_get_post_thumbnail' ) ) {
 
 if ( ! function_exists( 'evolta_post_category' ) ) {
 	function evolta_post_category() {
-		$categories_list = get_the_category_list( esc_html__( ', ', 'elemental-addons-for-elementor' ) );
+		$categories_list = get_the_category_list( esc_html__( ', ', 'kodely-widgets-for-elementor' ) );
 		if ( ! $categories_list ) {
 			return;
 		}
@@ -91,7 +91,7 @@ if ( ! function_exists( 'evolta_post_category' ) ) {
 
 if ( ! function_exists( 'evolta_post_tag' ) ) {
 	function evolta_post_tag() {
-		$tags_list = get_the_tag_list( '', esc_html__( ', ', 'elemental-addons-for-elementor' ) );
+		$tags_list = get_the_tag_list( '', esc_html__( ', ', 'kodely-widgets-for-elementor' ) );
 		if ( $tags_list ) {
 			echo wp_kses_post( $tags_list );
 		}
@@ -129,9 +129,9 @@ if ( ! function_exists( 'evolta_posted_by' ) ) {
 if ( ! function_exists( 'evolta_get_comments_number' ) ) {
 	function evolta_get_comments_number() {
 		comments_number(
-			esc_html__( '0 Comments', 'elemental-addons-for-elementor' ),
-			esc_html__( '1 Comment', 'elemental-addons-for-elementor' ),
-			esc_html__( '% Comments', 'elemental-addons-for-elementor' )
+			esc_html__( '0 Comments', 'kodely-widgets-for-elementor' ),
+			esc_html__( '1 Comment', 'kodely-widgets-for-elementor' ),
+			esc_html__( '% Comments', 'kodely-widgets-for-elementor' )
 		);
 	}
 }

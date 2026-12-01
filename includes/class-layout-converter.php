@@ -1,6 +1,6 @@
 <?php
 /**
- * Converts Evolta / mascot-core Elementor JSON for Elemental Addons.
+ * Converts Evolta / mascot-core Elementor JSON for Kodely Widgets.
  *
  * @package Elemental_Addons
  */
@@ -57,12 +57,12 @@ if ( ! class_exists( 'Elemental_Addons_Layout_Converter' ) ) {
 		public static function decode( $raw ) {
 			$raw = trim( (string) $raw );
 			if ( '' === $raw ) {
-				return new \WP_Error( 'empty', __( 'No JSON provided.', 'elemental-addons-for-elementor' ) );
+				return new \WP_Error( 'empty', __( 'No JSON provided.', 'kodely-widgets-for-elementor' ) );
 			}
 
 			$data = json_decode( $raw, true );
 			if ( JSON_ERROR_NONE !== json_last_error() ) {
-				return new \WP_Error( 'json', __( 'Invalid JSON.', 'elemental-addons-for-elementor' ) . ' ' . json_last_error_msg() );
+				return new \WP_Error( 'json', __( 'Invalid JSON.', 'kodely-widgets-for-elementor' ) . ' ' . json_last_error_msg() );
 			}
 
 			// Elementor export sometimes wraps content.
@@ -81,7 +81,7 @@ if ( ! class_exists( 'Elemental_Addons_Layout_Converter' ) ) {
 				);
 			}
 
-			return new \WP_Error( 'format', __( 'Unrecognized Elementor JSON format. Export a template or paste the content array.', 'elemental-addons-for-elementor' ) );
+			return new \WP_Error( 'format', __( 'Unrecognized Elementor JSON format. Export a template or paste the content array.', 'kodely-widgets-for-elementor' ) );
 		}
 
 		/**
@@ -213,13 +213,13 @@ if ( ! class_exists( 'Elemental_Addons_Layout_Converter' ) ) {
 			$title    = ! empty( $bits['title'] ) ? $bits['title'] : $type;
 			$body     = ! empty( $bits['body'] ) ? $bits['body'] : '';
 
-			$html  = '<!-- Converted from ' . esc_html( $type ) . ' by Elemental Addons -->';
+			$html  = '<!-- Converted from ' . esc_html( $type ) . ' by Kodely Widgets -->';
 			$html .= '<div class="elemental-converted-widget" data-source-widget="' . esc_attr( $type ) . '">';
 			$html .= '<p><strong>' . esc_html( $title ) . '</strong></p>';
 			if ( $body ) {
 				$html .= wp_kses_post( $body );
 			} else {
-				$html .= '<p><em>' . esc_html__( 'Unsupported Evolta widget — replace with an Elemental Addons widget.', 'elemental-addons-for-elementor' ) . '</em></p>';
+				$html .= '<p><em>' . esc_html__( 'Unsupported Evolta widget — replace with a Kodely Widgets widget.', 'kodely-widgets-for-elementor' ) . '</em></p>';
 			}
 			$html .= '</div>';
 
@@ -299,7 +299,7 @@ if ( ! class_exists( 'Elemental_Addons_Layout_Converter' ) ) {
 		 */
 		public static function save_as_template( array $document, $title = '' ) {
 			if ( ! class_exists( '\Elementor\Plugin' ) ) {
-				return new \WP_Error( 'elementor', __( 'Elementor is not active.', 'elemental-addons-for-elementor' ) );
+				return new \WP_Error( 'elementor', __( 'Elementor is not active.', 'kodely-widgets-for-elementor' ) );
 			}
 
 			$title = $title ? $title : ( ! empty( $document['title'] ) ? $document['title'] : 'Converted Layout' );

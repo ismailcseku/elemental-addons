@@ -19,7 +19,7 @@ class Skin_Accordion_Gradient extends Elementor_Skin_Base {
 
 
 	public function get_title() {
-		return __( 'Skin Gradient', 'elemental-addons-for-elementor' );
+		return __( 'Skin Gradient', 'kodely-widgets-for-elementor' );
 	}
 
 

@@ -1,7 +1,7 @@
 <?php
 /**
- * Plugin Name:       Elemental Addons for Elementor
- * Plugin URI:        https://wordpress.org/plugins/elemental-addons-for-elementor/
+ * Plugin Name:       Kodely Widgets for Elementor
+ * Plugin URI:        https://wordpress.org/plugins/kodely-widgets-for-elementor/
  * Description:       Extra Elementor widgets for teams, services, galleries, testimonials, features, and accordions.
  * Version:           1.0.0
  * Requires at least: 6.2
@@ -11,7 +11,7 @@
  * Author URI:        https://kodesolution.com
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       elemental-addons-for-elementor
+ * Text Domain:       kodely-widgets-for-elementor
  * Domain Path:       /languages
  *
  * @package Elemental_Addons
@@ -36,7 +36,7 @@ function elemental_addons_missing_elementor_notice() {
 	}
 
 	echo '<div class="notice notice-warning"><p>';
-	echo esc_html__( 'Elemental Addons for Elementor requires Elementor to be installed and active.', 'elemental-addons-for-elementor' );
+	echo esc_html__( 'Kodely Widgets for Elementor requires Elementor to be installed and active.', 'kodely-widgets-for-elementor' );
 	echo '</p></div>';
 }
 

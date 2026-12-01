@@ -107,8 +107,19 @@ if ( ! class_exists( 'Elemental_Addons_Skins_Manager' ) ) {
 			return $disabled;
 		}
 
+		/**
+		 * @return bool
+		 */
+		private static function is_activation_request() {
+			if ( empty( $_REQUEST['action'] ) ) {
+				return false;
+			}
+			$action = sanitize_key( wp_unslash( $_REQUEST['action'] ) );
+			return in_array( $action, array( 'activate', 'activate-selected' ), true );
+		}
+
 		public function maybe_seed_defaults() {
-			if ( get_option( self::SEEDED_KEY ) ) {
+			if ( self::is_activation_request() || get_option( self::SEEDED_KEY ) ) {
 				return;
 			}
 
@@ -267,8 +278,8 @@ if ( ! class_exists( 'Elemental_Addons_Skins_Manager' ) ) {
 			}
 			add_submenu_page(
 				Elemental_Addons_Admin::MENU_SLUG,
-				esc_html__( 'Skins Manager', 'elemental-addons-for-elementor' ),
-				esc_html__( 'Skins Manager', 'elemental-addons-for-elementor' ),
+				esc_html__( 'Skins Manager', 'kodely-widgets-for-elementor' ),
+				esc_html__( 'Skins Manager', 'kodely-widgets-for-elementor' ),
 				'manage_options',
 				self::PAGE_SLUG,
 				array( $this, 'render_admin_page' )
@@ -277,7 +288,7 @@ if ( ! class_exists( 'Elemental_Addons_Skins_Manager' ) ) {
 
 		public function render_admin_page() {
 			if ( ! current_user_can( 'manage_options' ) ) {
-				wp_die( esc_html__( 'You are not allowed to access this page.', 'elemental-addons-for-elementor' ) );
+				wp_die( esc_html__( 'You are not allowed to access this page.', 'kodely-widgets-for-elementor' ) );
 			}
 			$manager = $this;
 			include __DIR__ . '/tpl/settings-page.php';
@@ -315,7 +326,7 @@ if ( ! class_exists( 'Elemental_Addons_Skins_Manager' ) ) {
 
 		public function handle_save() {
 			if ( ! current_user_can( 'manage_options' ) ) {
-				wp_die( esc_html__( 'You are not allowed to change these settings.', 'elemental-addons-for-elementor' ) );
+				wp_die( esc_html__( 'You are not allowed to change these settings.', 'kodely-widgets-for-elementor' ) );
 			}
 
 			check_admin_referer( self::NONCE_ACTION );

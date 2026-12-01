@@ -18,7 +18,7 @@ class Skin_Style22 extends Elementor_Skin_Base {
 	}
 
 	public function get_title() {
-		return __( 'Skin Style22', 'elemental-addons-for-elementor' );
+		return __( 'Skin Style22', 'kodely-widgets-for-elementor' );
 	}
 
 	public function register_layout_controls( Widget_Base $widget ) {

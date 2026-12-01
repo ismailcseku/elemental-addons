@@ -1,6 +1,6 @@
 <?php
 /**
- * Registers Elemental Addons widgets with Elementor.
+ * Registers Kodely Widgets widgets with Elementor.
  *
  * @package Elemental_Addons
  */
@@ -59,7 +59,6 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 		}
 
 		public function __construct() {
-			add_action( 'init', array( $this, 'load_textdomain' ) );
 			add_action( 'elementor/elements/categories_registered', array( $this, 'register_category' ) );
 			add_action( 'wp_enqueue_scripts', array( $this, 'register_assets' ), 5 );
 			add_action( 'elementor/editor/before_enqueue_scripts', array( $this, 'register_assets' ) );
@@ -69,18 +68,14 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 			add_action( 'elementor/widgets/register', array( $this, 'register_widgets' ) );
 		}
 
-		public function load_textdomain() {
-			load_plugin_textdomain( 'elemental-addons-for-elementor', false, dirname( plugin_basename( ELEMENTAL_ADDONS_FILE ) ) . '/languages' );
-		}
-
 		/**
 		 * @param \Elementor\Elements_Manager $elements_manager Element manager.
 		 */
 		public function register_category( $elements_manager ) {
 			$elements_manager->add_category(
-				'elemental-addons-for-elementor',
+				'kodely-widgets-for-elementor',
 				array(
-					'title' => esc_html__( 'Elemental Addons', 'elemental-addons-for-elementor' ),
+					'title' => esc_html__( 'Kodely Widgets', 'kodely-widgets-for-elementor' ),
 					'icon'  => 'fa fa-plug',
 				)
 			);
@@ -105,7 +100,7 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 				$ver
 			);
 			wp_register_style(
-				'elemental-addons-for-elementor',
+				'kodely-widgets-for-elementor',
 				ELEMENTAL_ADDONS_ASSETS_URI . '/css/elementor-mascot.css',
 				array( 'elemental-addons-base', 'elemental-addons-isotope' ),
 				$ver
@@ -115,7 +110,7 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 			wp_register_style(
 				'elemental-addons-widgets',
 				ELEMENTAL_ADDONS_ASSETS_URI . '/css/widgets-core/mascot-core-widgets-style' . $direction_suffix . '.css',
-				array( 'elemental-addons-for-elementor' ),
+				array( 'kodely-widgets-for-elementor' ),
 				$ver
 			);
 
@@ -148,8 +143,8 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 			elemental_addons_set_admin_ajax_url();
 
 			if ( ! wp_script_is( 'swiper', 'registered' ) && file_exists( ELEMENTAL_ADDONS_ABS_PATH . 'assets/js/plugins/swiper/swiper.min.js' ) ) {
-				wp_register_script( 'swiper', ELEMENTAL_ADDONS_ASSETS_URI . '/js/plugins/swiper/swiper.min.js', array( 'jquery' ), '8.4.7', true );
-				wp_register_style( 'swiper', ELEMENTAL_ADDONS_ASSETS_URI . '/js/plugins/swiper/swiper.min.css', array(), '8.4.7' );
+				wp_register_script( 'swiper', ELEMENTAL_ADDONS_ASSETS_URI . '/js/plugins/swiper/swiper.min.js', array( 'jquery' ), '14.5.0', true );
+				wp_register_style( 'swiper', ELEMENTAL_ADDONS_ASSETS_URI . '/js/plugins/swiper/swiper.min.css', array(), '14.5.0' );
 			}
 
 			if ( ! wp_script_is( 'isotope', 'registered' ) ) {
@@ -200,6 +195,10 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 		 * @param \Elementor\Widgets_Manager $widgets_manager Widgets manager.
 		 */
 		public function register_widgets( $widgets_manager ) {
+			if ( isset( $_REQUEST['action'] ) && in_array( sanitize_key( wp_unslash( $_REQUEST['action'] ) ), array( 'activate', 'activate-selected' ), true ) ) {
+				return;
+			}
+
 			foreach ( $this->widgets() as $folder => $class_name ) {
 				$widget_file = ELEMENTAL_ADDONS_ABS_PATH . $folder . '/widget.php';
 
