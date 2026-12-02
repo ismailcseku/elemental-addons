@@ -1,6 +1,6 @@
 <?php
 /**
- * Registers a curated Lucide icon subset as "Kodely Icons" in Elementor.
+ * Registers a curated Lucide icon subset as "Elemental Icons" in Elementor.
  *
  * License: Lucide icons are ISC — GPL-compatible for wordpress.org.
  *
@@ -29,7 +29,7 @@ if ( ! class_exists( 'Elemental_Addons_Icons' ) ) {
 		public static function register_tab( $tabs ) {
 			$tabs[ self::LIBRARY ] = array(
 				'name'          => self::LIBRARY,
-				'label'         => esc_html__( 'Kodely Icons', 'kodely-widgets-for-elementor' ),
+				'label'         => esc_html__( 'Elemental Icons', 'elemental-addons-for-elementor' ),
 				'url'           => ELEMENTAL_ADDONS_ASSETS_URI . '/css/elemental-icons.css',
 				'enqueue'       => array( ELEMENTAL_ADDONS_ASSETS_URI . '/css/elemental-icons.css' ),
 				'prefix'        => 'ei-',

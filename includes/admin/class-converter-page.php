@@ -30,7 +30,7 @@ if ( ! class_exists( 'Elemental_Addons_Converter_Page' ) ) {
 			}
 
 			wp_enqueue_script(
-				'kodely-widgets-converter',
+				'elemental-addons-converter',
 				ELEMENTAL_ADDONS_ASSETS_URI . '/js/admin-converter.js',
 				array(),
 				ELEMENTAL_ADDONS_VERSION,
@@ -41,8 +41,8 @@ if ( ! class_exists( 'Elemental_Addons_Converter_Page' ) ) {
 		public static function register_menu() {
 			add_submenu_page(
 				Elemental_Addons_Admin::MENU_SLUG,
-				__( 'Layout Converter', 'kodely-widgets-for-elementor' ),
-				__( 'Layout Converter', 'kodely-widgets-for-elementor' ),
+				__( 'Layout Converter', 'elemental-addons-for-elementor' ),
+				__( 'Layout Converter', 'elemental-addons-for-elementor' ),
 				'manage_options',
 				self::SLUG,
 				array( __CLASS__, 'render_page' )
@@ -73,29 +73,29 @@ if ( ! class_exists( 'Elemental_Addons_Converter_Page' ) ) {
 			sort( $tm_types );
 			?>
 			<div class="wrap">
-				<h1><?php echo esc_html__( 'Kodely Layout Converter', 'kodely-widgets-for-elementor' ); ?></h1>
-				<p><?php echo esc_html__( 'Paste or upload exported Elementor JSON. Widgets this plugin does not include are converted so the layout can be imported with Hello Elementor and Kodely Widgets.', 'kodely-widgets-for-elementor' ); ?></p>
+				<h1><?php echo esc_html__( 'Elemental Layout Converter', 'elemental-addons-for-elementor' ); ?></h1>
+				<p><?php echo esc_html__( 'Paste or upload exported Elementor JSON. Widgets this plugin does not include are converted so the layout can be imported with Hello Elementor and Elemental Addons.', 'elemental-addons-for-elementor' ); ?></p>
 
 				<div class="card" style="max-width:960px;padding:16px 20px;margin-top:16px;">
-					<h2 style="margin-top:0;"><?php echo esc_html__( 'How to use', 'kodely-widgets-for-elementor' ); ?></h2>
+					<h2 style="margin-top:0;"><?php echo esc_html__( 'How to use', 'elemental-addons-for-elementor' ); ?></h2>
 					<ol>
-						<li><?php echo esc_html__( 'In Elementor, save the section or page as a template, then Templates → Saved Templates → Export (JSON).', 'kodely-widgets-for-elementor' ); ?></li>
-						<li><?php echo esc_html__( 'Upload that JSON here (or paste it). Choose what to do with widgets not included in Kodely Widgets.', 'kodely-widgets-for-elementor' ); ?></li>
-						<li><?php echo esc_html__( 'Download the converted JSON and import it via Elementor → Templates → Import, or save it directly as a library template.', 'kodely-widgets-for-elementor' ); ?></li>
-						<li><?php echo esc_html__( 'Shortcut: for a single widget/section that only uses supported widgets (same tm-ele-* IDs), Elementor Ctrl+C / Ctrl+V between sites should work after a hard refresh.', 'kodely-widgets-for-elementor' ); ?></li>
+						<li><?php echo esc_html__( 'In Elementor, save the section or page as a template, then Templates → Saved Templates → Export (JSON).', 'elemental-addons-for-elementor' ); ?></li>
+						<li><?php echo esc_html__( 'Upload that JSON here (or paste it). Choose what to do with widgets not included in Elemental Addons.', 'elemental-addons-for-elementor' ); ?></li>
+						<li><?php echo esc_html__( 'Download the converted JSON and import it via Elementor → Templates → Import, or save it directly as a library template.', 'elemental-addons-for-elementor' ); ?></li>
+						<li><?php echo esc_html__( 'Shortcut: for a single widget/section that only uses supported widgets (same tm-ele-* IDs), Elementor Ctrl+C / Ctrl+V between sites should work after a hard refresh.', 'elemental-addons-for-elementor' ); ?></li>
 					</ol>
-					<p><strong><?php echo esc_html__( 'Supported Kodely widgets right now:', 'kodely-widgets-for-elementor' ); ?></strong> <?php echo esc_html( implode( ', ', $tm_types ) ); ?></p>
+					<p><strong><?php echo esc_html__( 'Supported Elemental widgets right now:', 'elemental-addons-for-elementor' ); ?></strong> <?php echo esc_html( implode( ', ', $tm_types ) ); ?></p>
 				</div>
 
 				<?php if ( is_array( $report ) ) : ?>
 					<div class="notice notice-success" style="max-width:960px;">
-						<p><strong><?php echo esc_html__( 'Conversion complete.', 'kodely-widgets-for-elementor' ); ?></strong></p>
+						<p><strong><?php echo esc_html__( 'Conversion complete.', 'elemental-addons-for-elementor' ); ?></strong></p>
 						<ul>
 							<li><?php
 							echo esc_html(
 								sprintf(
 									/* translators: %d: number of containers kept. */
-									__( 'Containers/sections kept: %d', 'kodely-widgets-for-elementor' ),
+									__( 'Containers/sections kept: %d', 'elemental-addons-for-elementor' ),
 									(int) $report['containers']
 								)
 							);
@@ -104,7 +104,7 @@ if ( ! class_exists( 'Elemental_Addons_Converter_Page' ) ) {
 							echo esc_html(
 								sprintf(
 									/* translators: %d: number of widget types kept. */
-									__( 'Widgets kept: %d types', 'kodely-widgets-for-elementor' ),
+									__( 'Widgets kept: %d types', 'elemental-addons-for-elementor' ),
 									count( $report['kept'] )
 								)
 							);
@@ -113,7 +113,7 @@ if ( ! class_exists( 'Elemental_Addons_Converter_Page' ) ) {
 							echo esc_html(
 								sprintf(
 									/* translators: %d: number of mapped IDs. */
-									__( 'Mapped IDs: %d', 'kodely-widgets-for-elementor' ),
+									__( 'Mapped IDs: %d', 'elemental-addons-for-elementor' ),
 									count( $report['mapped'] )
 								)
 							);
@@ -122,7 +122,7 @@ if ( ! class_exists( 'Elemental_Addons_Converter_Page' ) ) {
 							echo esc_html(
 								sprintf(
 									/* translators: %d: number of items replaced with HTML. */
-									__( 'Replaced with HTML: %d', 'kodely-widgets-for-elementor' ),
+									__( 'Replaced with HTML: %d', 'elemental-addons-for-elementor' ),
 									count( $report['replaced'] )
 								)
 							);
@@ -131,7 +131,7 @@ if ( ! class_exists( 'Elemental_Addons_Converter_Page' ) ) {
 							echo esc_html(
 								sprintf(
 									/* translators: %d: number of items removed. */
-									__( 'Removed: %d', 'kodely-widgets-for-elementor' ),
+									__( 'Removed: %d', 'elemental-addons-for-elementor' ),
 									count( $report['removed'] )
 								)
 							);
@@ -143,7 +143,7 @@ if ( ! class_exists( 'Elemental_Addons_Converter_Page' ) ) {
 						<?php if ( $template ) : ?>
 							<p>
 								<a class="button button-primary" href="<?php echo esc_url( admin_url( 'post.php?post=' . $template . '&action=elementor' ) ); ?>">
-									<?php echo esc_html__( 'Open converted template in Elementor', 'kodely-widgets-for-elementor' ); ?>
+									<?php echo esc_html__( 'Open converted template in Elementor', 'elemental-addons-for-elementor' ); ?>
 								</a>
 							</p>
 						<?php endif; ?>
@@ -156,40 +156,40 @@ if ( ! class_exists( 'Elemental_Addons_Converter_Page' ) ) {
 
 					<table class="form-table" role="presentation">
 						<tr>
-							<th scope="row"><label for="elemental_json_file"><?php echo esc_html__( 'Upload JSON', 'kodely-widgets-for-elementor' ); ?></label></th>
+							<th scope="row"><label for="elemental_json_file"><?php echo esc_html__( 'Upload JSON', 'elemental-addons-for-elementor' ); ?></label></th>
 							<td><input type="file" name="elemental_json_file" id="elemental_json_file" accept=".json,application/json" /></td>
 						</tr>
 						<tr>
-							<th scope="row"><label for="elemental_json"><?php echo esc_html__( 'Or paste JSON', 'kodely-widgets-for-elementor' ); ?></label></th>
+							<th scope="row"><label for="elemental_json"><?php echo esc_html__( 'Or paste JSON', 'elemental-addons-for-elementor' ); ?></label></th>
 							<td><textarea name="elemental_json" id="elemental_json" rows="14" class="large-text code" placeholder="{ &quot;content&quot;: [ ... ] }"></textarea></td>
 						</tr>
 						<tr>
-							<th scope="row"><?php echo esc_html__( 'Unsupported widgets', 'kodely-widgets-for-elementor' ); ?></th>
+							<th scope="row"><?php echo esc_html__( 'Unsupported widgets', 'elemental-addons-for-elementor' ); ?></th>
 							<td>
-								<label><input type="radio" name="unsupported_mode" value="html" checked /> <?php echo esc_html__( 'Replace with HTML placeholder (recommended)', 'kodely-widgets-for-elementor' ); ?></label><br />
-								<label><input type="radio" name="unsupported_mode" value="remove" /> <?php echo esc_html__( 'Remove them', 'kodely-widgets-for-elementor' ); ?></label><br />
-								<label><input type="radio" name="unsupported_mode" value="keep" /> <?php echo esc_html__( 'Keep as-is (import may show missing widgets)', 'kodely-widgets-for-elementor' ); ?></label>
+								<label><input type="radio" name="unsupported_mode" value="html" checked /> <?php echo esc_html__( 'Replace with HTML placeholder (recommended)', 'elemental-addons-for-elementor' ); ?></label><br />
+								<label><input type="radio" name="unsupported_mode" value="remove" /> <?php echo esc_html__( 'Remove them', 'elemental-addons-for-elementor' ); ?></label><br />
+								<label><input type="radio" name="unsupported_mode" value="keep" /> <?php echo esc_html__( 'Keep as-is (import may show missing widgets)', 'elemental-addons-for-elementor' ); ?></label>
 							</td>
 						</tr>
 						<tr>
-							<th scope="row"><label for="template_title"><?php echo esc_html__( 'Template title', 'kodely-widgets-for-elementor' ); ?></label></th>
+							<th scope="row"><label for="template_title"><?php echo esc_html__( 'Template title', 'elemental-addons-for-elementor' ); ?></label></th>
 							<td><input type="text" class="regular-text" name="template_title" id="template_title" value="Converted Layout" /></td>
 						</tr>
 						<tr>
-							<th scope="row"><?php echo esc_html__( 'After convert', 'kodely-widgets-for-elementor' ); ?></th>
+							<th scope="row"><?php echo esc_html__( 'After convert', 'elemental-addons-for-elementor' ); ?></th>
 							<td>
-								<label><input type="checkbox" name="save_template" value="1" checked /> <?php echo esc_html__( 'Save as Elementor library template', 'kodely-widgets-for-elementor' ); ?></label>
+								<label><input type="checkbox" name="save_template" value="1" checked /> <?php echo esc_html__( 'Save as Elementor library template', 'elemental-addons-for-elementor' ); ?></label>
 							</td>
 						</tr>
 					</table>
 
-					<?php submit_button( __( 'Convert layout', 'kodely-widgets-for-elementor' ) ); ?>
+					<?php submit_button( __( 'Convert layout', 'elemental-addons-for-elementor' ) ); ?>
 				</form>
 
 				<?php if ( $download ) : ?>
-					<h2><?php echo esc_html__( 'Converted JSON', 'kodely-widgets-for-elementor' ); ?></h2>
+					<h2><?php echo esc_html__( 'Converted JSON', 'elemental-addons-for-elementor' ); ?></h2>
 					<p>
-						<button type="button" class="button" id="elemental-download-json"><?php echo esc_html__( 'Download JSON', 'kodely-widgets-for-elementor' ); ?></button>
+						<button type="button" class="button" id="elemental-download-json"><?php echo esc_html__( 'Download JSON', 'elemental-addons-for-elementor' ); ?></button>
 					</p>
 					<textarea id="elemental-converted-json" rows="16" class="large-text code" readonly><?php echo esc_textarea( $download ); ?></textarea>
 				<?php endif; ?>
@@ -225,7 +225,7 @@ if ( ! class_exists( 'Elemental_Addons_Converter_Page' ) ) {
 
 		public static function handle_convert() {
 			if ( ! current_user_can( 'manage_options' ) ) {
-				wp_die( esc_html__( 'Forbidden', 'kodely-widgets-for-elementor' ) );
+				wp_die( esc_html__( 'Forbidden', 'elemental-addons-for-elementor' ) );
 			}
 			check_admin_referer( 'elemental_addons_convert_layout' );
 

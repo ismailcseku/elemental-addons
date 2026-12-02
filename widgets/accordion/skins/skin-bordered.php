@@ -19,7 +19,7 @@ class Skin_Accordion_Bordered extends Elementor_Skin_Base {
 
 
 	public function get_title() {
-		return __( 'Skin Bordered', 'kodely-widgets-for-elementor' );
+		return __( 'Skin Bordered', 'elemental-addons-for-elementor' );
 	}
 
 

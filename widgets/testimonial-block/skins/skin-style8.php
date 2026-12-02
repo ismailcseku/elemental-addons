@@ -18,7 +18,7 @@ class Skin_Style8 extends Elementor_Skin_Base {
 	}
 
 	public function get_title() {
-		return __( 'Skin Style8', 'kodely-widgets-for-elementor' );
+		return __( 'Skin Style8', 'elemental-addons-for-elementor' );
 	}
 
 	public function register_layout_controls( Widget_Base $widget ) {
@@ -35,9 +35,7 @@ class Skin_Style8 extends Elementor_Skin_Base {
 		}
 		$settings['classes'] = $classes;
 		$settings['icon_classes'] = array();
-		if ( function_exists( 'elemental_addons_prepare_button_classes_from_params' ) ) {
-			$settings['btn_classes'] = elemental_addons_prepare_button_classes_from_params( $settings );
-		}
+
 		$settings['holder_id'] = \elemental_addons_get_isotope_holder_ID( 'testimonial-block' );
 		$settings['settings'] = $settings;
 		$html = elemental_addons_get_shortcode_template_part( 'testimonial', $settings['display_type'], 'testimonial-block/tpl', $settings, true );

@@ -1,6 +1,6 @@
 <?php
 /**
- * Registers Kodely Widgets widgets with Elementor.
+ * Registers Elemental Addons widgets with Elementor.
  *
  * @package Elemental_Addons
  */
@@ -73,9 +73,9 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 		 */
 		public function register_category( $elements_manager ) {
 			$elements_manager->add_category(
-				'kodely-widgets-for-elementor',
+				'elemental-addons-for-elementor',
 				array(
-					'title' => esc_html__( 'Kodely Widgets', 'kodely-widgets-for-elementor' ),
+					'title' => esc_html__( 'Elemental Addons', 'elemental-addons-for-elementor' ),
 					'icon'  => 'fa fa-plug',
 				)
 			);
@@ -100,7 +100,7 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 				$ver
 			);
 			wp_register_style(
-				'kodely-widgets-for-elementor',
+				'elemental-addons-for-elementor',
 				ELEMENTAL_ADDONS_ASSETS_URI . '/css/elementor-mascot.css',
 				array( 'elemental-addons-base', 'elemental-addons-isotope' ),
 				$ver
@@ -110,7 +110,7 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 			wp_register_style(
 				'elemental-addons-widgets',
 				ELEMENTAL_ADDONS_ASSETS_URI . '/css/widgets-core/mascot-core-widgets-style' . $direction_suffix . '.css',
-				array( 'kodely-widgets-for-elementor' ),
+				array( 'elemental-addons-for-elementor' ),
 				$ver
 			);
 

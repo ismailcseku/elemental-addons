@@ -19,7 +19,7 @@ class Skin_Accordion_Classic extends Elementor_Skin_Base {
 
 
 	public function get_title() {
-		return __( 'Skin Classic', 'kodely-widgets-for-elementor' );
+		return __( 'Skin Classic', 'elemental-addons-for-elementor' );
 	}
 
 

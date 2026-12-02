@@ -47,7 +47,7 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 	 * @return string Widget title.
 	 */
 	public function get_title() {
-		return esc_html__( 'Image Gallery - Evolta', 'kodely-widgets-for-elementor' );
+		return esc_html__( 'Image Gallery - Evolta', 'elemental-addons-for-elementor' );
 	}
 
 	/**
@@ -82,7 +82,7 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 	}
 
 	public function get_categories() {
-		return [ 'kodely-widgets-for-elementor' ];
+		return [ 'elemental-addons-for-elementor' ];
 	}
 
 	/**
@@ -121,20 +121,20 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		$this->start_controls_section(
 			'tm_general',
 			[
-				'label' => esc_html__( 'General', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'General', 'elemental-addons-for-elementor' ),
 				'tab' => \Elementor\Controls_Manager::TAB_CONTENT,
 			]
 		);
 		$this->add_control(
 			'display_type',
 			[
-				'label' => esc_html__( "Display Type", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Display Type", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
-					'grid'  =>  esc_html__( 'Grid', 'kodely-widgets-for-elementor' ),
-					'masonry' =>  esc_html__( 'Masonry', 'kodely-widgets-for-elementor' ),
-					'masonry-tiles' =>  esc_html__( 'Masonry Tiles', 'kodely-widgets-for-elementor' ),
-					'carousel'  =>  esc_html__( 'Carousel/Slider', 'kodely-widgets-for-elementor' )
+					'grid'  =>  esc_html__( 'Grid', 'elemental-addons-for-elementor' ),
+					'masonry' =>  esc_html__( 'Masonry', 'elemental-addons-for-elementor' ),
+					'masonry-tiles' =>  esc_html__( 'Masonry Tiles', 'elemental-addons-for-elementor' ),
+					'carousel'  =>  esc_html__( 'Carousel/Slider', 'elemental-addons-for-elementor' )
 				],
 				'default' => 'grid'
 			]
@@ -142,7 +142,7 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
         $this->add_control(
             'disable_hover_animation',
             [
-                'label' => esc_html__( 'Disable Hover Animation', 'kodely-widgets-for-elementor' ),
+                'label' => esc_html__( 'Disable Hover Animation', 'elemental-addons-for-elementor' ),
                 'type' => Controls_Manager::SWITCHER,
                 'prefix_class'	=> 'hover-no-animation-',
 				'condition' => [
@@ -153,7 +153,7 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		$this->add_responsive_control(
 			'img_min_height',
 			[
-				'label' => esc_html__( "Image Minimum Height", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Image Minimum Height", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => [ 'px' ],
 				'default' => [
@@ -177,9 +177,9 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		$this->add_control(
 			'columns',
 			[
-				'label' => esc_html__( "Columns Layout", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Columns Layout", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
-				'description' => esc_html__( 'Define Columns Layout for Grid/Carousel', 'kodely-widgets-for-elementor' ),
+				'description' => esc_html__( 'Define Columns Layout for Grid/Carousel', 'elemental-addons-for-elementor' ),
 				'options' => [
 					'1'  =>  '1',
 					'2'  =>  '2',
@@ -201,7 +201,7 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		$this->add_control(
 			'gutter',
 			[
-				'label' => esc_html__( "Gutter", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Gutter", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_isotope_gutter_list_elementor(),
 				'default' => 'gutter-10',
@@ -212,7 +212,7 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		);
 		$this->add_control(
 			'featured_image_size', [
-				'label' => esc_html__( "Featured Image Size", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Featured Image Size", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_get_available_image_sizes(),
 			]
@@ -233,7 +233,7 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		$this->start_controls_section(
 			'general2',
 			[
-				'label' => esc_html__( 'Image Collection', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Image Collection', 'elemental-addons-for-elementor' ),
 				'tab' => \Elementor\Controls_Manager::TAB_CONTENT,
 			]
 		);
@@ -241,7 +241,7 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		//image
 		$repeater->add_control(
 			'logo', [
-				'label' => esc_html__( "Logo", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Logo", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::MEDIA,
 				'default' => [
 					'url' => Utils::get_placeholder_image_src(),
@@ -250,7 +250,7 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		);
 		$repeater->add_control(
 			'image_size', [
-				'label' => esc_html__( "Image Size", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Image Size", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_get_available_image_sizes(),
 			]
@@ -258,7 +258,7 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		$repeater->add_responsive_control(
 			'img_min_height_individual',
 			[
-				'label' => esc_html__( "Image Minimum Height", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Image Minimum Height", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => [ 'px' ],
 				'default' => [
@@ -279,7 +279,7 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		$repeater->add_responsive_control(
 			'img_max_height_individual',
 			[
-				'label' => esc_html__( "Or Maximum Height", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Or Maximum Height", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => [ 'px' ],
 				'default' => [
@@ -300,14 +300,14 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		$repeater->add_control(
 			'title',
 			[
-				'label' => esc_html__( "Title", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Title", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::TEXT,
 			]
 		);
 		$repeater->add_control(
 			'title_tag',
 			[
-				'label' => esc_html__( "Title Tag", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Title Tag", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_heading_tag_list(),
 				'default' => 'h5'
@@ -316,14 +316,14 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		$repeater->add_control(
 			'subtitle',
 			[
-				'label' => esc_html__( "Sub Title", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Sub Title", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::TEXT,
 			]
 		);
 		$repeater->add_control(
 			'subtitle_tag',
 			[
-				'label' => esc_html__( "Sub Title Tag", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Sub Title Tag", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_heading_tag_list(),
 				'default' => 'h4'
@@ -332,7 +332,7 @@ class TM_Elementor_Image_Gallery extends Widget_Base {
 		$this->add_control(
 			'gallery_images_array',
 			[
-				'label' => esc_html__( "Gallery Images", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Gallery Images", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::REPEATER,
 				'fields' => $repeater->get_controls(),
 				'default' => [

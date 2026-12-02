@@ -11,7 +11,7 @@
 		var blob = new Blob([field.value], { type: 'application/json' });
 		var link = document.createElement('a');
 		link.href = URL.createObjectURL(blob);
-		link.download = 'kodely-converted-layout.json';
+		link.download = 'elemental-converted-layout.json';
 		link.click();
 		URL.revokeObjectURL(link.href);
 	});

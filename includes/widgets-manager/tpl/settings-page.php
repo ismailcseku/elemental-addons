@@ -15,22 +15,22 @@ $elemental_counts = $manager->get_counts();
 ?>
 <div class="wrap elemental-widgets-manager">
 
-	<h1 class="wp-heading-inline"><?php esc_html_e( 'Widgets Manager', 'kodely-widgets-for-elementor' ); ?></h1>
+	<h1 class="wp-heading-inline"><?php esc_html_e( 'Widgets Manager', 'elemental-addons-for-elementor' ); ?></h1>
 
 	<?php if ( ! empty( $_GET['elemental-widgets-updated'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended ?>
 		<div class="notice notice-success is-dismissible">
-			<p><?php esc_html_e( 'Widget settings saved. The Elementor cache has been cleared.', 'kodely-widgets-for-elementor' ); ?></p>
+			<p><?php esc_html_e( 'Widget settings saved. The Elementor cache has been cleared.', 'elemental-addons-for-elementor' ); ?></p>
 		</div>
 	<?php endif; ?>
 
 	<p class="elemental-widgets-manager__intro">
-		<?php esc_html_e( 'Turn off widgets this site does not use. Disabled widgets are not loaded, which keeps the Elementor editor lighter.', 'kodely-widgets-for-elementor' ); ?>
+		<?php esc_html_e( 'Turn off widgets this site does not use. Disabled widgets are not loaded, which keeps the Elementor editor lighter.', 'elemental-addons-for-elementor' ); ?>
 	</p>
 
 	<div class="notice notice-warning inline elemental-widgets-manager__warning">
 		<p>
-			<strong><?php esc_html_e( 'Important:', 'kodely-widgets-for-elementor' ); ?></strong>
-			<?php esc_html_e( 'If a widget is already used on a page and you disable it, that widget will disappear from the page until you switch it back on.', 'kodely-widgets-for-elementor' ); ?>
+			<strong><?php esc_html_e( 'Important:', 'elemental-addons-for-elementor' ); ?></strong>
+			<?php esc_html_e( 'If a widget is already used on a page and you disable it, that widget will disappear from the page until you switch it back on.', 'elemental-addons-for-elementor' ); ?>
 		</p>
 	</div>
 
@@ -39,12 +39,12 @@ $elemental_counts = $manager->get_counts();
 		<?php wp_nonce_field( Elemental_Addons_Widgets_Manager::NONCE_ACTION ); ?>
 
 		<div class="elemental-widgets-manager__toolbar">
-			<input type="search" id="elemental-widgets-search" class="elemental-widgets-manager__search" placeholder="<?php esc_attr_e( 'Search widgets…', 'kodely-widgets-for-elementor' ); ?>" />
+			<input type="search" id="elemental-widgets-search" class="elemental-widgets-manager__search" placeholder="<?php esc_attr_e( 'Search widgets…', 'elemental-addons-for-elementor' ); ?>" />
 
 			<div class="elemental-widgets-manager__bulk">
-				<button type="button" class="button" data-elemental-bulk="recommended"><?php esc_html_e( 'Use Recommended', 'kodely-widgets-for-elementor' ); ?></button>
-				<button type="button" class="button" data-elemental-bulk="enable"><?php esc_html_e( 'Enable All', 'kodely-widgets-for-elementor' ); ?></button>
-				<button type="button" class="button" data-elemental-bulk="disable"><?php esc_html_e( 'Disable All', 'kodely-widgets-for-elementor' ); ?></button>
+				<button type="button" class="button" data-elemental-bulk="recommended"><?php esc_html_e( 'Use Recommended', 'elemental-addons-for-elementor' ); ?></button>
+				<button type="button" class="button" data-elemental-bulk="enable"><?php esc_html_e( 'Enable All', 'elemental-addons-for-elementor' ); ?></button>
+				<button type="button" class="button" data-elemental-bulk="disable"><?php esc_html_e( 'Disable All', 'elemental-addons-for-elementor' ); ?></button>
 			</div>
 
 			<span class="elemental-widgets-manager__count">
@@ -52,7 +52,7 @@ $elemental_counts = $manager->get_counts();
 				<?php
 				printf(
 					/* translators: %s: total number of widgets. */
-					esc_html__( 'of %s widgets enabled', 'kodely-widgets-for-elementor' ),
+					esc_html__( 'of %s widgets enabled', 'elemental-addons-for-elementor' ),
 					'<strong>' . esc_html( (string) $elemental_counts['total'] ) . '</strong>'
 				);
 				?>
@@ -75,8 +75,8 @@ $elemental_counts = $manager->get_counts();
 						<?php endif; ?>
 					</div>
 					<div class="elemental-widgets-group__actions">
-						<button type="button" class="button button-small" data-elemental-group-bulk="enable"><?php esc_html_e( 'Enable All', 'kodely-widgets-for-elementor' ); ?></button>
-						<button type="button" class="button button-small" data-elemental-group-bulk="disable"><?php esc_html_e( 'Disable All', 'kodely-widgets-for-elementor' ); ?></button>
+						<button type="button" class="button button-small" data-elemental-group-bulk="enable"><?php esc_html_e( 'Enable All', 'elemental-addons-for-elementor' ); ?></button>
+						<button type="button" class="button button-small" data-elemental-group-bulk="disable"><?php esc_html_e( 'Disable All', 'elemental-addons-for-elementor' ); ?></button>
 					</div>
 				</div>
 
@@ -103,7 +103,7 @@ $elemental_counts = $manager->get_counts();
 									<span class="elemental-widgets-item__title">
 										<?php echo esc_html( $label ); ?>
 										<?php if ( ! $recommended ) : ?>
-											<span class="elemental-widgets-item__badge" title="<?php esc_attr_e( 'Starts switched off on new sites.', 'kodely-widgets-for-elementor' ); ?>"><?php esc_html_e( 'rarely used', 'kodely-widgets-for-elementor' ); ?></span>
+											<span class="elemental-widgets-item__badge" title="<?php esc_attr_e( 'Starts switched off on new sites.', 'elemental-addons-for-elementor' ); ?>"><?php esc_html_e( 'rarely used', 'elemental-addons-for-elementor' ); ?></span>
 										<?php endif; ?>
 									</span>
 									<span class="elemental-widgets-item__slug"><?php echo esc_html( $elemental_slug ); ?></span>
@@ -113,12 +113,12 @@ $elemental_counts = $manager->get_counts();
 					<?php endforeach; ?>
 				</ul>
 
-				<p class="elemental-widgets-group__empty" hidden><?php esc_html_e( 'No widgets match your search.', 'kodely-widgets-for-elementor' ); ?></p>
+				<p class="elemental-widgets-group__empty" hidden><?php esc_html_e( 'No widgets match your search.', 'elemental-addons-for-elementor' ); ?></p>
 			</div>
 		<?php endforeach; ?>
 
 		<p class="elemental-widgets-manager__submit">
-			<?php submit_button( esc_html__( 'Save Changes', 'kodely-widgets-for-elementor' ), 'primary large', 'submit', false ); ?>
+			<?php submit_button( esc_html__( 'Save Changes', 'elemental-addons-for-elementor' ), 'primary large', 'submit', false ); ?>
 		</p>
 	</form>
 </div>

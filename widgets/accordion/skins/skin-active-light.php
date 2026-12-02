@@ -19,7 +19,7 @@ class Skin_Accordion_Light_Active extends Elementor_Skin_Base {
 
 
 	public function get_title() {
-		return __( 'Skin Light Color on Active', 'kodely-widgets-for-elementor' );
+		return __( 'Skin Light Color on Active', 'elemental-addons-for-elementor' );
 	}
 
 

@@ -19,7 +19,7 @@ class Skin_Creative1 extends Elementor_Skin_Base {
 
 
 	public function get_title() {
-		return __( 'Skin Creative 1', 'kodely-widgets-for-elementor' );
+		return __( 'Skin Creative 1', 'elemental-addons-for-elementor' );
 	}
 
 
@@ -31,14 +31,14 @@ class Skin_Creative1 extends Elementor_Skin_Base {
 		$this->start_controls_section(
 			'current_skin_bg_styling',
 			[
-				'label' => esc_html__( 'Current Skin Styling', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Current Skin Styling', 'elemental-addons-for-elementor' ),
 				'tab'   => \Elementor\Controls_Manager::TAB_STYLE,
 			]
 		);
 		$this->add_control(
 			'current_skin_link_color_options',
 			[
-				'label' => esc_html__( 'Link Color Options', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Link Color Options', 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 			]
 		);
@@ -46,13 +46,13 @@ class Skin_Creative1 extends Elementor_Skin_Base {
 		$this->start_controls_tab(
 			'tabs_current_theme_styling_normal',
 			[
-				'label' => esc_html__('Normal', 'kodely-widgets-for-elementor'),
+				'label' => esc_html__('Normal', 'elemental-addons-for-elementor'),
 			]
 		);
 		$this->add_responsive_control(
 			'current_skin_link_color',
 			[
-				'label' => esc_html__( "Link Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Link Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .service-item .link-block svg' => 'fill: {{VALUE}}; color: {{VALUE}};'
@@ -62,7 +62,7 @@ class Skin_Creative1 extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'current_skin_link_theme_colored',
 			[
-				'label' => esc_html__( "Link Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Link Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -74,7 +74,7 @@ class Skin_Creative1 extends Elementor_Skin_Base {
 		$this->add_control(
 			'current_skin_each_item_options',
 			[
-				'label' => esc_html__( 'Each Item Options', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Each Item Options', 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 				'separator' => 'before',
 			]
@@ -82,7 +82,7 @@ class Skin_Creative1 extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'each_item_margin',
 			[
-				'label' => esc_html__( 'Margin', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Margin', 'elemental-addons-for-elementor' ),
 				'type' => Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -93,7 +93,7 @@ class Skin_Creative1 extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'each_item_padding',
 			[
-				'label' => esc_html__( 'Padding', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Padding', 'elemental-addons-for-elementor' ),
 				'type' => Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -105,7 +105,7 @@ class Skin_Creative1 extends Elementor_Skin_Base {
 			\Elementor\Group_Control_Border::get_type(),
 			[
 				'name' => 'each_item_border',
-				'label' => esc_html__( 'List Border', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'List Border', 'elemental-addons-for-elementor' ),
 				'selector' => '{{WRAPPER}} .service-item',
 			]
 		);
@@ -114,13 +114,13 @@ class Skin_Creative1 extends Elementor_Skin_Base {
 		$this->start_controls_tab(
 			'tabs_current_theme_styling_hover',
 			[
-				'label' => esc_html__('Hover/Active', 'kodely-widgets-for-elementor'),
+				'label' => esc_html__('Hover/Active', 'elemental-addons-for-elementor'),
 			]
 		);
 		$this->add_responsive_control(
 			'current_skin_link_color_hover',
 			[
-				'label' => esc_html__( "Link Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Link Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .service-item.current .link-block a svg, {{WRAPPER}} .service-item .link-block a:hover svg' => 'fill: {{VALUE}}; color: {{VALUE}};'
@@ -130,7 +130,7 @@ class Skin_Creative1 extends Elementor_Skin_Base {
 		$this->add_responsive_control(
 			'current_skin_link_theme_colored_hover',
 			[
-				'label' => esc_html__( "Link Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Link Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -168,8 +168,6 @@ class Skin_Creative1 extends Elementor_Skin_Base {
 		$icon_classes = array();
 		$settings['icon_classes'] = $icon_classes;
 
-		//button classes
-		$settings['btn_classes'] = elemental_addons_prepare_button_classes_from_params( $settings );
 
 
 		//icon classes

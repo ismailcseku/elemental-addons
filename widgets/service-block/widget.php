@@ -47,7 +47,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 	 * @return string Widget title.
 	 */
 	public function get_title() {
-		return esc_html__( 'Service Block', 'kodely-widgets-for-elementor' );
+		return esc_html__( 'Service Block', 'elemental-addons-for-elementor' );
 	}
 
 	/**
@@ -82,7 +82,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 	}
 
 	public function get_categories() {
-		return [ 'kodely-widgets-for-elementor' ];
+		return [ 'elemental-addons-for-elementor' ];
 	}
 
 	/**
@@ -132,7 +132,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 	protected function register_controls() {
 		$this->start_controls_section(
 			'service_icons_options', [
-				'label' => esc_html__( 'Service Items', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Service Items', 'elemental-addons-for-elementor' ),
 				'tab' => \Elementor\Controls_Manager::TAB_CONTENT,
 			]
 		);
@@ -140,34 +140,34 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_control(
 			'title',
 			[
-				'label' => esc_html__( "Title", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Title", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::TEXT,
-				'default' => esc_html__( "This is a section title", 'kodely-widgets-for-elementor' ),
+				'default' => esc_html__( "This is a section title", 'elemental-addons-for-elementor' ),
 			]
 		);
 		$repeater->add_control(
 			'subtitle',
 			[
-				'label' => esc_html__( "Subtitle", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Subtitle", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::TEXT,
-				'default' => esc_html__( "This is a section subtitle", 'kodely-widgets-for-elementor' ),
+				'default' => esc_html__( "This is a section subtitle", 'elemental-addons-for-elementor' ),
 			]
 		);
 		$repeater->add_control(
 			'count',
 			[
-				'label' => esc_html__( "Count", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Count", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::TEXT,
-				'default' => esc_html__( "01", 'kodely-widgets-for-elementor' ),
+				'default' => esc_html__( "01", 'elemental-addons-for-elementor' ),
 			]
 		);
 		$repeater->add_control(
 			'feature_link',
 			[
-				'label' => esc_html__( "Link URL", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Link URL", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::URL,
 				'show_external' => true,
-				'placeholder' => esc_html__( 'https://your-link.com', 'kodely-widgets-for-elementor' ),
+				'placeholder' => esc_html__( 'https://your-link.com', 'elemental-addons-for-elementor' ),
 				'default' => [
 					'url' => '',
 					'is_external' => '',
@@ -178,7 +178,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_control(
 			'featured_image_section',
 			[
-				'label' => esc_html__( 'Featured Image Section', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Featured Image Section', 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 				'separator' => 'before',
 			]
@@ -186,14 +186,14 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_control(
 			'featured_image',
 			[
-				'label' => esc_html__( "Featured Image", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Featured Image", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::MEDIA,
 			]
 		);
 		$repeater->add_control(
 			'featured_image_size',
 			[
-				'label' => esc_html__( "Featured Image Size", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Featured Image Size", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_get_available_image_sizes(),
 				'default' => 'medium',
@@ -202,7 +202,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_control(
 			'service_icon_image_section',
 			[
-				'label' => esc_html__( 'Service Icon Section', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Service Icon Section', 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 				'separator' => 'before',
 			]
@@ -210,12 +210,12 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_control(
 			'icon_type',
 			[
-				'label' => esc_html__( "Service Icon Type", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Service Icon Type", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
-					'no-icon' => esc_html__( 'No Icon', 'kodely-widgets-for-elementor' ),
-					'font-icon' => esc_html__( 'Font/Flat Icon', 'kodely-widgets-for-elementor' ),
-					'image' => esc_html__( 'JPG/PNG Image', 'kodely-widgets-for-elementor' ),
+					'no-icon' => esc_html__( 'No Icon', 'elemental-addons-for-elementor' ),
+					'font-icon' => esc_html__( 'Font/Flat Icon', 'elemental-addons-for-elementor' ),
+					'image' => esc_html__( 'JPG/PNG Image', 'elemental-addons-for-elementor' ),
 				],
 				'default' => 'font-icon',
 			]
@@ -223,9 +223,9 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_control(
 			'service_icon_image',
 			[
-				'label' => esc_html__( "Icon Type - Image", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Icon Type - Image", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::MEDIA,
-				'description' => esc_html__( "This image will be shown on the top of the pricing table", 'kodely-widgets-for-elementor' ),
+				'description' => esc_html__( "This image will be shown on the top of the pricing table", 'elemental-addons-for-elementor' ),
 				'condition' => [
 					'icon_type' => array('image')
 				]
@@ -234,9 +234,9 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_control(
 			'service_icon_image_hover',
 			[
-				'label' => esc_html__( "Icon Type - Image (Hover)", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Icon Type - Image (Hover)", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::MEDIA,
-				'description' => esc_html__( "This image will be shown on the top of the pricing table", 'kodely-widgets-for-elementor' ),
+				'description' => esc_html__( "This image will be shown on the top of the pricing table", 'elemental-addons-for-elementor' ),
 				'condition' => [
 					'icon_type' => array('image')
 				]
@@ -245,7 +245,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_control(
 			'service_icon_image_size',
 			[
-				'label' => esc_html__( "Icon Type - Image Size", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Icon Type - Image Size", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_get_available_image_sizes(),
 				'default' => 'full',
@@ -257,7 +257,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_responsive_control(
 			'service_icon_image_width',
 			[
-				'label' => esc_html__( "Icon Image Custom Width", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Icon Image Custom Width", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'separator' => 'before',
 				'size_units' => [ 'px', '%' ],
@@ -287,7 +287,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_control(
 			'service_icon',
 			[
-				'label' => __('Icon', 'kodely-widgets-for-elementor'),
+				'label' => __('Icon', 'elemental-addons-for-elementor'),
 				'type' => \Elementor\Controls_Manager::ICONS,
 				'default' => [
 					'value' => 'far fa-chart-bar',
@@ -301,25 +301,25 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_control(
 			'content',
 			[
-				'label' => esc_html__( "Paragraph", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Paragraph", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::TEXTAREA,
-				'default' => esc_html__( "Write a short description, that will describe the title or something informational and useful.", 'kodely-widgets-for-elementor' ),
+				'default' => esc_html__( "Write a short description, that will describe the title or something informational and useful.", 'elemental-addons-for-elementor' ),
 				'separator' => 'before',
 			]
 		);
 		$repeater->add_control(
 			'features_list',
 			[
-				'label' => esc_html__("Features List", 'kodely-widgets-for-elementor'),
+				'label' => esc_html__("Features List", 'elemental-addons-for-elementor'),
 				'type' => \Elementor\Controls_Manager::TEXTAREA,
-				'default' => esc_html__("Write a short description, that will describe the title or something informational and useful.", 'kodely-widgets-for-elementor'),
+				'default' => esc_html__("Write a short description, that will describe the title or something informational and useful.", 'elemental-addons-for-elementor'),
 				'separator' => 'before',
 			]
 		);
 		$repeater->add_control(
 			'section_effects',
 			[
-				'label' => esc_html__( 'Motion Effects', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Motion Effects', 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 				'separator' => 'before',
 			]
@@ -327,7 +327,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_control(
 			'wow_appear_animation',
 			[
-				'label' => esc_html__( "Wow Appear Animation", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Wow Appear Animation", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_animate_css_animation_list(),
 			]
@@ -335,7 +335,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$repeater->add_control(
 			'wow_animation_delay',
 			[
-				'label' => esc_html__( 'Animation Delay', 'kodely-widgets-for-elementor' ) . ' (ms)',
+				'label' => esc_html__( 'Animation Delay', 'elemental-addons-for-elementor' ) . ' (ms)',
 				'type' => Controls_Manager::NUMBER,
 				'default' => '',
 				'min' => 0,
@@ -350,36 +350,36 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'service_items_array',
 			[
-				'label' => esc_html__( "Service Items", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Service Items", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::REPEATER,
 				'fields' => $repeater->get_controls(),
 				'default' => [
 					[
-						'title' => esc_html__( 'Title #1', 'kodely-widgets-for-elementor' ),
-						'subtitle' => esc_html__( 'subtitle #1', 'kodely-widgets-for-elementor' ),
+						'title' => esc_html__( 'Title #1', 'elemental-addons-for-elementor' ),
+						'subtitle' => esc_html__( 'subtitle #1', 'elemental-addons-for-elementor' ),
 						'featured_image' => Utils::get_placeholder_image_src(),
-						'content' => esc_html__( 'Item content. Click the edit button to change this text.', 'kodely-widgets-for-elementor' ),
-						'count' => esc_html__( '01', 'kodely-widgets-for-elementor' ),
+						'content' => esc_html__( 'Item content. Click the edit button to change this text.', 'elemental-addons-for-elementor' ),
+						'count' => esc_html__( '01', 'elemental-addons-for-elementor' ),
 						'feature_link' => [
 							'url' => '',
 						],
 					],
 					[
-						'title' => esc_html__( 'Title #2', 'kodely-widgets-for-elementor' ),
-						'subtitle' => esc_html__( 'Title #2', 'kodely-widgets-for-elementor' ),
+						'title' => esc_html__( 'Title #2', 'elemental-addons-for-elementor' ),
+						'subtitle' => esc_html__( 'Title #2', 'elemental-addons-for-elementor' ),
 						'featured_image' => Utils::get_placeholder_image_src(),
-						'content' => esc_html__( 'Item content. Click the edit button to change this text.', 'kodely-widgets-for-elementor' ),
-						'count' => esc_html__( '02', 'kodely-widgets-for-elementor' ),
+						'content' => esc_html__( 'Item content. Click the edit button to change this text.', 'elemental-addons-for-elementor' ),
+						'count' => esc_html__( '02', 'elemental-addons-for-elementor' ),
 						'feature_link' => [
 							'url' => '',
 						],
 					],
 					[
-						'title' => esc_html__( 'Title #3', 'kodely-widgets-for-elementor' ),
-						'subtitle' => esc_html__( 'Title #3', 'kodely-widgets-for-elementor' ),
+						'title' => esc_html__( 'Title #3', 'elemental-addons-for-elementor' ),
+						'subtitle' => esc_html__( 'Title #3', 'elemental-addons-for-elementor' ),
 						'featured_image' => Utils::get_placeholder_image_src(),
-						'content' => esc_html__( 'Item content. Click the edit button to change this text.', 'kodely-widgets-for-elementor' ),
-						'count' => esc_html__( '03', 'kodely-widgets-for-elementor' ),
+						'content' => esc_html__( 'Item content. Click the edit button to change this text.', 'elemental-addons-for-elementor' ),
+						'count' => esc_html__( '03', 'elemental-addons-for-elementor' ),
 						'feature_link' => [
 							'url' => '',
 						],
@@ -397,28 +397,28 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_section(
 			'tm_general',
 			[
-				'label' => esc_html__( 'General Settings', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'General Settings', 'elemental-addons-for-elementor' ),
 				'tab' => \Elementor\Controls_Manager::TAB_CONTENT,
 			]
 		);
 		$this->add_control(
 			'display_type', [
-				'label' => esc_html__( "Display Type", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Display Type", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
-					'grid'  =>  esc_html__( 'Grid', 'kodely-widgets-for-elementor' ),
-					'masonry' =>  esc_html__( 'Masonry', 'kodely-widgets-for-elementor' ),
-					'carousel'  =>  esc_html__( 'Carousel/Slider', 'kodely-widgets-for-elementor' ),
-					'basic'  =>  esc_html__( 'Basic', 'kodely-widgets-for-elementor' ),
-					'basic2'  =>  esc_html__( 'Basic2', 'kodely-widgets-for-elementor' ),
-					'creative-style1'  =>  esc_html__( 'Creative Style1', 'kodely-widgets-for-elementor' )
+					'grid'  =>  esc_html__( 'Grid', 'elemental-addons-for-elementor' ),
+					'masonry' =>  esc_html__( 'Masonry', 'elemental-addons-for-elementor' ),
+					'carousel'  =>  esc_html__( 'Carousel/Slider', 'elemental-addons-for-elementor' ),
+					'basic'  =>  esc_html__( 'Basic', 'elemental-addons-for-elementor' ),
+					'basic2'  =>  esc_html__( 'Basic2', 'elemental-addons-for-elementor' ),
+					'creative-style1'  =>  esc_html__( 'Creative Style1', 'elemental-addons-for-elementor' )
 				],
 				'default' => 'grid'
 			]
 		);
 		$this->add_control(
 			'columns', [
-				'label' => esc_html__( "Columns Layout", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Columns Layout", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
 					'1'  =>  '1',
@@ -441,7 +441,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'gutter',
 			[
-				'label' => esc_html__( "Gutter", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Gutter", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_isotope_gutter_list_elementor(),
 				'default' => 'gutter-10',
@@ -452,7 +452,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		);
 		$this->add_control(
 			'show_paragraph', [
-				'label' => esc_html__( "Show Paragraph", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Show Paragraph", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SWITCHER,
 				'default' => 'yes'
 			]
@@ -460,7 +460,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'title_tag',
 			[
-				'label' => esc_html__( "Title Tag", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Title Tag", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_heading_tag_list(),
 				'default' => 'h4'
@@ -469,7 +469,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'subtitle_tag',
 			[
-				'label' => esc_html__( "Subtitle Tag", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Subtitle Tag", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_heading_tag_list(),
 				'default' => 'h5'
@@ -478,7 +478,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_responsive_control(
 			'text_alignment',
 			[
-				'label' => esc_html__( "Text Alignment", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Alignment", 'elemental-addons-for-elementor' ),
 				'type' => Controls_Manager::CHOOSE,
 				'label_block' => false,
 				'options' => elemental_addons_text_align_choose(),
@@ -493,18 +493,18 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_section(
 			'tm_gsap_pin_settings',
 			[
-				'label' => esc_html__( 'GSAP Pin Settings', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'GSAP Pin Settings', 'elemental-addons-for-elementor' ),
 				'tab' => \Elementor\Controls_Manager::TAB_CONTENT,
 			]
 		);
 		$this->add_control(
 			'tm_gsap_pin', [
-				'label' => esc_html__( "Enable GSAP Pin", 'kodely-widgets-for-elementor' ),
-				'description' => esc_html__( "In that case, please enable Display Type - Basic", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Enable GSAP Pin", 'elemental-addons-for-elementor' ),
+				'description' => esc_html__( "In that case, please enable Display Type - Basic", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
-					'yes'  =>  esc_html__( 'Yes', 'kodely-widgets-for-elementor' ),
-					'no' =>  esc_html__( 'No', 'kodely-widgets-for-elementor' ),
+					'yes'  =>  esc_html__( 'Yes', 'elemental-addons-for-elementor' ),
+					'no' =>  esc_html__( 'No', 'elemental-addons-for-elementor' ),
 				],
 				'default' => 'no'
 			]
@@ -529,7 +529,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_section(
 			'title_options_styling',
 			[
-				'label' => esc_html__( 'Title Styling', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Title Styling', 'elemental-addons-for-elementor' ),
 				'tab'   => \Elementor\Controls_Manager::TAB_STYLE,
 			]
 		);
@@ -537,13 +537,13 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_tab(
 			'tabs_title_styling_normal',
 			[
-				'label' => esc_html__('Normal', 'kodely-widgets-for-elementor'),
+				'label' => esc_html__('Normal', 'elemental-addons-for-elementor'),
 			]
 		);
 		$this->add_control(
 			'title_text_color',
 			[
-				'label' => esc_html__( "Text Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .service-item .service-title' => 'color: {{VALUE}};',
@@ -554,7 +554,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'title_theme_colored',
 			[
-				'label' => esc_html__( "Text Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -568,14 +568,14 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 			\Elementor\Group_Control_Typography::get_type(),
 			[
 				'name' => 'title_typography',
-				'label' => esc_html__( 'Typography', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Typography', 'elemental-addons-for-elementor' ),
 				'selector' => '{{WRAPPER}} .service-item .service-title',
 			]
 		);
 		$this->add_responsive_control(
 			'title_margin',
 			[
-				'label' => esc_html__( 'Margin', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Margin', 'elemental-addons-for-elementor' ),
 				'type' => Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -586,7 +586,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_responsive_control(
 			'title_padding',
 			[
-				'label' => esc_html__( 'Padding', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Padding', 'elemental-addons-for-elementor' ),
 				'type' => Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -599,13 +599,13 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_tab(
 			'tabs_title_styling_wrapper_hover',
 			[
-				'label' => esc_html__('Wrapper Hover', 'kodely-widgets-for-elementor'),
+				'label' => esc_html__('Wrapper Hover', 'elemental-addons-for-elementor'),
 			]
 		);
 		$this->add_control(
 			'title_text_color_item_wrapper_hover',
 			[
-				'label' => esc_html__( "Text Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .service-item:hover .service-title' => 'color: {{VALUE}};',
@@ -616,7 +616,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'title_theme_colored_item_wrapper_hover',
 			[
-				'label' => esc_html__( "Text Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -631,13 +631,13 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_tab(
 			'tabs_title_styling_hover',
 			[
-				'label' => esc_html__('Hover', 'kodely-widgets-for-elementor'),
+				'label' => esc_html__('Hover', 'elemental-addons-for-elementor'),
 			]
 		);
 		$this->add_control(
 			'title_text_color_hover',
 			[
-				'label' => esc_html__( "Text Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .service-item .service-title:hover' => 'color: {{VALUE}};',
@@ -648,7 +648,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'title_theme_colored_hover',
 			[
-				'label' => esc_html__( "Text Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -668,7 +668,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_section(
 			'subtitle_options_styling',
 			[
-				'label' => esc_html__( 'Subtitle Styling', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Subtitle Styling', 'elemental-addons-for-elementor' ),
 				'tab'   => \Elementor\Controls_Manager::TAB_STYLE,
 			]
 		);
@@ -676,13 +676,13 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_tab(
 			'tabs_subtitle_styling_normal',
 			[
-				'label' => esc_html__('Normal', 'kodely-widgets-for-elementor'),
+				'label' => esc_html__('Normal', 'elemental-addons-for-elementor'),
 			]
 		);
 		$this->add_control(
 			'subtitle_text_color',
 			[
-				'label' => esc_html__( "Text Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .service-item .service-subtitle' => 'color: {{VALUE}};'
@@ -692,7 +692,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'subtitle_theme_colored',
 			[
-				'label' => esc_html__( "Text Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -705,14 +705,14 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 			\Elementor\Group_Control_Typography::get_type(),
 			[
 				'name' => 'subtitle_typography',
-				'label' => esc_html__( 'Typography', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Typography', 'elemental-addons-for-elementor' ),
 				'selector' => '{{WRAPPER}} .service-item .service-subtitle',
 			]
 		);
 		$this->add_responsive_control(
 			'subtitle_margin',
 			[
-				'label' => esc_html__( 'Margin', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Margin', 'elemental-addons-for-elementor' ),
 				'type' => Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -723,7 +723,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_responsive_control(
 			'subtitle_padding',
 			[
-				'label' => esc_html__( 'Padding', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Padding', 'elemental-addons-for-elementor' ),
 				'type' => Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -736,13 +736,13 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_tab(
 			'tabs_subtitle_styling_wrapper_hover',
 			[
-				'label' => esc_html__('Wrapper Hover', 'kodely-widgets-for-elementor'),
+				'label' => esc_html__('Wrapper Hover', 'elemental-addons-for-elementor'),
 			]
 		);
 		$this->add_control(
 			'subtitle_text_color_item_wrapper_hover',
 			[
-				'label' => esc_html__( "Text Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .service-item:hover .service-subtitle' => 'color: {{VALUE}};'
@@ -752,7 +752,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'subtitle_theme_colored_item_wrapper_hover',
 			[
-				'label' => esc_html__( "Text Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -773,7 +773,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_section(
 			'excerpt_options_styling',
 			[
-				'label' => esc_html__( 'Excerpt Styling', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Excerpt Styling', 'elemental-addons-for-elementor' ),
 				'tab'   => \Elementor\Controls_Manager::TAB_STYLE,
 			]
 		);
@@ -781,13 +781,13 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_tab(
 			'tabs_excerpt_styling_normal',
 			[
-				'label' => esc_html__('Normal', 'kodely-widgets-for-elementor'),
+				'label' => esc_html__('Normal', 'elemental-addons-for-elementor'),
 			]
 		);
 		$this->add_control(
 			'excerpt_text_color',
 			[
-				'label' => esc_html__( "Text Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .service-item .service-details' => 'color: {{VALUE}};'
@@ -797,7 +797,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'excerpt_theme_colored',
 			[
-				'label' => esc_html__( "Text Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -810,14 +810,14 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 			\Elementor\Group_Control_Typography::get_type(),
 			[
 				'name' => 'excerpt_typography',
-				'label' => esc_html__( 'Typography', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Typography', 'elemental-addons-for-elementor' ),
 				'selector' => '{{WRAPPER}} .service-item .service-details',
 			]
 		);
 		$this->add_responsive_control(
 			'excerpt_margin',
 			[
-				'label' => esc_html__( 'Margin', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Margin', 'elemental-addons-for-elementor' ),
 				'type' => Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -828,7 +828,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_responsive_control(
 			'excerpt_padding',
 			[
-				'label' => esc_html__( 'Padding', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Padding', 'elemental-addons-for-elementor' ),
 				'type' => Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -841,13 +841,13 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_tab(
 			'tabs_excerpt_styling_wrapper_hover',
 			[
-				'label' => esc_html__('Wrapper Hover', 'kodely-widgets-for-elementor'),
+				'label' => esc_html__('Wrapper Hover', 'elemental-addons-for-elementor'),
 			]
 		);
 		$this->add_control(
 			'excerpt_text_color_item_wrapper_hover',
 			[
-				'label' => esc_html__( "Text Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .service-item:hover .service-details' => 'color: {{VALUE}};'
@@ -857,7 +857,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'excerpt_theme_colored_item_wrapper_hover',
 			[
-				'label' => esc_html__( "Text Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Text Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -878,7 +878,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_section(
 			'icon_custom_styling',
 			[
-				'label' => esc_html__( 'Icon Custom Styling', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Icon Custom Styling', 'elemental-addons-for-elementor' ),
 				'tab'   => \Elementor\Controls_Manager::TAB_STYLE,
 			]
 		);
@@ -886,23 +886,23 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_tab(
 			'tabs_current_theme_styling_normal',
 			[
-				'label' => esc_html__('Normal', 'kodely-widgets-for-elementor'),
+				'label' => esc_html__('Normal', 'elemental-addons-for-elementor'),
 			]
 		);
 		$this->add_control(
 			'animate_icon_on_hover',
 			[
-				'label' => esc_html__( "Animate Icon on Hover", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Animate Icon on Hover", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => [
-					'' => esc_html__( 'None', 'kodely-widgets-for-elementor' ),
-					'rotate' => esc_html__( 'Rotate', 'kodely-widgets-for-elementor' ),
-					'rotate-x' => esc_html__( 'Rotate X', 'kodely-widgets-for-elementor' ),
-					'rotate-y' => esc_html__( 'Rotate Y', 'kodely-widgets-for-elementor' ),
-					'translate'  => esc_html__( 'Translate', 'kodely-widgets-for-elementor' ),
-					'translate-x'  => esc_html__( 'Translate X', 'kodely-widgets-for-elementor' ),
-					'translate-y'  => esc_html__( 'Translate Y', 'kodely-widgets-for-elementor' ),
-					'scale'  => esc_html__( 'Scale', 'kodely-widgets-for-elementor' ),
+					'' => esc_html__( 'None', 'elemental-addons-for-elementor' ),
+					'rotate' => esc_html__( 'Rotate', 'elemental-addons-for-elementor' ),
+					'rotate-x' => esc_html__( 'Rotate X', 'elemental-addons-for-elementor' ),
+					'rotate-y' => esc_html__( 'Rotate Y', 'elemental-addons-for-elementor' ),
+					'translate'  => esc_html__( 'Translate', 'elemental-addons-for-elementor' ),
+					'translate-x'  => esc_html__( 'Translate X', 'elemental-addons-for-elementor' ),
+					'translate-y'  => esc_html__( 'Translate Y', 'elemental-addons-for-elementor' ),
+					'scale'  => esc_html__( 'Scale', 'elemental-addons-for-elementor' ),
 				],
 				'default' => '',
 			]
@@ -917,14 +917,14 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'icon_color_options',
 			[
-				'label' => esc_html__( 'Icon Color Options', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Icon Color Options', 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 			]
 		);
 		$this->add_control(
 			'icon_custom_color',
 			[
-				'label' => esc_html__( "Icon Custom Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Icon Custom Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .icon-box .service-icon' => 'color: {{VALUE}};',
@@ -936,7 +936,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'icon_theme_colored',
 			[
-				'label' => esc_html__( "Make Icon Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Make Icon Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -951,7 +951,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 			\Elementor\Group_Control_Typography::get_type(),
 			[
 				'name' => 'icon_typography',
-				'label' => esc_html__( 'Typography', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Typography', 'elemental-addons-for-elementor' ),
 				'selector' => '{{WRAPPER}} .service-item .service-icon i, {{WRAPPER}} .service-item .service-icon svg',
 			]
 		);
@@ -964,14 +964,14 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'icon_bgcolor_options',
 			[
-				'label' => esc_html__( 'Icon Background Color Options', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Icon Background Color Options', 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 			]
 		);
 		$this->add_control(
 			'icon_area_custom_bg_color',
 			[
-				'label' => esc_html__( "Icon Area Custom BG Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Icon Area Custom BG Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}} .icon-box .service-icon i' => 'background-color: {{VALUE}};',
@@ -982,7 +982,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'icon_area_bg_theme_colored',
 			[
-				'label' => esc_html__( "Icon Area BG Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Icon Area BG Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -995,7 +995,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_responsive_control(
 			'icon-line-height',
 			[
-				'label' => esc_html__( "Icon Line Height", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Icon Line Height", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => ['px', 'em', '%'],
 				'range' => [
@@ -1015,7 +1015,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_responsive_control(
 			'icon_margin',
 			[
-				'label' => esc_html__( 'Icon Margin', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Icon Margin', 'elemental-addons-for-elementor' ),
 				'type' => Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'separator' => 'before',
@@ -1027,7 +1027,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_responsive_control(
 			'icon_padding',
 			[
-				'label' => esc_html__( 'Icon Padding', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Icon Padding', 'elemental-addons-for-elementor' ),
 				'type' => Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -1038,7 +1038,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'icon_area_border_options',
 			[
-				'label' => esc_html__( 'Border Options', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Border Options', 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 			]
 		);
@@ -1046,14 +1046,14 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 			\Elementor\Group_Control_Border::get_type(),
 			[
 				'name' => 'icon_area_border',
-				'label' => esc_html__( 'Border', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Border', 'elemental-addons-for-elementor' ),
 				'selector' => '{{WRAPPER}} .service-item .service-icon i',
 			]
 		);
 		$this->add_responsive_control(
 			'icon_area_border_radius',
 			[
-				'label' => esc_html__( "Border Radius", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Border Radius", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::DIMENSIONS,
 				'size_units' => [ 'px', '%', 'em' ],
 				'selectors' => [
@@ -1065,21 +1065,21 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 			\Elementor\Group_Control_Box_Shadow::get_type(),
 			[
 				'name' => 'icon_area_box_shadow',
-				'label' => esc_html__( 'Box Shadow', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Box Shadow', 'elemental-addons-for-elementor' ),
 				'selector' => '{{WRAPPER}} .service-item .service-icon i',
 			]
 		);
 		$this->add_control(
 			'icon_area_dimension_options',
 			[
-				'label' => esc_html__( 'Dimension Options', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Dimension Options', 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 			]
 		);
 		$this->add_responsive_control(
 			'icon_area_width',
 			[
-				'label' => esc_html__( "Width", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Width", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => ['px', 'em', '%'],
 				'range' => [
@@ -1098,7 +1098,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'icon_area_width_auto',
 			[
-				'label' => esc_html__( "Make Icon Width to Auto?", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Make Icon Width to Auto?", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SWITCHER,
 				'selectors' => [
 					'{{WRAPPER}} .icon-box .service-icon i' => 'width: auto;',
@@ -1109,7 +1109,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_responsive_control(
 			'icon_area_height',
 			[
-				'label' => esc_html__( "Height", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Height", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SLIDER,
 				'size_units' => ['px', 'em', '%'],
 				'range' => [
@@ -1128,7 +1128,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'icon_area_height_auto',
 			[
-				'label' => esc_html__( "Make Icon Height to Auto?", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Make Icon Height to Auto?", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SWITCHER,
 				'selectors' => [
 					'{{WRAPPER}} .icon-box .service-icon i' => 'height: auto;',
@@ -1141,20 +1141,20 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->start_controls_tab(
 			'tabs_current_theme_styling_hover',
 			[
-				'label' => esc_html__('Hover', 'kodely-widgets-for-elementor'),
+				'label' => esc_html__('Hover', 'elemental-addons-for-elementor'),
 			]
 		);
 		$this->add_control(
 			'icon_color_options_hover',
 			[
-				'label' => esc_html__( 'Icon Color Options', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Icon Color Options', 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 			]
 		);
 		$this->add_control(
 			'icon_custom_color_hover',
 			[
-				'label' => esc_html__( "Icon Custom Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Icon Custom Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}}:hover .icon-box .service-icon i' => 'color: {{VALUE}};',
@@ -1166,7 +1166,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'icon_theme_colored_hover',
 			[
-				'label' => esc_html__( "Make Icon Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Make Icon Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -1186,14 +1186,14 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'icon_bgcolor_options_hover',
 			[
-				'label' => esc_html__( 'Icon Background Color Options', 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( 'Icon Background Color Options', 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::HEADING,
 			]
 		);
 		$this->add_control(
 			'icon_area_custom_bg_color_hover',
 			[
-				'label' => esc_html__( "Icon Area Custom BG Color", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Icon Area Custom BG Color", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::COLOR,
 				'selectors' => [
 					'{{WRAPPER}}:hover .icon-box .service-icon i' => 'background-color: {{VALUE}};',
@@ -1204,7 +1204,7 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$this->add_control(
 			'icon_area_bg_theme_colored_hover',
 			[
-				'label' => esc_html__( "Icon Area BG Theme Colored", 'kodely-widgets-for-elementor' ),
+				'label' => esc_html__( "Icon Area BG Theme Colored", 'elemental-addons-for-elementor' ),
 				'type' => \Elementor\Controls_Manager::SELECT,
 				'options' => elemental_addons_theme_color_list(),
 				'default' => '',
@@ -1246,8 +1246,6 @@ class TM_Elementor_ServiceBlock extends Widget_Base {
 		$icon_classes = array();
 		$settings['icon_classes'] = $icon_classes;
 
-		//button classes
-		$settings['btn_classes'] = elemental_addons_prepare_button_classes_from_params( $settings );
 
 
 		//icon classes

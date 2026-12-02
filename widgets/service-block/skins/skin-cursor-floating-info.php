@@ -19,7 +19,7 @@ class Skin_Cursor_Floating_Info extends Elementor_Skin_Base {
 
 
 	public function get_title() {
-		return __( 'Skin Cursor Floating Info', 'kodely-widgets-for-elementor' );
+		return __( 'Skin Cursor Floating Info', 'elemental-addons-for-elementor' );
 	}
 
 
@@ -47,8 +47,6 @@ class Skin_Cursor_Floating_Info extends Elementor_Skin_Base {
 		$icon_classes = array();
 		$settings['icon_classes'] = $icon_classes;
 
-		//button classes
-		$settings['btn_classes'] = elemental_addons_prepare_button_classes_from_params( $settings );
 
 
 		//icon classes

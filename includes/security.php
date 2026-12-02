@@ -145,7 +145,7 @@ if ( ! function_exists( 'elemental_addons_allowed_html' ) ) {
 		}
 
 		/**
-		 * Filter allowed HTML tags/attributes for Kodely Widgets widget output.
+		 * Filter allowed HTML tags/attributes for Elemental Addons widget output.
 		 *
 		 * @param array $allowed Allowed HTML.
 		 */

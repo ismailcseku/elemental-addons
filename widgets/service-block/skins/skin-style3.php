@@ -19,7 +19,7 @@ class Skin_Style3 extends Elementor_Skin_Base {
 
 
 	public function get_title() {
-		return __( 'Skin Style3', 'kodely-widgets-for-elementor' );
+		return __( 'Skin Style3', 'elemental-addons-for-elementor' );
 	}
 
 
@@ -48,8 +48,6 @@ class Skin_Style3 extends Elementor_Skin_Base {
 		$icon_classes = array();
 		$settings['icon_classes'] = $icon_classes;
 
-		//button classes
-		$settings['btn_classes'] = elemental_addons_prepare_button_classes_from_params( $settings );
 
 
 		//icon classes
