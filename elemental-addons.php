@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       Kodely Widgets for Elementor
+ * Plugin Name:       Elemental Widgets for Elementor
  * Plugin URI:        https://wordpress.org/plugins/kodely-widgets-for-elementor/
  * Description:       Extra Elementor widgets for teams, services, galleries, testimonials, features, and accordions.
  * Version:           1.0.0
