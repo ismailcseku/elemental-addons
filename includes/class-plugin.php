@@ -195,7 +195,7 @@ if ( ! class_exists( 'Elemental_Addons_Plugin' ) ) {
 		 * @param \Elementor\Widgets_Manager $widgets_manager Widgets manager.
 		 */
 		public function register_widgets( $widgets_manager ) {
-			if ( isset( $_REQUEST['action'] ) && in_array( sanitize_key( wp_unslash( $_REQUEST['action'] ) ), array( 'activate', 'activate-selected' ), true ) ) {
+			if ( elemental_addons_is_activation_request() ) {
 				return;
 			}
 

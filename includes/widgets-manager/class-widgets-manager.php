@@ -114,11 +114,7 @@ if ( ! class_exists( 'Elemental_Addons_Widgets_Manager' ) ) {
 		 * @return bool
 		 */
 		private static function is_activation_request() {
-			if ( empty( $_REQUEST['action'] ) ) {
-				return false;
-			}
-			$action = sanitize_key( wp_unslash( $_REQUEST['action'] ) );
-			return in_array( $action, array( 'activate', 'activate-selected' ), true );
+			return elemental_addons_is_activation_request();
 		}
 
 		public function maybe_seed_defaults() {
@@ -141,10 +137,21 @@ if ( ! class_exists( 'Elemental_Addons_Widgets_Manager' ) ) {
 		 * @return bool
 		 */
 		private function site_has_elementor_content() {
-			global $wpdb;
-			return (bool) $wpdb->get_var(
-				"SELECT meta_id FROM {$wpdb->postmeta} WHERE meta_key = '_elementor_data' LIMIT 1"
+			$found = get_posts(
+				array(
+					'post_type'              => 'any',
+					'post_status'            => 'any',
+					'posts_per_page'         => 1,
+					'fields'                 => 'ids',
+					'meta_key'               => '_elementor_data',
+					'no_found_rows'          => true,
+					'update_post_meta_cache' => false,
+					'update_post_term_cache' => false,
+					'suppress_filters'       => true,
+				)
 			);
+
+			return ! empty( $found );
 		}
 
 		/**

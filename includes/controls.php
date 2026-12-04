@@ -24,11 +24,7 @@ if(!function_exists('elemental_addons_number_of_theme_colors')) {
 	 * Number of Theme Colors Used in this theme
 	 */
 	function elemental_addons_number_of_theme_colors() {
-		$number_of_theme_colors = 4;
-		if( function_exists('evolta_number_of_theme_colors') ) {
-			$number_of_theme_colors = evolta_number_of_theme_colors();
-		}
-		return $number_of_theme_colors;
+		return 4;
 	}
 }
 
@@ -37,11 +33,8 @@ if(!function_exists('elemental_addons_icon_font_packs')) {
 	 * Theme Color list
 	 */
 	function elemental_addons_icon_font_packs( $icon_type = 'font_awesome' ) {
-		$icon_font_packs = array();
-		if( function_exists('evolta_icon_font_packs') ) {
-			$icon_font_packs = evolta_icon_font_packs()->getIconFontPackByKey($icon_type)->getFileTypeIconList();
-		}
-		return $icon_font_packs;
+		unset( $icon_type );
+		return array();
 	}
 }
 
@@ -247,11 +240,7 @@ if(!function_exists('elemental_addons_isotope_gutter_list')) {
 	 * Gutter list
 	 */
 	function elemental_addons_isotope_gutter_list() {
-		if( elemental_addons_theme_installed() ) {
-			return evolta_isotope_gutter_list();
-		} else {
-			return array();
-		}
+		return array();
 	}
 }
 
@@ -260,11 +249,7 @@ if(!function_exists('elemental_addons_different_size_list')) {
 	 * Size list
 	 */
 	function elemental_addons_different_size_list() {
-		if( elemental_addons_theme_installed() ) {
-			return evolta_different_size_list();
-		} else {
-			return array();
-		}
+		return array();
 	}
 }
 

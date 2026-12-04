@@ -111,11 +111,7 @@ if ( ! class_exists( 'Elemental_Addons_Skins_Manager' ) ) {
 		 * @return bool
 		 */
 		private static function is_activation_request() {
-			if ( empty( $_REQUEST['action'] ) ) {
-				return false;
-			}
-			$action = sanitize_key( wp_unslash( $_REQUEST['action'] ) );
-			return in_array( $action, array( 'activate', 'activate-selected' ), true );
+			return elemental_addons_is_activation_request();
 		}
 
 		public function maybe_seed_defaults() {

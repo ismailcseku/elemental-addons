@@ -1,6 +1,6 @@
 <?php
 /**
- * Converts Evolta / mascot-core Elementor JSON for Elemental Addons.
+ * Converts imported Elementor JSON for Elemental Addons.
  *
  * @package Elemental_Addons
  */
@@ -20,7 +20,7 @@ if ( ! class_exists( 'Elemental_Addons_Layout_Converter' ) ) {
 		 */
 		public static function type_map() {
 			return array(
-				// Keep identical Evolta IDs; add aliases only if needed later.
+				// Widget type aliases. Add more only if a source file used a different id.
 				'elemental-team-block'             => 'tm-ele-team-block',
 				'elemental-testimonial-block'      => 'tm-ele-testimonial-block',
 				'elemental-service-block'          => 'tm-ele-service-block',
@@ -219,7 +219,7 @@ if ( ! class_exists( 'Elemental_Addons_Layout_Converter' ) ) {
 			if ( $body ) {
 				$html .= wp_kses_post( $body );
 			} else {
-				$html .= '<p><em>' . esc_html__( 'Unsupported Evolta widget — replace with an Elemental Addons widget.', 'elemental-addons-for-elementor' ) . '</em></p>';
+				$html .= '<p><em>' . esc_html__( 'Unsupported widget — replace with an Elemental Addons widget.', 'elemental-addons-for-elementor' ) . '</em></p>';
 			}
 			$html .= '</div>';
 

@@ -1,6 +1,5 @@
 /**
- * Elemental Addons — Swiper carousel init (Hello Elementor / no Evolta theme).
- * Ported from Evolta THEMEMASCOT.initialize.TM_SwiperSlider.
+ * Elemental Addons — Swiper carousel init.
  */
 (function ($) {
   'use strict';

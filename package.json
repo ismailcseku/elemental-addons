@@ -2,7 +2,7 @@
   "name": "elemental-addons",
   "version": "1.0.0",
   "private": true,
-  "description": "Build Elemental Addons widget CSS from SCSS (same pipeline as Evolta).",
+  "description": "Build Elemental Addons widget CSS from SCSS.",
   "scripts": {
     "build": "gulp build",
     "watch": "gulp"

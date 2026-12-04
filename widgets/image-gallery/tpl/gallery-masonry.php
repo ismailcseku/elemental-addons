@@ -16,12 +16,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 					$image_size = '';
 					if ( isset($gallery_item['image_size']) && !empty($gallery_item['image_size'])) {
 						$settings['featured_image_size'] = $image_size = $gallery_item['image_size'];
-
-						if($image_size == 'evolta_landscape') {
-							$image_size = 'tm-masonry-large-wide';
-						} else if($image_size == 'evolta_huge_square') {
-							$image_size = 'tm-masonry-large-width-height';
-						}
 					} else {
 						$settings['featured_image_size']  = $featured_image_size;
 					}

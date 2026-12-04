@@ -181,3 +181,25 @@ if ( ! function_exists( 'elemental_addons_print_html' ) ) {
 		echo wp_kses( (string) $html, elemental_addons_allowed_html() );
 	}
 }
+
+if ( ! function_exists( 'elemental_addons_is_activation_request' ) ) {
+	/**
+	 * Whether the current admin request is a verified plugin activation.
+	 *
+	 * @return bool
+	 */
+	function elemental_addons_is_activation_request() {
+		$action = isset( $_REQUEST['action'] ) ? sanitize_key( wp_unslash( $_REQUEST['action'] ) ) : '';
+		if ( ! in_array( $action, array( 'activate', 'activate-selected' ), true ) ) {
+			return false;
+		}
+
+		$nonce = isset( $_REQUEST['_wpnonce'] ) ? sanitize_text_field( wp_unslash( $_REQUEST['_wpnonce'] ) ) : '';
+		if ( 'activate-selected' === $action ) {
+			return false !== wp_verify_nonce( $nonce, 'bulk-plugins' );
+		}
+
+		$plugin = isset( $_REQUEST['plugin'] ) ? sanitize_text_field( wp_unslash( $_REQUEST['plugin'] ) ) : '';
+		return false !== wp_verify_nonce( $nonce, 'activate-plugin_' . $plugin );
+	}
+}
